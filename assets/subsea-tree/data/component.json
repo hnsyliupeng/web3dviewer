@@ -1,0 +1,45 @@
+{
+  "component": "subsea-tree",
+  "title": "Subsea Xmas tree (vertical or horizontal subsea christmas tree)",
+  "source_page": "https://decktwin.com/components/subsea-tree",
+  "markdown_version": "https://decktwin.com/r/subsea-tree.md",
+  "retrieved": "2027-01-01",
+  "provenance": "User pasted the page HTML into the conversation on 2027-01-01; the HTML is actually the Subsea Xmas tree page (not knife-gate-valve). Facts below were cross-checked between that HTML (SSR body: size, props table, ports table, description) and the official Markdown version fetched the same day; they agree. The pasted HTML also shows a UI snapshot with choke toggled off and an empty tag field — those are viewer state, not defaults.",
+  "description": "Subsea tree for a 5\" x 2\" well on an 18-3/4\" wellhead, landed on a permanent guide base with four guideposts on a 6 ft radius. A hydraulic collet connector locks the tree to the wellhead. Vertical treeType: master/swab valves stacked in a valve block under re-entry mandrel and tree cap. Horizontal: valves on a spool body with full-bore top mandrel. Every valve has a fail-safe hydraulic actuator with ROV override bucket; production wing runs through a retrievable choke module to the flowline hub. 4.2 x 3.5 m protection frame. Seabed at y=0. Hub ports carry no flange rating.",
+  "standards": ["API 17D", "ISO 13628-4", "API 17H (ROV interfaces)", "API 6A"],
+  "model_size_m_at_starting_settings": {"length_x": 5.30, "width_z": 4.82, "height_y": 5.48, "label": "5.30 x 4.82 x 5.48 m (length x width x height)"},
+  "connections": {"count": 2, "nps_range": [2, 5]},
+  "frame": "Origin: centre of the footprint at deck level (y = 0); seabed at y=0.",
+  "props": [
+    {"name": "treeType", "type": "\"vertical\" | \"horizontal\"", "default": "vertical", "ui_options": ["vertical", "horizontal"]},
+    {"name": "productionNps", "type": "number (NPS, in)", "default": 5, "ui_options": [4, 5, 6]},
+    {"name": "annulusNps", "type": "number (NPS, in)", "default": 2, "ui_options": [2, 2.5, 3]},
+    {"name": "choke", "type": "boolean", "default": true},
+    {"name": "hubOrientation", "type": "\"horizontal\" | \"vertical\"", "default": "horizontal", "ui_options": ["horizontal", "vertical"]},
+    {"name": "tag", "type": "string", "default": "XT-S01"},
+    {"name": "...group", "type": "position, rotation, scale...", "default": null}
+  ],
+  "ports": [
+    {"id": "production", "label": "Production flowline hub", "position_m": [2.5, 2.3, 0.0], "direction": [1, 0, 0], "size": "5\"", "class": null},
+    {"id": "annulus", "label": "Annulus hub", "position_m": [-2.4, 2.3, 0.0], "direction": [-1, 0, 0], "size": "2\"", "class": null}
+  ],
+  "pid": {
+    "tags": ["XT", "SXT", "W", "XV (ISA)", "PT (ISA)", "TT (ISA)"],
+    "symbol_svg_decktwin": "https://decktwin.com/assets/subsea-tree-rk7vc5Kd.svg",
+    "symbol_pages": ["https://decktwin.com/symbols/ss-tree-vertical", "https://decktwin.com/symbols/ss-tree-horizontal"]
+  },
+  "plant_json_items_entry": {"tag": "TAG-1", "component": "subsea-tree", "position": [0, 0, 0]},
+  "typical_suppliers": ["OneSubsea (SLB)", "TechnipFMC", "Baker Hughes"],
+  "is_vendor_cad": false,
+  "access": {
+    "glb_download": "Free account required (personal use): https://decktwin.com/sign-up?next=%2Fcomponents%2Fsubsea-tree . Page also offers STEP/STL radios in the same download bar. GLB is generated in the signed-in browser from set parameters; it is NOT embedded in the page HTML (SPA shell + lazy per-component JS chunks). Not downloaded in this archive.",
+    "source_code": "Higher plans only: https://decktwin.com/contact",
+    "public_binaries_blocked_in_sandbox": [
+      "https://decktwin.com/thumbs/subsea-tree.webp",
+      "https://decktwin.com/og/components/subsea-tree.jpg",
+      "https://decktwin.com/assets/subsea-tree-rk7vc5Kd.svg"
+    ],
+    "note": "Viewer JS chunks (e.g. /assets/index-BWMBt1Hy.js and per-component chunks) are Deck Twin's delivered web code; this archive does not extract or reverse-engineer their parametric source from them — that source is in higher plans."
+  },
+  "status": "data-captured (markdown + structured facts). No GLB/model yet: pending account-holder download/upload or confirmation to build an independent reconstruction like the knife-gate-valve archive."
+}
