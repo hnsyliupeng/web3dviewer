@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "29/228 markdown files downloaded (valves 15/15, vessels 11/11, environment 2/2, plus subsea-tree 1/1 of its siblings already archived). Remaining categories: piping 31, thermal 12, rotating 18, wellhead 10, drilling 11 remaining (subsea-tree done), instruments 15, safety 30, structure 15, electrical 12, interiors 11, lifting 8, packages 12, onshore 14.",
+  "progress": "60/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, safety 30, structure 15, thermal 12, wellhead 10.",
   "files": [
     {
       "slug": "air-receiver",
@@ -18,6 +18,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/ball-valve.md",
       "bytes": 4242,
       "sha256": "7ee73e8405b612cf5515fb4c27e6dffef00b184aaef4a68b4be762a760161362"
+    },
+    {
+      "slug": "basket-strainer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/basket-strainer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/basket-strainer.md",
+      "bytes": 2596,
+      "sha256": "0d6ca1ab80a2d135de38c5c86e35de0340a4499a5eccbea21069ebd210da7704"
+    },
+    {
+      "slug": "blind-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/blind-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/blind-flange.md",
+      "bytes": 2352,
+      "sha256": "55fd74e08d764c204f1970085d7998954aa80a18334b05215292f0cd75af5eb9"
     },
     {
       "slug": "blowdown-valve",
@@ -84,12 +100,28 @@
       "sha256": "0ea8ad3dbd44d8ab975adff7281ba3309562ec6bf07a67086e32e0e10336a3f6"
     },
     {
+      "slug": "drain-hub",
+      "category": "piping",
+      "url": "https://decktwin.com/r/drain-hub.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/drain-hub.md",
+      "bytes": 2421,
+      "sha256": "eae950bb72d7809e6be9ddb44a4c9d8b433df7067d75fdabd21b004719be493c"
+    },
+    {
       "slug": "dual-plate-check-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/dual-plate-check-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/dual-plate-check-valve.md",
       "bytes": 2640,
       "sha256": "8e5ef37108ebeccc0f28d31de9056105bc69034a3c239b5c7c22e989501166f2"
+    },
+    {
+      "slug": "elbow",
+      "category": "piping",
+      "url": "https://decktwin.com/r/elbow.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/elbow.md",
+      "bytes": 4302,
+      "sha256": "b934d717e2d160765d29affe96246bcf39a9fffa376aa8af0a3804b099db5204"
     },
     {
       "slug": "esd-valve",
@@ -100,12 +132,44 @@
       "sha256": "5954358db9f74382cb45d47dc07022b827f130bed50d5d3c73eb3cb095096a4d"
     },
     {
+      "slug": "expansion-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/expansion-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/expansion-joint.md",
+      "bytes": 2790,
+      "sha256": "91329edc9ca425284df71f7d15f2210f3a13497b15c6727673d5ea61bdcd7e05"
+    },
+    {
       "slug": "filter-separator",
       "category": "vessels",
       "url": "https://decktwin.com/r/filter-separator.md",
       "local": "assets/decktwin-catalog/downloads/markdown/filter-separator.md",
       "bytes": 3274,
       "sha256": "ad03ca79449bf3538a86725aff918c04d0cf991bb88d771d36c288d9f11c8698"
+    },
+    {
+      "slug": "flanged-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/flanged-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flanged-joint.md",
+      "bytes": 2542,
+      "sha256": "f7f890bd98aecc65b4fa2e20c75e51b2a0a5b971d17c4fcb60edf5eb1dded287"
+    },
+    {
+      "slug": "flexible-hose",
+      "category": "piping",
+      "url": "https://decktwin.com/r/flexible-hose.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flexible-hose.md",
+      "bytes": 4327,
+      "sha256": "8837f434d0068f6f464c26523f9eb4dc7f567480ea55a1bd8c2661d7f4a1bbf3"
+    },
+    {
+      "slug": "gasket",
+      "category": "piping",
+      "url": "https://decktwin.com/r/gasket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gasket.md",
+      "bytes": 2560,
+      "sha256": "23218d35dc204a41e4683c44f42b8eaa72d8bd44c465ef0e32566092cb316e1e"
     },
     {
       "slug": "gate-valve",
@@ -124,6 +188,14 @@
       "sha256": "36ac2551d45e9debc1d77b6cbe2c29eb54bc66b850ce07af51682994d2ee0f35"
     },
     {
+      "slug": "hammer-union",
+      "category": "piping",
+      "url": "https://decktwin.com/r/hammer-union.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hammer-union.md",
+      "bytes": 3553,
+      "sha256": "0a4bec322bf5bd49f7cc1d060cd8315a3279b19a01de7f356ff783d22e39f708"
+    },
+    {
       "slug": "horizontal-separator",
       "category": "vessels",
       "url": "https://decktwin.com/r/horizontal-separator.md",
@@ -132,12 +204,28 @@
       "sha256": "2749a1f6a134822f154e166f89232897d247c3c41891ffeca08d126f37056d07"
     },
     {
+      "slug": "insulating-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/insulating-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/insulating-joint.md",
+      "bytes": 2864,
+      "sha256": "1bc6dea055aae9e9e04a01580d5809017e520a6b9b40c1926234e79a1a0818a7"
+    },
+    {
       "slug": "knife-gate-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/knife-gate-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/knife-gate-valve.md",
       "bytes": 3264,
       "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e"
+    },
+    {
+      "slug": "lap-joint-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/lap-joint-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lap-joint-flange.md",
+      "bytes": 2669,
+      "sha256": "e01836be57dd18e4db02a122bf658392333f58acb1356bfdd96ddc1effc2055c"
     },
     {
       "slug": "motor-operated-valve",
@@ -164,6 +252,38 @@
       "sha256": "e2b86949b238b360daa2e013d8b101a06bd3a0ddb49912ca067676ff22630f37"
     },
     {
+      "slug": "olet",
+      "category": "piping",
+      "url": "https://decktwin.com/r/olet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/olet.md",
+      "bytes": 3446,
+      "sha256": "468385eb7868a0b0ce0e99c977f88b2a7830aa413856788582b34a6267b36da9"
+    },
+    {
+      "slug": "pipe-clamp",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-clamp.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-clamp.md",
+      "bytes": 2384,
+      "sha256": "6887f8338983c892d3a26277a3a8a298d27cba8e586bd1ae71f8045d8a2cfb4a"
+    },
+    {
+      "slug": "pipe-spool",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-spool.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-spool.md",
+      "bytes": 2897,
+      "sha256": "33beacec6d3b27c7dd17d5d692a35a9c9e84c2f6a209d1bc376035f14597fe56"
+    },
+    {
+      "slug": "pipe-support",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-support.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-support.md",
+      "bytes": 2351,
+      "sha256": "6260d23a83b7d3aa474ea8dd2da93cd0ae819f9fc7372d20048e6c034f1fb4ea"
+    },
+    {
       "slug": "plug-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/plug-valve.md",
@@ -180,12 +300,52 @@
       "sha256": "bc446b8a4bca2f9ea4ba568fb315576ef57c11c0d331d1766abbafde758d7210"
     },
     {
+      "slug": "reducer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/reducer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reducer.md",
+      "bytes": 2883,
+      "sha256": "d72c1c7a8396402e8e2f778224cbd641e852739b9e15eaa3150304890c702336"
+    },
+    {
+      "slug": "restriction-orifice",
+      "category": "piping",
+      "url": "https://decktwin.com/r/restriction-orifice.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/restriction-orifice.md",
+      "bytes": 3966,
+      "sha256": "fee930669790ea3f72e93e28c4a0bf808594d905e375e5242e8ba8efc90e342f"
+    },
+    {
+      "slug": "rupture-disc",
+      "category": "piping",
+      "url": "https://decktwin.com/r/rupture-disc.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/rupture-disc.md",
+      "bytes": 5137,
+      "sha256": "c621fc09c2a973296e20e56a591c57d81aaeca4dab48163d130630d2181a2490"
+    },
+    {
+      "slug": "sight-glass",
+      "category": "piping",
+      "url": "https://decktwin.com/r/sight-glass.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/sight-glass.md",
+      "bytes": 3534,
+      "sha256": "07bbca97c93725393ffead330141a5df4e80cfbfd1d87dfd84cd4c58b79f2ea9"
+    },
+    {
       "slug": "sky",
       "category": "environment",
       "url": "https://decktwin.com/r/sky.md",
       "local": "assets/decktwin-catalog/downloads/markdown/sky.md",
       "bytes": 1764,
       "sha256": "3aea4a3304dfc9985beacda709b68e166d7f87f74549c54f933fcd7e42b1c673"
+    },
+    {
+      "slug": "slip-on-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/slip-on-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/slip-on-flange.md",
+      "bytes": 4464,
+      "sha256": "bdacb6f18ba1d2c92ecc807a009545675645dad5b9c1fa18689f2dedb7a6e425"
     },
     {
       "slug": "slug-catcher",
@@ -196,6 +356,30 @@
       "sha256": "fcd6373443474d8929b01b313e3db0efb512eab03bb61cbd557bfa03fccb1b44"
     },
     {
+      "slug": "small-bore-fitting",
+      "category": "piping",
+      "url": "https://decktwin.com/r/small-bore-fitting.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/small-bore-fitting.md",
+      "bytes": 4972,
+      "sha256": "282635e302de37bff976d5083b8350ffd2248a80a7f92dac65a3b6daad948415"
+    },
+    {
+      "slug": "socket-weld-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/socket-weld-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/socket-weld-flange.md",
+      "bytes": 2569,
+      "sha256": "88783135424e2da55046f3bf538e99484e9fba1e76578e4f36cc4ae97b00bcab"
+    },
+    {
+      "slug": "spectacle-blind",
+      "category": "piping",
+      "url": "https://decktwin.com/r/spectacle-blind.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/spectacle-blind.md",
+      "bytes": 2658,
+      "sha256": "19eac22e09459f10fd32afb64ef653394a9fdf1c0c1082e46416616e5bdf97c6"
+    },
+    {
       "slug": "spherical-tank",
       "category": "vessels",
       "url": "https://decktwin.com/r/spherical-tank.md",
@@ -204,12 +388,28 @@
       "sha256": "7ebc32033ecfa9e71c517558920f93f4ae03f3d226c3c6974f6a3860a3b2194c"
     },
     {
+      "slug": "steam-trap",
+      "category": "piping",
+      "url": "https://decktwin.com/r/steam-trap.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steam-trap.md",
+      "bytes": 4165,
+      "sha256": "467c047569e30940c87969fb8f94905cf072c7bffe059d23ca9e17fa895bc6c9"
+    },
+    {
       "slug": "storage-tank",
       "category": "vessels",
       "url": "https://decktwin.com/r/storage-tank.md",
       "local": "assets/decktwin-catalog/downloads/markdown/storage-tank.md",
       "bytes": 3304,
       "sha256": "240f19e151963d920cc7f3f45af2d6eee5834dfd50df47d3ccbc5f7c20051ca3"
+    },
+    {
+      "slug": "stud-bolt-set",
+      "category": "piping",
+      "url": "https://decktwin.com/r/stud-bolt-set.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/stud-bolt-set.md",
+      "bytes": 2182,
+      "sha256": "825303f3469ca36062e7388494298428a0e8b3ebc3bed4bc0449df2013f256b4"
     },
     {
       "slug": "subsea-tree",
@@ -228,12 +428,60 @@
       "sha256": "fd45809d6761c1e09094ac14f7603e6f73bf816ea33836d921ecde6c646c1a8a"
     },
     {
+      "slug": "swivel-ring-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/swivel-ring-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/swivel-ring-flange.md",
+      "bytes": 2872,
+      "sha256": "7eb5559020b795844cb9d55f10bedeb90cc9e47abb80bca8e3ebae8ce6036a7a"
+    },
+    {
+      "slug": "tee",
+      "category": "piping",
+      "url": "https://decktwin.com/r/tee.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/tee.md",
+      "bytes": 2811,
+      "sha256": "132abee0fd242a8b89f53a22d50004053b157bf616a95f6cebb03a2b90b50cbe"
+    },
+    {
+      "slug": "threaded-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/threaded-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/threaded-flange.md",
+      "bytes": 5182,
+      "sha256": "afae8deab76a606f5fbe33c59d4962f08f03596450601cae0fe8a951868b88d6"
+    },
+    {
+      "slug": "utility-station",
+      "category": "piping",
+      "url": "https://decktwin.com/r/utility-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/utility-station.md",
+      "bytes": 2758,
+      "sha256": "22f442e2a19ae82c91d8a3821f706a0238446a1148cd5f6d3398f485595c7a3e"
+    },
+    {
       "slug": "vertical-separator",
       "category": "vessels",
       "url": "https://decktwin.com/r/vertical-separator.md",
       "local": "assets/decktwin-catalog/downloads/markdown/vertical-separator.md",
       "bytes": 3498,
       "sha256": "b71af25692cd040334011fd0b904f6e1db3fff95f7e8042af9e71f3005bf713c"
+    },
+    {
+      "slug": "weld-neck-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/weld-neck-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/weld-neck-flange.md",
+      "bytes": 2731,
+      "sha256": "087513d95688da7a2f55c6fcdefdc5327ac60040e25a84f4696ac8b1ff26c8a5"
+    },
+    {
+      "slug": "y-strainer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/y-strainer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/y-strainer.md",
+      "bytes": 2371,
+      "sha256": "2291e9e865d919ac87b7d81cb98e2ad37cb373b164d81d9217e3bf57587fb9be"
     }
   ]
 }
