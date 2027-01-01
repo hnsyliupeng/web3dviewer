@@ -1,8 +1,16 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "123/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, onshore 14, packages 12, structure 15, thermal 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "138/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, onshore 14, packages 12, thermal 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
+    {
+      "slug": "access-platform",
+      "category": "structure",
+      "url": "https://decktwin.com/r/access-platform.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/access-platform.md",
+      "bytes": 4176,
+      "sha256": "e2531e386b9e2b40ebdc2a15a8d7d8696451a1b06035d5f680c3b293e026d309"
+    },
     {
       "slug": "acoustic-gas-leak-detector",
       "category": "safety",
@@ -92,6 +100,14 @@
       "sha256": "a2a84e14a87f4dca0189c08f6b7f070ca534bdfa317f5bebe19e1b72b7d21f96"
     },
     {
+      "slug": "bridge",
+      "category": "structure",
+      "url": "https://decktwin.com/r/bridge.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bridge.md",
+      "bytes": 2858,
+      "sha256": "b7a0b5ffe8fe64971f4766617796d8dbc78941ce36edb90f14a4024cedfb672d"
+    },
+    {
       "slug": "bullet-tank",
       "category": "vessels",
       "url": "https://decktwin.com/r/bullet-tank.md",
@@ -106,6 +122,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/butterfly-valve.md",
       "bytes": 4647,
       "sha256": "c56ed6e8ee89910063e9935031c17d7a9d2d8dbd769744fd7e310e1f8f244e17"
+    },
+    {
+      "slug": "cable-tray",
+      "category": "structure",
+      "url": "https://decktwin.com/r/cable-tray.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cable-tray.md",
+      "bytes": 2543,
+      "sha256": "e803c6af27940a5f314681aa11e0061bbd08f8cc025d6051d0cc1bc5fe25a243"
+    },
+    {
+      "slug": "caisson",
+      "category": "structure",
+      "url": "https://decktwin.com/r/caisson.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/caisson.md",
+      "bytes": 3000,
+      "sha256": "347470a71ffef8c37ee390ce818596cc362a14563446449cbe489add89fc6db5"
     },
     {
       "slug": "cartridge-filter",
@@ -170,6 +202,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/coriolis-flowmeter.md",
       "bytes": 2768,
       "sha256": "51a759aabae79ca0b9b1ef1ef86031d016b30a9246b4d23f1081d5f3c4cb22cc"
+    },
+    {
+      "slug": "deck-module",
+      "category": "structure",
+      "url": "https://decktwin.com/r/deck-module.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deck-module.md",
+      "bytes": 4694,
+      "sha256": "e6d5e02e23a83c6be16f19f4cec034f19a75fdeeff98600f6bf8873259790fe0"
     },
     {
       "slug": "deluge-nozzle",
@@ -404,6 +444,14 @@
       "sha256": "36ac2551d45e9debc1d77b6cbe2c29eb54bc66b850ce07af51682994d2ee0f35"
     },
     {
+      "slug": "grating-panel",
+      "category": "structure",
+      "url": "https://decktwin.com/r/grating-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/grating-panel.md",
+      "bytes": 2292,
+      "sha256": "c382ec9bc68f864f8e37d39470fefe16d29d32cf34eda9d36c4fdd4662218e0c"
+    },
+    {
       "slug": "guided-wave-radar",
       "category": "instruments",
       "url": "https://decktwin.com/r/guided-wave-radar.md",
@@ -420,12 +468,28 @@
       "sha256": "0a4bec322bf5bd49f7cc1d060cd8315a3279b19a01de7f356ff783d22e39f708"
     },
     {
+      "slug": "handrail",
+      "category": "structure",
+      "url": "https://decktwin.com/r/handrail.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/handrail.md",
+      "bytes": 2372,
+      "sha256": "9aebb40bb082947cbe13e2fb6d115766f02f8a6c01c152db7c140fef6a5d1f7a"
+    },
+    {
       "slug": "heat-detector",
       "category": "safety",
       "url": "https://decktwin.com/r/heat-detector.md",
       "local": "assets/decktwin-catalog/downloads/markdown/heat-detector.md",
       "bytes": 2217,
       "sha256": "2a9284517bea2b8b1658a36ad35fea2365f7cf7645d9de9bd2059f6f6bc06cf2"
+    },
+    {
+      "slug": "helideck",
+      "category": "structure",
+      "url": "https://decktwin.com/r/helideck.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/helideck.md",
+      "bytes": 4883,
+      "sha256": "23dd9b2de10707d155e4935d1fc1543eb9e4728fcd112ca6eac3a399d0033979"
     },
     {
       "slug": "horizontal-separator",
@@ -460,12 +524,28 @@
       "sha256": "1bc6dea055aae9e9e04a01580d5809017e520a6b9b40c1926234e79a1a0818a7"
     },
     {
+      "slug": "jacket",
+      "category": "structure",
+      "url": "https://decktwin.com/r/jacket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/jacket.md",
+      "bytes": 3715,
+      "sha256": "06f92f380a427ca49c3ddd82da8080d12ae2243355e303df59a38e4c725992e1"
+    },
+    {
       "slug": "knife-gate-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/knife-gate-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/knife-gate-valve.md",
       "bytes": 3264,
       "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e"
+    },
+    {
+      "slug": "ladder",
+      "category": "structure",
+      "url": "https://decktwin.com/r/ladder.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ladder.md",
+      "bytes": 2295,
+      "sha256": "036cc9632aea611e226c6bc849ee20a18802d91dc3d53febd58c13c96d086db4"
     },
     {
       "slug": "lap-joint-flange",
@@ -532,6 +612,14 @@
       "sha256": "4edeaa0a470b9aac8980f4a53c396f9dfcbe1b2a5bdc3293c515240cdaabf4e4"
     },
     {
+      "slug": "module-frame",
+      "category": "structure",
+      "url": "https://decktwin.com/r/module-frame.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/module-frame.md",
+      "bytes": 2753,
+      "sha256": "3562c0d7e750c0661c07469f8166c188a5379324cb5b0f7c64da7cd852609868"
+    },
+    {
       "slug": "motor-operated-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/motor-operated-valve.md",
@@ -594,6 +682,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/pipe-clamp.md",
       "bytes": 2384,
       "sha256": "6887f8338983c892d3a26277a3a8a298d27cba8e586bd1ae71f8045d8a2cfb4a"
+    },
+    {
+      "slug": "pipe-rack",
+      "category": "structure",
+      "url": "https://decktwin.com/r/pipe-rack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-rack.md",
+      "bytes": 3001,
+      "sha256": "b5f2ae0a005868ad7f638f18f207384d78f1902ab18e280491b093b8a32d6ecb"
     },
     {
       "slug": "pipe-spool",
@@ -804,12 +900,36 @@
       "sha256": "7ebc32033ecfa9e71c517558920f93f4ae03f3d226c3c6974f6a3860a3b2194c"
     },
     {
+      "slug": "stair",
+      "category": "structure",
+      "url": "https://decktwin.com/r/stair.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/stair.md",
+      "bytes": 2379,
+      "sha256": "86e1b57dc7d8e169a07419e6b7ffca00fc577be714d5f407ffc19736efeea417"
+    },
+    {
       "slug": "steam-trap",
       "category": "piping",
       "url": "https://decktwin.com/r/steam-trap.md",
       "local": "assets/decktwin-catalog/downloads/markdown/steam-trap.md",
       "bytes": 4165,
       "sha256": "467c047569e30940c87969fb8f94905cf072c7bffe059d23ca9e17fa895bc6c9"
+    },
+    {
+      "slug": "steel-beam",
+      "category": "structure",
+      "url": "https://decktwin.com/r/steel-beam.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steel-beam.md",
+      "bytes": 2300,
+      "sha256": "b747e3be35d4c28eb7d510319da08c1157e5b78cbb32c266f6ce219175d3207d"
+    },
+    {
+      "slug": "steel-column",
+      "category": "structure",
+      "url": "https://decktwin.com/r/steel-column.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steel-column.md",
+      "bytes": 2470,
+      "sha256": "7351f3c34b60b180f97040b0af05d65b7061a65bcefab957eeef973e38125839"
     },
     {
       "slug": "storage-tank",

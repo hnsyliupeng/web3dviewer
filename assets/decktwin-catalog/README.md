@@ -46,6 +46,6 @@ python3 assets/decktwin-catalog/tools/download_all_decktwin.py --glb-checklist
 - GLB 对全站统一为“免费账号、个人使用”，源代码在付费高计划内；本目录不含源代码、不绕过登录。
 - 进度 2027-01-01：Valves 类 15/15 个官方 Markdown 已下载入 `downloads/markdown/`（含哈希清单 `downloads/download-manifest.json`）；其余 213 个按分类逐批以同样方式补下，或在你的机器上用 `--public` 一次取齐。
 - **GLB 完整性审查（2027-01-01）**：官方 GLB **0/228** 已下载（228 个均需免费账号登录后在组件页生成下载）；仓内仅 2 个本地重建 GLB（knife-gate、subsea-tree），不计入官方下载。明细与复跑方法见 [`GLB-AUDIT.md`](GLB-AUDIT.md) 与 `tools/audit_glb_completeness.py`（输出 `data/glb-audit.json`）。
-- 进度更新 2027-01-01：已下载 Markdown **123/228**（完整分类：environment 2/2、instruments 15/15、piping 31/31、rotating 18/18、safety 30/30、valves 15/15、vessels 11/11，另含已建档的 subsea-tree）；剩余分类：drilling 11、electrical 12、interiors 11、lifting 8、onshore 14、packages 12、structure 15、thermal 12、wellhead 10——继续逐批下或在本机 `--public` 一次取齐。
+- 进度更新 2027-01-01：已下载 Markdown **138/228**（完整分类：environment 2/2、instruments 15/15、piping 31/31、rotating 18/18、safety 30/30、structure 15/15、valves 15/15、vessels 11/11，另含已建档的 subsea-tree）；剩余分类：drilling 11、electrical 12、interiors 11、lifting 8、onshore 14、packages 12、thermal 12、wellhead 10——继续逐批下或在本机 `--public` 一次取齐。
 - 已完整建档的组件：`knife-gate-valve`、`subsea-tree`（见 `../knife-gate-valve/`、`../subsea-tree/`，PR #15）；
   其余模型在你的机器完成下载后，如需逐个做参数化归档/可视化报告，按同样模式增量进行即可。

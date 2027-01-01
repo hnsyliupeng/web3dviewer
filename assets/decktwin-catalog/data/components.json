@@ -2238,7 +2238,7 @@
       "thumbnail": "https://decktwin.com/thumbs/access-platform.webp",
       "og_image": "https://decktwin.com/og/components/access-platform.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "grating-panel",
@@ -2252,7 +2252,7 @@
       "thumbnail": "https://decktwin.com/thumbs/grating-panel.webp",
       "og_image": "https://decktwin.com/og/components/grating-panel.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "cable-tray",
@@ -2266,7 +2266,7 @@
       "thumbnail": "https://decktwin.com/thumbs/cable-tray.webp",
       "og_image": "https://decktwin.com/og/components/cable-tray.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "ladder",
@@ -2280,7 +2280,7 @@
       "thumbnail": "https://decktwin.com/thumbs/ladder.webp",
       "og_image": "https://decktwin.com/og/components/ladder.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "caisson",
@@ -2294,7 +2294,7 @@
       "thumbnail": "https://decktwin.com/thumbs/caisson.webp",
       "og_image": "https://decktwin.com/og/components/caisson.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "module-frame",
@@ -2308,7 +2308,7 @@
       "thumbnail": "https://decktwin.com/thumbs/module-frame.webp",
       "og_image": "https://decktwin.com/og/components/module-frame.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "handrail",
@@ -2322,7 +2322,7 @@
       "thumbnail": "https://decktwin.com/thumbs/handrail.webp",
       "og_image": "https://decktwin.com/og/components/handrail.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "deck-module",
@@ -2336,7 +2336,7 @@
       "thumbnail": "https://decktwin.com/thumbs/deck-module.webp",
       "og_image": "https://decktwin.com/og/components/deck-module.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "helideck",
@@ -2350,7 +2350,7 @@
       "thumbnail": "https://decktwin.com/thumbs/helideck.webp",
       "og_image": "https://decktwin.com/og/components/helideck.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "jacket",
@@ -2364,7 +2364,7 @@
       "thumbnail": "https://decktwin.com/thumbs/jacket.webp",
       "og_image": "https://decktwin.com/og/components/jacket.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pipe-rack",
@@ -2378,7 +2378,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pipe-rack.webp",
       "og_image": "https://decktwin.com/og/components/pipe-rack.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "bridge",
@@ -2392,7 +2392,7 @@
       "thumbnail": "https://decktwin.com/thumbs/bridge.webp",
       "og_image": "https://decktwin.com/og/components/bridge.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "stair",
@@ -2406,7 +2406,7 @@
       "thumbnail": "https://decktwin.com/thumbs/stair.webp",
       "og_image": "https://decktwin.com/og/components/stair.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "steel-beam",
@@ -2420,7 +2420,7 @@
       "thumbnail": "https://decktwin.com/thumbs/steel-beam.webp",
       "og_image": "https://decktwin.com/og/components/steel-beam.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "steel-column",
@@ -2434,7 +2434,7 @@
       "thumbnail": "https://decktwin.com/thumbs/steel-column.webp",
       "og_image": "https://decktwin.com/og/components/steel-column.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "analyser-shelter",
