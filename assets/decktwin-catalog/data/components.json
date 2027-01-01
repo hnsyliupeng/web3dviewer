@@ -1608,7 +1608,7 @@
       "thumbnail": "https://decktwin.com/thumbs/coriolis-flowmeter.webp",
       "og_image": "https://decktwin.com/og/components/coriolis-flowmeter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "dp-transmitter",
@@ -1622,7 +1622,7 @@
       "thumbnail": "https://decktwin.com/thumbs/dp-transmitter.webp",
       "og_image": "https://decktwin.com/og/components/dp-transmitter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "magnetic-flowmeter",
@@ -1636,7 +1636,7 @@
       "thumbnail": "https://decktwin.com/thumbs/magnetic-flowmeter.webp",
       "og_image": "https://decktwin.com/og/components/magnetic-flowmeter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "guided-wave-radar",
@@ -1650,7 +1650,7 @@
       "thumbnail": "https://decktwin.com/thumbs/guided-wave-radar.webp",
       "og_image": "https://decktwin.com/og/components/guided-wave-radar.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "magnetic-level-gauge",
@@ -1664,7 +1664,7 @@
       "thumbnail": "https://decktwin.com/thumbs/magnetic-level-gauge.webp",
       "og_image": "https://decktwin.com/og/components/magnetic-level-gauge.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "orifice-flowmeter",
@@ -1678,7 +1678,7 @@
       "thumbnail": "https://decktwin.com/thumbs/orifice-flowmeter.webp",
       "og_image": "https://decktwin.com/og/components/orifice-flowmeter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pressure-gauge",
@@ -1692,7 +1692,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pressure-gauge.webp",
       "og_image": "https://decktwin.com/og/components/pressure-gauge.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pressure-switch",
@@ -1706,7 +1706,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pressure-switch.webp",
       "og_image": "https://decktwin.com/og/components/pressure-switch.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pressure-transmitter",
@@ -1720,7 +1720,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pressure-transmitter.webp",
       "og_image": "https://decktwin.com/og/components/pressure-transmitter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "temperature-gauge",
@@ -1734,7 +1734,7 @@
       "thumbnail": "https://decktwin.com/thumbs/temperature-gauge.webp",
       "og_image": "https://decktwin.com/og/components/temperature-gauge.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "temperature-transmitter",
@@ -1748,7 +1748,7 @@
       "thumbnail": "https://decktwin.com/thumbs/temperature-transmitter.webp",
       "og_image": "https://decktwin.com/og/components/temperature-transmitter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "ultrasonic-flowmeter",
@@ -1762,7 +1762,7 @@
       "thumbnail": "https://decktwin.com/thumbs/ultrasonic-flowmeter.webp",
       "og_image": "https://decktwin.com/og/components/ultrasonic-flowmeter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "level-switch",
@@ -1776,7 +1776,7 @@
       "thumbnail": "https://decktwin.com/thumbs/level-switch.webp",
       "og_image": "https://decktwin.com/og/components/level-switch.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vibration-probe",
@@ -1790,7 +1790,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vibration-probe.webp",
       "og_image": "https://decktwin.com/og/components/vibration-probe.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vortex-flowmeter",
@@ -1804,7 +1804,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vortex-flowmeter.webp",
       "og_image": "https://decktwin.com/og/components/vortex-flowmeter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "acoustic-gas-leak-detector",

@@ -490,7 +490,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -510,7 +510,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+      "reconstruction_glb": null,
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1211,7 +1211,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1221,7 +1221,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1231,7 +1231,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1241,7 +1241,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1251,7 +1251,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1261,7 +1261,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1271,7 +1271,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1281,7 +1281,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1291,7 +1291,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1301,7 +1301,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1311,7 +1311,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1321,7 +1321,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1331,7 +1331,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1341,7 +1341,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
@@ -1351,7 +1351,7 @@
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
       "reconstruction_glb": null,
-      "markdown_downloaded": false,
+      "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
     {
