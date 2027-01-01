@@ -1,0 +1,2405 @@
+{
+  "generated": "2027-01-01",
+  "question": "Are the official Deck Twin GLB models completely downloaded into this repository?",
+  "verdict": "INCOMPLETE: 0/228 official GLBs present",
+  "totals": {
+    "components": 228,
+    "official_glb_downloaded": 0,
+    "official_glb_missing": 228,
+    "local_reconstructions": 2,
+    "glb_files_in_repo": 2
+  },
+  "by_category": {
+    "drilling": {
+      "total": 12,
+      "official": 0,
+      "reconstruction": 1
+    },
+    "electrical": {
+      "total": 12,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "environment": {
+      "total": 2,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "instruments": {
+      "total": 15,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "interiors": {
+      "total": 11,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "lifting": {
+      "total": 8,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "onshore": {
+      "total": 14,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "packages": {
+      "total": 12,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "piping": {
+      "total": 31,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "rotating": {
+      "total": 18,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "safety": {
+      "total": 30,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "structure": {
+      "total": 15,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "thermal": {
+      "total": 12,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "valves": {
+      "total": 15,
+      "official": 0,
+      "reconstruction": 1
+    },
+    "vessels": {
+      "total": 11,
+      "official": 0,
+      "reconstruction": 0
+    },
+    "wellhead": {
+      "total": 10,
+      "official": 0,
+      "reconstruction": 0
+    }
+  },
+  "glb_inventory": [
+    {
+      "path": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+      "kind": "reconstruction",
+      "bytes": 740700,
+      "sha256": "5267e187d5fcd2e905540395d1c192ee8178cc4549f76567ba9d93c589a446b7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 23,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/subsea-tree/model/subsea-tree-reconstruction-default.glb",
+      "kind": "reconstruction",
+      "bytes": 683044,
+      "sha256": "988e8f730ba0ea0b297e9217be6a30c87c1c18933deb81f652434977e458663c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 127,
+      "generator": "THREE.GLTFExporter"
+    }
+  ],
+  "components": [
+    {
+      "slug": "basket-strainer",
+      "title": "Basket strainer",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "expansion-joint",
+      "title": "Bellows expansion joint",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "blind-flange",
+      "title": "Blind flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "olet",
+      "title": "Branch outlet (olet)",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "elbow",
+      "title": "Elbow",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "flanged-joint",
+      "title": "Flanged joint",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "flexible-hose",
+      "title": "Flexible hose assembly",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gasket",
+      "title": "Gasket",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hammer-union",
+      "title": "Hammer union (Fig 1502)",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "insulating-joint",
+      "title": "Insulating joint",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "lap-joint-flange",
+      "title": "Lap-joint flange and stub end",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "drain-hub",
+      "title": "Open drain hub / tundish",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipe-clamp",
+      "title": "Pipe clamp",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipe-spool",
+      "title": "Pipe spool",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipe-support",
+      "title": "Pipe support",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "reducer",
+      "title": "Reducer",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "restriction-orifice",
+      "title": "Restriction orifice",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "rupture-disc",
+      "title": "Rupture disc (rupture disk) assembly",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "sight-glass",
+      "title": "Sight glass",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "slip-on-flange",
+      "title": "Slip-on flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "small-bore-fitting",
+      "title": "Small-bore forged fitting",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "socket-weld-flange",
+      "title": "Socket-weld flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "spectacle-blind",
+      "title": "Spectacle blind",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "steam-trap",
+      "title": "Steam trap",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "stud-bolt-set",
+      "title": "Stud bolt set",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "swivel-ring-flange",
+      "title": "Swivel-ring flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "tee",
+      "title": "Tee",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "threaded-flange",
+      "title": "Threaded flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "utility-station",
+      "title": "Utility station",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "weld-neck-flange",
+      "title": "Weld-neck flange",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "y-strainer",
+      "title": "Y-strainer",
+      "category": "piping",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "ball-valve",
+      "title": "Ball valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "blowdown-valve",
+      "title": "Blowdown valve (BDV)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "butterfly-valve",
+      "title": "Butterfly valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "control-valve",
+      "title": "Control valve (globe)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "dual-plate-check-valve",
+      "title": "Dual-plate check valve (wafer)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "esd-valve",
+      "title": "Emergency shutdown valve (ESDV)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gate-valve",
+      "title": "Gate valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "globe-valve",
+      "title": "Globe valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "knife-gate-valve",
+      "title": "Knife gate valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "motor-operated-valve",
+      "title": "Motor-operated valve (MOV)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "needle-valve",
+      "title": "Needle valve (instrument)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "check-valve-piston",
+      "title": "Piston lift check valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "plug-valve",
+      "title": "Plug valve (lubricated)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pressure-safety-valve",
+      "title": "Pressure safety valve (PSV)",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "swing-check-valve",
+      "title": "Swing check valve",
+      "category": "valves",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "air-receiver",
+      "title": "Air / nitrogen receiver",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "storage-tank",
+      "title": "Atmospheric storage tank (API 650)",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cartridge-filter",
+      "title": "Cartridge filter / coalescer housing",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "slug-catcher",
+      "title": "Finger-type slug catcher",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "filter-separator",
+      "title": "Gas filter-separator",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "horizontal-separator",
+      "title": "Horizontal separator",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "bullet-tank",
+      "title": "LPG / propane bullet tank",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "spherical-tank",
+      "title": "LPG sphere",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "column",
+      "title": "Trayed / packed column",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vertical-separator",
+      "title": "Vertical separator / scrubber",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "desander",
+      "title": "Wellhead cyclonic desander",
+      "category": "vessels",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "air-cooled-exchanger",
+      "title": "Air-cooled exchanger (fin-fan)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vent-stack",
+      "title": "Cold vent stack",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cooling-tower",
+      "title": "Cooling tower (induced draft, counterflow)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "electric-heater",
+      "title": "Electric process heater",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fired-heater",
+      "title": "Fired heater (vertical cylindrical)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "flare-boom",
+      "title": "Flare boom",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "flare-stack",
+      "title": "Flare stack (self-supported, guyed or derrick)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "plate-heat-exchanger",
+      "title": "Gasketed plate heat exchanger (plate and frame)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hairpin-exchanger",
+      "title": "Hairpin (double-pipe) exchanger",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "printed-circuit-heat-exchanger",
+      "title": "Printed-circuit heat exchanger (PCHE)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "shell-and-tube-exchanger",
+      "title": "Shell-and-tube exchanger",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vent-boom",
+      "title": "Vent boom (cold vent)",
+      "category": "thermal",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "centrifugal-compressor",
+      "title": "Centrifugal compressor package",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "centrifugal-fan",
+      "title": "Centrifugal fan (belt driven)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "centrifugal-pump",
+      "title": "Centrifugal pump (OH2)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "metering-pump",
+      "title": "Diaphragm metering pump",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pump-drive-engine",
+      "title": "Diesel engine V12 to V20 (pump drive / GenDrive)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "diesel-firewater-pump",
+      "title": "Diesel firewater pump (NFPA 20)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "diesel-generator",
+      "title": "Diesel generator set (emergency / standby)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "electric-motor",
+      "title": "Electric motor (IEC TEFC)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gas-turbine-generator",
+      "title": "Gas turbine generator (API 616)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gas-turbine-compressor",
+      "title": "Gas-turbine-driven compressor train",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "between-bearings-pump",
+      "title": "Multistage pump (BB3)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "screw-compressor",
+      "title": "Oil-injected screw compressor package (API 619)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "progressive-cavity-pump",
+      "title": "Progressive cavity pump",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "reciprocating-compressor",
+      "title": "Reciprocating compressor",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "reciprocating-pump",
+      "title": "Reciprocating plunger pump (triplex)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "submersible-pump",
+      "title": "Submersible caisson pump",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vertical-inline-pump",
+      "title": "Vertical inline pump (OH3)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vertical-turbine-pump",
+      "title": "Vertical turbine caisson pump (VS1)",
+      "category": "rotating",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "bop-stack",
+      "title": "BOP stack (surface)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "choke-and-kill-manifold",
+      "title": "Choke and kill lines with HCR valves (BOP side)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "christmas-tree",
+      "title": "Christmas tree (surface, API 6A)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pig-launcher",
+      "title": "Pig launcher / receiver",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "drilling-derrick",
+      "title": "Platform drilling derrick",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "production-manifold",
+      "title": "Production / test manifold",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "riser",
+      "title": "Riser top section",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "wellhead-housing",
+      "title": "Wellhead (casing head and spools)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "choke-valve",
+      "title": "Wellhead choke (API 6A)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "wellhead-control-panel",
+      "title": "Wellhead control panel (WHCP)",
+      "category": "wellhead",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "mud-tank",
+      "title": "Active mud tank",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cement-unit",
+      "title": "Cementing unit (twin pump skid)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "choke-manifold",
+      "title": "Choke & kill manifold",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "coiled-tubing-unit",
+      "title": "Coiled-tubing unit (reel, cabin, power pack)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "mud-pump",
+      "title": "Drilling mud pump",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipe-handling-catwalk",
+      "title": "Pipe-handling catwalk & V-door ramp",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "plem",
+      "title": "Pipeline end manifold (PLEM)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "plet",
+      "title": "Pipeline end termination (PLET)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "shale-shaker",
+      "title": "Shale shaker (linear motion)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "subsea-manifold",
+      "title": "Subsea production manifold",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "subsea-tree",
+      "title": "Subsea Xmas tree (vertical or horizontal subsea christmas tree)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": "assets/subsea-tree/model/subsea-tree-reconstruction-default.glb",
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "umbilical-termination-assembly",
+      "title": "Umbilical termination assembly (UTA)",
+      "category": "drilling",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "coriolis-flowmeter",
+      "title": "Coriolis flowmeter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "dp-transmitter",
+      "title": "Differential pressure transmitter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "magnetic-flowmeter",
+      "title": "Electromagnetic flowmeter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "guided-wave-radar",
+      "title": "Guided wave radar level transmitter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "magnetic-level-gauge",
+      "title": "Magnetic level gauge",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "orifice-flowmeter",
+      "title": "Orifice flowmeter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pressure-gauge",
+      "title": "Pressure gauge",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pressure-switch",
+      "title": "Pressure switch",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pressure-transmitter",
+      "title": "Pressure transmitter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "temperature-gauge",
+      "title": "Temperature gauge",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "temperature-transmitter",
+      "title": "Temperature transmitter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "ultrasonic-flowmeter",
+      "title": "Ultrasonic flowmeter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "level-switch",
+      "title": "Vibrating fork level switch",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vibration-probe",
+      "title": "Vibration probes (API 670)",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vortex-flowmeter",
+      "title": "Vortex flowmeter",
+      "category": "instruments",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "acoustic-gas-leak-detector",
+      "title": "Acoustic (ultrasonic) gas leak detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "alarm-beacon",
+      "title": "Alarm beacon and sounder",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "aspirating-smoke-detector",
+      "title": "Aspirating smoke detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "breathing-apparatus-cabinet",
+      "title": "Breathing apparatus cabinet",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "deluge-nozzle",
+      "title": "Deluge nozzle / sprinkler head",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "deluge-valve-skid",
+      "title": "Deluge valve skid",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "emergency-telephone",
+      "title": "Emergency telephone",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "escape-sign",
+      "title": "Escape route and muster sign",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "emergency-light",
+      "title": "Ex emergency luminaire",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fire-blanket",
+      "title": "Fire blanket",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fire-extinguisher",
+      "title": "Fire extinguishers",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hose-reel",
+      "title": "Fire hose reel",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fire-monitor",
+      "title": "Fire monitor",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "first-aid-station",
+      "title": "First-aid station",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "heat-detector",
+      "title": "Heat detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hydrogen-detector",
+      "title": "Hydrogen gas detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "flame-detector",
+      "title": "IR3 flame detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "lifejacket-box",
+      "title": "Life jacket box (lifejacket storage)",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "life-ring",
+      "title": "Lifebuoy station",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "manual-call-point",
+      "title": "Manual call point",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "open-path-gas-detector",
+      "title": "Open-path gas detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pa-loudspeaker",
+      "title": "PA/GA horn loudspeaker",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fire-hydrant",
+      "title": "Pillar fire hydrant",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "point-gas-detector",
+      "title": "Point gas detector (flammable gas)",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "beam-smoke-detector",
+      "title": "Reflective beam smoke detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "safety-shower",
+      "title": "Safety shower and eyewash",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "smoke-detector",
+      "title": "Smoke detector",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "toxic-gas-panel",
+      "title": "Toxic gas detection panel",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "toxic-gas-detector",
+      "title": "Toxic gas detector (H2S, CO)",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "windsock",
+      "title": "Windsock",
+      "category": "safety",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "access-platform",
+      "title": "Access platform",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "grating-panel",
+      "title": "Bar grating panel",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cable-tray",
+      "title": "Cable tray run",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "ladder",
+      "title": "Caged ladder (ISO 14122-4)",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "caisson",
+      "title": "Deck-hung caisson",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "module-frame",
+      "title": "Equipment module frame",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "handrail",
+      "title": "Handrail run (ISO 14122-3)",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "deck-module",
+      "title": "Offshore deck module",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "helideck",
+      "title": "Offshore helideck (CAP 437)",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "jacket",
+      "title": "Offshore steel jacket",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipe-rack",
+      "title": "Pipe rack",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "bridge",
+      "title": "Platform link bridge",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "stair",
+      "title": "Stair (ISO 14122-3)",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "steel-beam",
+      "title": "Steel beam",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "steel-column",
+      "title": "Steel column",
+      "category": "structure",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "analyser-shelter",
+      "title": "Analyzer shelter / analyser house (GRP)",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "e-house",
+      "title": "E-house / local equipment room",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "junction-box",
+      "title": "Junction box (Ex e)",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "lighting-mast",
+      "title": "Lighting mast / pole",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "lightning-protection-mast",
+      "title": "Lightning mast (lightning protection mast)",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "local-control-station",
+      "title": "Local control station",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "navigation-aid",
+      "title": "Navigation aid (lantern / fog signal)",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "neutral-earthing-resistor",
+      "title": "Neutral earthing resistor",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "transformer",
+      "title": "Power transformer (oil-immersed)",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "switchgear",
+      "title": "Switchgear / MCC line-up",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "ups-battery-cabinet",
+      "title": "UPS and battery cabinets",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "vfd-cabinet",
+      "title": "Variable frequency drive",
+      "category": "electrical",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "operator-chair",
+      "title": "24/7 operator chair",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "control-console",
+      "title": "Control room operator console",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "door",
+      "title": "Door set (fire, blast, sliding, roller shutter)",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cctv-camera",
+      "title": "Ex d CCTV camera (fixed / PTZ)",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "fire-alarm-panel",
+      "title": "Fire & gas alarm panel / ESD mimic panel",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "room",
+      "title": "Room shell (control room, LER, office)",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "desk",
+      "title": "Supervisor desk / meeting table",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "system-cabinet",
+      "title": "System cabinet row (DCS / SIS / F&G / server)",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "video-wall",
+      "title": "Video wall",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "wall-display",
+      "title": "Wall / ceiling display or panel PC",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "window",
+      "title": "Window (A60 / H120 / blast)",
+      "category": "interiors",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gas-cylinder-quad",
+      "title": "Gas cylinder quad (cylinder bundle)",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "shipping-container",
+      "title": "ISO shipping container",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "lifeboat-davit",
+      "title": "Lifeboat (TEMPSC) and gravity davit",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "monorail-hoist",
+      "title": "Monorail with chain hoist",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "cargo-basket",
+      "title": "Offshore cargo basket",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "tote-tank",
+      "title": "Offshore chemical tote tank",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pedestal-crane",
+      "title": "Offshore pedestal crane",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "davit-crane",
+      "title": "Pedestal davit crane (manual)",
+      "category": "lifting",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "chemical-injection-skid",
+      "title": "Chemical injection skid",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "compact-prover",
+      "title": "Compact piston prover",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hydrocyclone-package",
+      "title": "De-oiling hydrocyclone package",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hypochlorite-generator",
+      "title": "Electrochlorination (hypochlorite) package",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "metering-skid",
+      "title": "Fiscal metering skid",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hydraulic-power-unit",
+      "title": "Hydraulic power unit (HPU)",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "instrument-air-dryer",
+      "title": "Instrument air dryer package (twin-tower desiccant)",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "instrument-air-package",
+      "title": "Instrument air package (compressor, dryer and receiver)",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "nitrogen-generator",
+      "title": "Membrane nitrogen generator",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "water-filter-package",
+      "title": "Multimedia filter package",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "teg-regeneration",
+      "title": "TEG regeneration package",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "waste-injection-skid",
+      "title": "Waste injection skid (cuttings re-injection)",
+      "category": "packages",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "bund-wall",
+      "title": "Bund wall (concrete tank bund)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "gatehouse",
+      "title": "Gatehouse with boom barrier",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "hv-circuit-breaker",
+      "title": "HV circuit breaker (live tank SF6)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "disconnector",
+      "title": "HV disconnector with earthing switch",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "industrial-building",
+      "title": "Industrial building (portal frame)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "instrument-transformer",
+      "title": "Instrument transformer (CT / VT / CVT)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "marine-loading-arm",
+      "title": "Marine loading arm",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "oily-water-separator",
+      "title": "Oily-water separator (CPI)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "packaged-boiler",
+      "title": "Packaged fire-tube steam boiler",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "perimeter-fence",
+      "title": "Perimeter security fence",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "pipeline-valve-station",
+      "title": "Pipeline block-valve station",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "busbar-gantry",
+      "title": "Substation strain gantry",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "surge-arrester",
+      "title": "Surge arrester (station class)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "truck-loading-bay",
+      "title": "Truck loading bay (gantry)",
+      "category": "onshore",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": false,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "ocean",
+      "title": "Ocean",
+      "category": "environment",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    },
+    {
+      "slug": "sky",
+      "title": "Sky and lights",
+      "category": "environment",
+      "official_glb": null,
+      "official_glb_status": "missing-gated-signed-in-download",
+      "reconstruction_glb": null,
+      "markdown_downloaded": true,
+      "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
+    }
+  ],
+  "how_to_complete": [
+    "Account holder (free account) opens each component page signed in and downloads the GLB (browser-generated per params), or uploads the .glb files to the conversation.",
+    "Save official files as assets/decktwin-catalog/downloads/glb/<slug>.glb (or import per-component via --import-glb -> *-decktwin-original.glb).",
+    "Re-run this audit: python3 tools/audit_glb_completeness.py --write ; official count must reach 228/228.",
+    "Bulk helper on the holder machine: python3 tools/download_all_decktwin.py --glb-checklist"
+  ],
+  "why_missing": "Deck Twin serves GLB only to a signed-in browser session (generated per parameter set); /r/<slug>.json needs a bearer token. The sandbox egress proxy blocks decktwin.com entirely (HTTP 000, re-verified during this audit) and the page-text channel cannot carry binary GLB. No paywall was bypassed."
+}
