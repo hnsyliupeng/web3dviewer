@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deck Twin 全部模型展示（228）— web3dviewer</title>
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--panel2:#1c232e;--line:#2b333e;--txt:#e6edf3;--mut:#8b98a5;--acc:#f0883e;--acc2:#58a6ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.55 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+  header{padding:20px 22px 10px;border-bottom:1px solid var(--line)}
+  header h1{margin:0 0 4px;font-size:22px}
+  header p{margin:0;color:var(--mut)}
+  .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+  #q{flex:1 1 260px;max-width:460px;background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 12px;font-size:14px}
+  .chip{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:12.5px}
+  .chip:hover{color:var(--txt)}
+  .chip.on{background:var(--acc);border-color:var(--acc);color:#171008;font-weight:600}
+  #count{color:var(--mut);font-size:12.5px}
+  main{display:grid;grid-template-columns:minmax(0,1fr) 470px;gap:18px;padding:18px 22px;align-items:start}
+  @media (max-width:1150px){main{grid-template-columns:1fr}aside{position:static!important}}
+  #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;padding:0;color:var(--txt);font:inherit}
+  .card:hover{border-color:#485260}
+  .card.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+  .thumb{aspect-ratio:3/2;background:radial-gradient(120% 120% at 50% 20%,#232c38,#141a21);display:flex;align-items:center;justify-content:center;color:#54606c;font-size:44px;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .body{padding:9px 11px 11px}
+  .card h4{margin:0 0 2px;font-size:14px;line-height:1.35}
+  .card code{color:var(--acc2);font-size:12px}
+  .card .meta{color:var(--mut);font-size:12px;margin-top:3px}
+  aside{position:sticky;top:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  #viewerWrap{position:relative;aspect-ratio:16/10;background:#10151c}
+  #view{width:100%;height:100%;display:block}
+  #loadMsg,#viewFallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;color:var(--mut);padding:20px}
+  #loadMsg.show{display:flex}
+  #viewFallback.show{display:flex}
+  .vbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+  .vbar button{background:var(--panel2);border:1px solid var(--line);color:var(--txt);border-radius:6px;padding:4px 10px;cursor:pointer}
+  .vbar button:hover{border-color:#485260}
+  .vbar .sp{flex:1}
+  .info{padding:14px 16px 18px;max-height:52vh;overflow:auto}
+  .info h2{margin:0 0 2px;font-size:19px}
+  .info .slug{color:var(--acc2)}
+  .kv{display:grid;grid-template-columns:86px 1fr;gap:3px 10px;margin:10px 0;font-size:13px}
+  .kv dt{color:var(--mut)} .kv dd{margin:0}
+  .info h3{margin:16px 0 6px;font-size:13px;color:var(--acc);letter-spacing:.04em}
+  table{border-collapse:collapse;width:100%;font-size:12px}
+  th,td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top;word-break:break-word}
+  th{background:var(--panel2);color:var(--mut);font-weight:600}
+  td code{color:#d6deeb}
+  .info p{color:#c3ccd6;font-size:13px}
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .links a{background:var(--panel2);border:1px solid var(--line);color:var(--txt);text-decoration:none;border-radius:7px;padding:6px 12px;font-size:12.5px}
+  .links a:hover{border-color:var(--acc);color:var(--acc)}
+  footer{padding:14px 22px 26px;color:var(--mut);font-size:12.5px;border-top:1px solid var(--line)}
+  a{color:var(--acc2)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Deck Twin 全部模型完整展示（228）</h1>
+  <p>每个部件都能点开看三维模型：左侧全部 228 个模型（滚动后自动渲染缩略图），右侧固定查看器 + 参数 / 接口 / P&amp;ID / 标准——布局与官网组件页一致。</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜索：名称 / slug / 标准（如 API 6A）…">
+    <span id="chips"></span>
+    <span id="count"></span>
+  </div>
+</header>
+<main>
+  <section id="grid" aria-label="全部模型"></section>
+  <aside>
+    <div id="viewerWrap">
+      <canvas id="view"></canvas>
+      <div id="loadMsg">加载模型中…</div>
+      <div id="viewFallback">三维查看器未能加载（网络无法访问 CDN：jsdelivr）。<br>可直接下载该部件的重建 GLB（下方按钮）用本地查看器打开。</div>
+    </div>
+    <div class="vbar">
+      <label><input type="checkbox" id="optRotate" checked> 自动旋转</label>
+      <label><input type="checkbox" id="optWire"> 线框</label>
+      <button id="btnReset" type="button">重置视角</button>
+      <span class="sp"></span>
+      <button id="btnPrev" type="button">← 上一个</button>
+      <button id="btnNext" type="button">下一个 →</button>
+    </div>
+    <div class="info">
+      <h2 id="dTitle">—</h2>
+      <div><code class="slug" id="dSlug"></code></div>
+      <dl class="kv">
+        <dt>分类</dt><dd id="dCat"></dd>
+        <dt>标准</dt><dd id="dStd"></dd>
+        <dt>模型尺寸</dt><dd id="dSize"></dd>
+        <dt>连接</dt><dd id="dConn"></dd>
+        <dt>P&amp;ID 标签</dt><dd id="dTag"></dd>
+        <dt>供应商</dt><dd id="dSup"></dd>
+      </dl>
+      <h3>参数 PROPS</h3>
+      <div id="propsWrap"></div>
+      <h3>接口 PORTS</h3>
+      <div id="portsWrap"></div>
+      <h3>P&amp;ID 说明</h3>
+      <p id="dPid"></p>
+      <div class="links">
+        <a id="lnkGlb" href="#" download>下载重建 GLB</a>
+        <a id="lnkMd" href="#" target="_blank" rel="noopener">查看归档规格（Markdown）</a>
+        <a id="lnkPage" href="#" target="_blank" rel="noopener">官网组件页 ↗</a>
+      </div>
+    </div>
+  </aside>
+</main>
+<footer>
+  模型为按已归档公开规格（尺寸 / 接口坐标 / 参数）原创复现的重建件（<code>reconstructions/</code>），非官网源码、非官方 GLB；
+  官方 GLB 0/228，待账号登录逐页下载至 <code>downloads/glb/</code>（清单见该目录 CHECKLIST.md）。商标归权利人。
+</footer>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script type="module">
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const data = await (await fetch('data.json')).json();
+const comps = data.components;
+const bySlug = new Map(comps.map(c => [c.slug, c]));
+let curCat = '全部', curSlug = null;
+const cardEls = new Map();
+
+// ---------- cards ----------
+const cats = ['全部'];
+for (const c of comps) if (!cats.includes(c.categoryTitle)) cats.push(c.categoryTitle);
+$('#chips').innerHTML = cats.map(ct => {
+  const n = ct === '全部' ? comps.length : comps.filter(c => c.categoryTitle === ct).length;
+  return `<button class="chip${ct === '全部' ? ' on' : ''}" data-cat="${esc(ct)}" type="button">${esc(ct)} ${n}</button>`;
+}).join('');
+$('#chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]'); if (!b) return;
+  curCat = b.dataset.cat;
+  document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b));
+  applyFilter();
+});
+
+const grid = $('#grid');
+for (const c of comps) {
+  const card = document.createElement('button');
+  card.className = 'card'; card.type = 'button'; card.dataset.slug = c.slug;
+  card.dataset.search = `${c.title} ${c.slug} ${c.categoryTitle} ${c.standards}`.toLowerCase();
+  card.innerHTML = `<div class="thumb"><span>◈</span></div><div class="body">
+    <h4>${esc(c.title)}</h4><code>${esc(c.slug)}</code>
+    <div class="meta">${esc(c.categoryTitle)} · ${esc(c.sizeText)}</div></div>`;
+  card.addEventListener('click', () => select(c.slug, true));
+  grid.appendChild(card);
+  cardEls.set(c.slug, card);
+}
+
+// ---------- info panel ----------
+function tableHtml(head, rows, emptyText) {
+  if (!rows.length) return `<p>${esc(emptyText)}</p>`;
+  const th = head.map(h => `<th>${esc(h)}</th>`).join('');
+  const trs = rows.map(r => `<tr>${head.map((_, i) => `<td>${esc(r[i] ?? '')}</td>`).join('')}</tr>`).join('');
+  return `<table><thead><tr>${th}</tr></thead><tbody>${trs}</tbody></table>`;
+}
+function select(slug, fromClick) {
+  const c = bySlug.get(slug); if (!c) return;
+  curSlug = slug;
+  document.querySelectorAll('.card.on').forEach(x => x.classList.remove('on'));
+  cardEls.get(slug)?.classList.add('on');
+  $('#dTitle').textContent = c.title;
+  $('#dSlug').textContent = c.slug;
+  $('#dCat').textContent = c.categoryTitle;
+  $('#dStd').textContent = c.standards || '—';
+  $('#dSize').textContent = c.sizeText;
+  $('#dConn').textContent = c.connections || '—';
+  $('#dTag').textContent = c.pidTag || '—';
+  $('#dSup').textContent = c.suppliers || '—';
+  $('#propsWrap').innerHTML = tableHtml(['Prop', '类型', '默认值', '范围'], c.props, '无参数表。');
+  $('#portsWrap').innerHTML = tableHtml(['Id', '名称', '位置 (m)', '方向', '尺寸', '等级'], c.ports, '无接口表（家具 / 控制信号等部件以规格说明为准）。');
+  $('#dPid').textContent = c.pidText || '—';
+  $('#lnkGlb').href = c.glb;
+  $('#lnkMd').href = c.md;
+  $('#lnkPage').href = c.page;
+  if (fromClick) history.replaceState(null, '', '#' + slug);
+  window.__selectModel && window.__selectModel(c);
+  if (fromClick) cardEls.get(slug)?.scrollIntoView({ block: 'nearest' });
+}
+function step(d) {
+  const i = comps.findIndex(c => c.slug === curSlug);
+  const n = comps[(i + d + comps.length) % comps.length];
+  select(n.slug, true);
+  cardEls.get(n.slug)?.scrollIntoView({ block: 'center' });
+}
+$('#btnPrev').addEventListener('click', () => step(-1));
+$('#btnNext').addEventListener('click', () => step(1));
+
+// ---------- filter ----------
+function applyFilter() {
+  const q = $('#q').value.trim().toLowerCase();
+  let n = 0;
+  for (const c of comps) {
+    const ok = (curCat === '全部' || c.categoryTitle === curCat) &&
+               (!q || cardEls.get(c.slug).dataset.search.includes(q));
+    cardEls.get(c.slug).style.display = ok ? '' : 'none';
+    if (ok) n++;
+  }
+  $('#count').textContent = `显示 ${n} / ${comps.length}`;
+}
+$('#q').addEventListener('input', applyFilter);
+applyFilter();
+
+const initial = (location.hash || '').slice(1);
+select(bySlug.has(initial) ? initial : (bySlug.has('knife-gate-valve') ? 'knife-gate-valve' : comps[0].slug), false);
+
+// ---------- three.js viewer + lazy thumbnails ----------
+async function initViewer() {
+  const THREE = await import('three');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const loader = new GLTFLoader();
+
+  // main viewer
+  const canvas = $('#view');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x10151c);
+  const camera = new THREE.PerspectiveCamera(42, 1.6, 0.1, 10000);
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true;
+  controls.autoRotate = $('#optRotate').checked;
+  scene.add(new THREE.HemisphereLight(0xdfeaf5, 0x3a3f45, 0.95));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(6, 10, 4); scene.add(key);
+  const fill = new THREE.DirectionalLight(0xbfd4ff, 0.5); fill.position.set(-6, 4, -6); scene.add(fill);
+  let gridHelper = null, curObj = null, curBox = null;
+
+  function frameObject(obj) {
+    const bb = new THREE.Box3().setFromObject(obj);
+    const c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
+    const radius = Math.max(s.x, s.y, s.z) * 0.5 || 1;
+    const dist = radius / Math.sin(camera.fov * Math.PI / 360) * 1.02;
+    const dir = new THREE.Vector3(1, 0.55, 1.45).normalize();
+    camera.position.copy(c).addScaledVector(dir, dist);
+    camera.near = Math.max(dist / 200, 0.01); camera.far = dist * 60 + 100; camera.updateProjectionMatrix();
+    controls.target.copy(c); controls.update();
+    return { bb, c, s };
+  }
+  function disposeObj(o) {
+    o.traverse(n => {
+      n.geometry?.dispose();
+      const mats = Array.isArray(n.material) ? n.material : (n.material ? [n.material] : []);
+      mats.forEach(m => { for (const k in m) m[k]?.isTexture && m[k].dispose(); m.dispose(); });
+    });
+  }
+  function resize() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+  new ResizeObserver(resize).observe($('#viewerWrap'));
+  resize();
+
+  window.__selectModel = async (c) => {
+    $('#loadMsg').classList.add('show');
+    try {
+      const g = await loader.loadAsync(c.glb);
+      if (curSlug !== c.slug) { disposeObj(g.scene); return; }
+      if (curObj) { scene.remove(curObj); disposeObj(curObj); }
+      if (gridHelper) { scene.remove(gridHelper); gridHelper.geometry.dispose(); }
+      curObj = g.scene;
+      scene.add(curObj);
+      curBox = frameObject(curObj);
+      const gs = Math.max(curBox.s.x, curBox.s.z) * 1.25 || 10;
+      gridHelper = new THREE.GridHelper(gs, 20, 0x3d4a59, 0x232c36);
+      gridHelper.position.set(curBox.c.x, curBox.bb.min.y + 0.001, curBox.c.z);
+      gridHelper.material.transparent = true; gridHelper.material.opacity = 0.5;
+      scene.add(gridHelper);
+      applyWire();
+    } catch (e) {
+      $('#loadMsg').textContent = '模型加载失败：' + c.glb;
+      return;
+    } finally {
+      if (curSlug === c.slug) $('#loadMsg').classList.remove('show');
+    }
+  };
+  function applyWire() {
+    const w = $('#optWire').checked;
+    curObj?.traverse(n => {
+      const mats = Array.isArray(n.material) ? n.material : (n.material ? [n.material] : []);
+      mats.forEach(m => m.wireframe = w);
+    });
+  }
+  $('#optWire').addEventListener('change', applyWire);
+  $('#optRotate').addEventListener('change', e => controls.autoRotate = e.target.checked);
+  controls.addEventListener('start', () => { controls.autoRotate = false; $('#optRotate').checked = false; });
+  $('#btnReset').addEventListener('click', () => curObj && frameObject(curObj));
+  (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+  if (curSlug) window.__selectModel(bySlug.get(curSlug));
+
+  // lazy thumbnails: one small offscreen renderer, rendered when card scrolls into view
+  const tr = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  tr.setPixelRatio(1); tr.setSize(360, 240);
+  const tScene = new THREE.Scene();
+  tScene.background = new THREE.Color(0x141a21);
+  tScene.add(new THREE.HemisphereLight(0xdfeaf5, 0x3a3f45, 1.0));
+  const tKey = new THREE.DirectionalLight(0xffffff, 1.7); tKey.position.set(6, 10, 5); tScene.add(tKey);
+  const tCam = new THREE.PerspectiveCamera(42, 1.5, 0.1, 10000);
+  const queue = [], queued = new Set();
+  let running = 0;
+  async function thumbWorker() {
+    if (running >= 2) return;
+    const slug = queue.shift(); if (!slug) return;
+    queued.delete(slug); running++;
+    const c = bySlug.get(slug), card = cardEls.get(slug);
+    try {
+      const g = await loader.loadAsync(c.glb);
+      const bb = new THREE.Box3().setFromObject(g.scene);
+      const ctr = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3());
+      const radius = Math.max(s.x, s.y, s.z) * 0.5 || 1;
+      const dist = radius / Math.sin(tCam.fov * Math.PI / 360) * 1.05;
+      tCam.position.copy(ctr).addScaledVector(new THREE.Vector3(1, 0.55, 1.45).normalize(), dist);
+      tCam.near = Math.max(dist / 200, 0.01); tCam.far = dist * 60 + 100; tCam.updateProjectionMatrix();
+      tCam.lookAt(ctr);
+      tScene.add(g.scene);
+      tr.render(tScene, tCam);
+      const url = tr.domElement.toDataURL('image/png');
+      const img = document.createElement('img'); img.alt = c.title; img.src = url;
+      const th = card.querySelector('.thumb'); th.textContent = ''; th.appendChild(img);
+      tScene.remove(g.scene); disposeObj(g.scene);
+    } catch (e) { /* keep placeholder */ }
+    running--;
+    thumbWorker();
+  }
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      if (en.isIntersecting) {
+        const slug = en.target.dataset.slug;
+        if (!queued.has(slug) && !en.target.querySelector('.thumb img')) {
+          queued.add(slug); queue.push(slug); thumbWorker();
+        }
+      }
+    }
+  }, { rootMargin: '320px' });
+  cardEls.forEach(el => io.observe(el));
+}
+initViewer().catch(() => $('#viewFallback').classList.add('show'));
+</script>
+</body>
+</html>
