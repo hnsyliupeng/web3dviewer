@@ -1,0 +1,10 @@
+{
+  "note": "Minimal Deck Twin plant.json containing only this component, exactly as documented on the source page. Validate with: npx decktwin validate plant.json (needs network access to decktwin.com; the sandbox used for this archive blocks decktwin.com, so validation there could not fetch /r/index.json).",
+  "lines": [
+    {
+      "inline": [
+        {"component": "knife-gate-valve", "at": 0.5}
+      ]
+    }
+  ]
+}

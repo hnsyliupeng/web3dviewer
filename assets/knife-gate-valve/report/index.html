@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knife gate valve 刀型闸阀 — 资产下载与可视化报告 | Deck Twin</title>
+<style>
+  :root{--bg:#f4f6f8;--card:#fff;--ink:#16202b;--mut:#5b6b7a;--line:#d9e1e8;--blue:#2f5d8a;--red:#b3271e;--green:#1e7d46;--amber:#b07d1e;--grey:#8a97a3}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:#132433;color:#eaf2f8;padding:28px 20px 22px} header .wrap{max-width:1120px;margin:0 auto}
+  h1{margin:0 0 6px;font-size:26px} h2{font-size:19px;margin:26px 0 10px;border-bottom:2px solid var(--blue);padding-bottom:6px}
+  .sub{color:#b9cddd;font-size:14px;line-height:1.6} .wrap{max-width:1120px;margin:0 auto;padding:0 20px 40px}
+  .badges{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .badge{font-size:12px;padding:3px 10px;border-radius:999px;background:#22384c;border:1px solid #35526d}
+  .badge.ok{background:#14402a;border-color:#1e7d46}.badge.warn{background:#4a3a12;border-color:#b07d1e}.badge.gate{background:#4a1d1d;border-color:#b3271e}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  #view{height:460px;border-radius:8px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#2b3d4f,#17242f);position:relative}
+  #view canvas{display:block} #viewFallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#dbe7f0;text-align:center;padding:20px;font-size:14px}
+  .controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .controls label{font-size:13px;color:var(--mut)} .controls output{font-weight:700;color:var(--ink);min-width:44px}
+  input[type=range]{width:220px;accent-color:var(--blue)} select{padding:4px 8px;border:1px solid var(--line);border-radius:6px}
+  button{padding:5px 12px;border:1px solid var(--line);border-radius:6px;background:#eef3f7;cursor:pointer;font-size:13px}
+  button:hover{background:#dfeaf3} a.btn{display:inline-block;padding:6px 14px;border-radius:6px;background:var(--blue);color:#fff;text-decoration:none;font-size:13px}
+  .readout{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:13px;background:#eef3f7;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+  .readout b{color:var(--blue)} .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .fact{background:#eef3f7;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.fact .k{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}.fact .v{font-size:17px;font-weight:700;margin-top:3px}.fact .n{font-size:12px;color:var(--mut)}
+  table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0} th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:#eef3f7} code{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all}
+  pre{background:#132433;color:#dff0df;border-radius:8px;padding:14px;overflow:auto;font-size:13px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+  .dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+  .chart{width:100%;height:auto} .legend{font-size:12px;color:var(--mut);margin-top:6px;line-height:1.7}
+  .donutWrap{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.donut{width:150px;height:150px;border-radius:50%;flex:none}
+  .note{font-size:12.5px;color:var(--mut);line-height:1.7} .thumb{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .st{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .st.downloaded{background:#e2f2e7;color:var(--green)} .st.blocked{background:#f7ecd2;color:var(--amber)} .st.gated{background:#f8e3e1;color:var(--red)} .st.partial{background:#e3ecf7;color:var(--blue)}
+  footer{color:var(--mut);font-size:12px;line-height:1.8} li{margin:3px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Knife gate valve 刀型闸阀 — 资产下载与可视化报告</h1>
+  <div class="sub">来源:<a style="color:#9fc6e8" href="https://decktwin.com/components/knife-gate-valve">decktwin.com/components/knife-gate-valve</a> ·
+  检索日期 2027-01-01 · 本报告与资产存于 GitHub 仓库 <code>assets/knife-gate-valve/</code> ·
+  模型为依据页面公开数据 + ASME B16.5 表独立重建(非 Deck Twin 原始 GLB,见“访问说明”)</div>
+  <div class="badges">
+    <span class="badge ok">✓ 公开数据已下载并入仓</span>
+    <span class="badge ok">✓ 参数化重建 GLB 已生成并校验</span>
+    <span class="badge warn">! 二进制预览图被沙箱代理拦截(已给远程引用)</span>
+    <span class="badge gate">✗ 原始 GLB/源代码需账号/付费计划(未绕过)</span>
+  </div>
+</div></header>
+
+<div class="wrap">
+
+<h2>1. 三维可视化(可交互)</h2>
+<div class="card">
+  <div id="view"><div id="viewFallback">三维查看器未能加载(网络无法访问 CDN:jsdelivr)。<br>可直接打开仓库中的 GLB 文件:<code>model/knife-gate-valve-reconstruction-nps8-open.glb</code>(Blender / three.js / 任意 GLB 查看器)。</div></div>
+  <div class="controls">
+    <label>开度 open <input id="openRange" type="range" min="0" max="1" step="0.01" value="1"> <output id="openVal">100%</output></label>
+    <label>尺寸 NPS <select id="npsSel"></select></label>
+    <label><input id="chkPorts" type="checkbox" checked> 端口 A/B 标记</label>
+    <label><input id="chkBBox" type="checkbox" checked> 包围盒对比</label>
+    <label><input id="chkWire" type="checkbox"> 线框</label>
+    <label><input id="chkSpin" type="checkbox"> 自动旋转</label>
+  </div>
+  <div class="controls">
+    <span class="note">视角:</span>
+    <button data-view="iso">等轴测</button><button data-view="front">正视(沿流向)</button>
+    <button data-view="side">侧视(看闸板升降)</button><button data-view="top">俯视</button>
+    <a class="btn" href="../model/knife-gate-valve-reconstruction-nps8-open.glb" download>下载重建 GLB(NPS 8, open=1)</a>
+  </div>
+  <div class="readout">
+    <span>实测包围盒 <b id="bboxReadout">—</b></span>
+    <span>公布值(NPS8) <b>0.47 × 1.17 × 0.47 m</b></span>
+    <span>面间距 <b id="f2fReadout">—</b></span>
+    <span>闸板状态 <b id="gateState">—</b></span>
+  </div>
+  <p class="note">拖动旋转 · 滚轮缩放 · 右键平移。坐标系与 Deck Twin 一致:原点在管中心线、流向为 X(端口 A 在 −X、B 在 +X)、Y 向上、Z 横向。</p>
+</div>
+
+<div class="card"><div class="facts">
+  <div class="fact"><div class="k">Nominal size</div><div class="v">NPS 8</div><div class="n">DN200,默认值</div></div>
+  <div class="fact"><div class="k">Pressure class</div><div class="v">Class 150</div><div class="n">≈10 bar(页面说明)</div></div>
+  <div class="fact"><div class="k">Face-to-face</div><div class="v">70 mm</div><div class="n">端口 ±0.035 m → 面间距 70 mm</div></div>
+  <div class="fact"><div class="k">包围盒(默认开)</div><div class="v">0.47×0.47×1.17 m</div><div class="n">长 × 宽 × 高</div></div>
+  <div class="fact"><div class="k">P&amp;ID 标签</div><div class="v">HV</div><div class="n">ISO 10628-2 / PIP PIC001</div></div>
+  <div class="fact"><div class="k">标准</div><div class="v">MSS SP-81</div><div class="n">+ ASME B16.34 / B16.5 钻孔</div></div>
+</div></div>
+
+<h2>2. 结构解读(对应模型部件)</h2>
+<div class="card"><table>
+  <tr><th>部件</th><th>页面描述</th><th>本重建中的实现</th></tr>
+  <tr><td><span class="dot" style="background:#2f5d8a"></span>单片 lug 型阀体</td><td>薄本体,钻通法兰螺柱孔,夹在两片管道法兰之间</td><td>Extrude 圆盘(Ø=法兰外径),中心通孔=内径,周边 8×Ø22.2 通孔按 B16.5 Class 150 节圆 298.5 mm</td></tr>
+  <tr><td><span class="dot" style="background:#9aa3ab"></span>凸面法兰面</td><td>ASME B16.5 drilling</td><td>两侧 Ø269.7 mm 凸面环,高 1.6 mm, machined 金属色</td></tr>
+  <tr><td><span class="dot" style="background:#c9ced4"></span>刀型闸板</td><td>斜边不锈钢板,穿过填料压盖上升;open 控制升降</td><td>313×455×7.1 mm(NPS8)斜下缘不锈钢板,open=0 盖住孔、open=1 底边高出孔上沿;滑杆实时驱动它</td></tr>
+  <tr><td><span class="dot" style="background:#3a3f44"></span>填料压盖</td><td>packing gland,闸板由此穿出阀体顶部</td><td>阀体顶部压盖盒 + 两根压盖螺柱</td></tr>
+  <tr><td><span class="dot" style="background:#274b70"></span>双柱轭架</td><td>two-post yoke</td><td>两侧立柱 + 顶部横梁 + 中心螺母</td></tr>
+  <tr><td><span class="dot" style="background:#c9ced4"></span>升降杆</td><td>rising stem,随闸板升降</td><td>与闸板联动:开度越大,杆顶越高出于手轮</td></tr>
+  <tr><td><span class="dot" style="background:#b3271e"></span>手轮</td><td>handwheel</td><td>外径 467 mm 红色手轮(轮辋+4 辐条+轮毂+摇柄);它决定了 0.47 m 的长/宽包围盒</td></tr>
+</table>
+<p class="note">典型用途:浆液、污泥、纸浆、产出砂与粉体等浓稠介质的通断隔离。低压阀门(小中口径约 10 bar / 150 psi),多为单向密封,不用于节流。制造商示例:DeZURIK、Orbinox、Mueller (Pratt)——Deck Twin 模型为通用参数化比例,不是任何厂商的 CAD。</p>
+</div>
+
+<h2>3. 参数(Props)</h2>
+<div class="card"><table>
+  <tr><th>Prop</th><th>类型</th><th>默认值</th><th>范围</th><th>说明</th></tr>
+  <tr><td><code>nps</code></td><td>number (NPS, in)</td><td>8</td><td>—</td><td>口径;本重建支持 2/3/4/6/8/10/12/14(按 B16.5 Class 150 表缩放)</td></tr>
+  <tr><td><code>open</code></td><td>number</td><td>1</td><td>0 ~ 1</td><td>闸板升降:1=全开(孔全通),0=关闭</td></tr>
+  <tr><td><code>tag</code></td><td>string</td><td>""</td><td>—</td><td>P&amp;ID 标签号(本重建 GLB 中记为默认 "HV")</td></tr>
+  <tr><td><code>...group</code></td><td>position/rotation/scale…</td><td>—</td><td>—</td><td>Deck Twin 组件通用挂载变换</td></tr>
+</table></div>
+
+<h2>4. 端口(Ports)</h2>
+<div class="card"><table>
+  <tr><th>Id</th><th>Label</th><th>Position (m)</th><th>Direction</th><th>Size</th><th>Class</th></tr>
+  <tr><td><code>A</code></td><td>End A</td><td>−0.035, 0.000, 0.000</td><td>−1, 0, 0</td><td>8"</td><td>150</td></tr>
+  <tr><td><code>B</code></td><td>End B</td><td>+0.035, 0.000, 0.000</td><td>+1, 0, 0</td><td>8"</td><td>150</td></tr>
+</table>
+<p class="note">法兰面位于组件局部坐标系、单位为米;原点为管道中心线、流向沿 X。两端口间距即面间距 70 mm——这是 Deck Twin 通用模型的取值,明显短于部分厂商的 MSS SP-81 产品(见第 6 节对比),装配时以其端口坐标为准。</p>
+</div>
+
+<h2>5. 尺寸缩放(NPS)</h2>
+<div class="card">
+  <svg id="chartNps" class="chart" viewBox="0 0 760 320" role="img" aria-label="NPS scaling chart"></svg>
+  <div class="legend">数据由参数化重建的 <code>dimensionsFor(nps)</code> 计算(与上方查看器同一套公式),非 Deck Twin 官方逐尺寸表。NPS 8 行与页面公布值校准:面间距 70.5 mm、整机高(开)1.169 m、手轮外径 467 mm、法兰外径 345 mm / 节圆 298.5 mm / 8×Ø22.2(ASME B16.5 Class 150)。</div>
+</div>
+
+<h2>6. 与厂商典型值的差异(重要)</h2>
+<div class="card">
+  <svg id="chartCompare" class="chart" viewBox="0 0 760 300" role="img" aria-label="Deck Twin published vs typical vendor comparison"></svg>
+  <div class="legend"><span class="dot" style="background:#2f5d8a"></span>Deck Twin 页面公布(通用参数化模型,NPS 8)
+  <span class="dot" style="background:#8a97a3"></span>某厂商 8"–150LB lug 型不锈钢刀闸阀公布值(反例参照,非同一产品):
+  全开高度 838 mm、手轮 Ø356 mm、面间距约 178 mm。来源见页脚链接。
+  结论:Deck Twin 模型是“按标准比例的通用示意模型”,整机更高、手轮更大、面间距更短;实际选型装配必须用厂商图样,数字孪生排布可直接用其端口。</div>
+</div>
+
+<h2>7. P&amp;ID 符号</h2>
+<div class="card grid2" style="display:grid">
+  <div><img class="thumb" src="../images/pid-symbol-redraw.svg" alt="Knife gate valve P&ID symbol redrawn" width="360">
+  <p class="note">本仓 SVG 为按 Deck Twin 文字描述独立重绘的符号(蝴蝶结阀体 + 穿心薄刀片 + 阀杆/手轮横杠 + HV),不是 Deck Twin 的 SVG 原文件;原文件为公开二进制,本次因沙箱代理未能转存(见资产清单)。</p></div>
+  <div>
+    <p style="font-size:14px;line-height:1.7">闸阀蝴蝶结中间画一条<b>穿出本体的薄板条</b>(刀片),上方接阀杆与手轮横杠。不同图例可能只画一条竖线,或用纯闸阀符号加注 “KG”;单根横杠穿心的是蝶阀,不要混淆。常用语境:浆液、砂、排放与低压水线。</p>
+    <p class="note">标准:ISO 10628-2(第 21 组 阀门)/ ISO 14617 / PIP PIC001;标签字母 HV。Deck Twin 符号页:<a href="https://decktwin.com/symbols/valve-knife-gate">symbols/valve-knife-gate</a>(含其免费 SVG/DXF 链接,清单中已登记,可用仓内工具在可联网机器上补下载)。</p>
+  </div>
+</div>
+
+<h2>8. 官方预览图(远程引用,未入仓)</h2>
+<div class="card">
+  <img class="thumb" src="https://decktwin.com/thumbs/knife-gate-valve.webp" alt="Deck Twin knife gate valve preview thumbnail (remote)" loading="lazy">
+  <p class="note">Deck Twin 官方预览缩略图(远程加载自 decktwin.com,仅作来源对照)。二进制原图本次未能转存入仓的原因与补下载方法见第 10 节。本仓自有视觉资产为第 1 节三维查看器与 GLB。</p>
+</div>
+
+<h2>9. plant.json</h2>
+<div class="card">
+<pre>{
+  "component": "knife-gate-valve",
+  "at": 0.5
+}</pre>
+  <p class="note">按页面说明加入某条管线的 inline 列表。本次在沙箱中尝试 <code>npx decktwin info knife-gate-valve</code>(npm 包 0.5.0 已下载核查)时因沙箱代理拦截 decktwin.com 返回 “fetch failed”,故无法在此完成官方 validate;在可联网机器上执行 <code>npx decktwin validate plant.json</code> 即可。结构已按 CLI 文档规则自检:inline 组件且含 A/B 两端口。</p>
+</div>
+
+<h2>10. 资产清单与下载状态</h2>
+<div class="card">
+  <div class="donutWrap">
+    <div class="donut" id="donut" title="资产状态分布"></div>
+    <div id="donutLegend" class="legend">读取 ../data/asset-manifest.json 中…</div>
+  </div>
+  <table><thead><tr><th>资产</th><th>类型</th><th>访问</th><th>状态</th><th>本地文件 / 说明</th><th>SHA-256</th></tr></thead>
+  <tbody id="assetTableBody"><tr><td colspan="6">清单加载中(在本地以 file:// 打开时 fetch 会被浏览器拦截,请通过 HTTP 预览或直接查看 data/asset-manifest.json)。</td></tr></tbody></table>
+  <p class="note">补全下载(在可联网机器、且遵守 Deck Twin 条款/仅个人使用):运行 <code>python3 tools/download_decktwin_assets.py</code> 可取全部公开资产;GLB 需在 <a href="https://decktwin.com/sign-up?next=%2Fcomponents%2Fknife-gate-valve">注册免费账号</a> 后下载,或购买 $5/30 天 Model pass;源代码在更高计划(<a href="https://decktwin.com/contact">contact</a>)。本归档不绕过登录/付费,不再分发 Deck Twin 的模型文件。</p>
+</div>
+
+<h2>11. 重建方法与校准(Verification)</h2>
+<div class="card"><table>
+  <tr><th>量</th><th>Deck Twin 公布(NPS 8)</th><th>本重建实测</th><th>偏差</th></tr>
+  <tr><td>包围盒 X × Y × Z</td><td>0.47 × 1.17 × 0.47 m</td><td id="calBbox">0.467 × 1.169 × 0.467 m(node 脚本实测)</td><td>&lt; 0.7%</td></tr>
+  <tr><td>端口 A / B</td><td>x = ∓0.035 m</td><td>∓0.0352 m(由面间距公式得出)</td><td>0.2 mm</td></tr>
+  <tr><td>面间距</td><td>70 mm(端口推出)</td><td>70.5 mm = 0.028+0.21×内径</td><td>0.5 mm</td></tr>
+  <tr><td>法兰(Cl.150)</td><td>“ASME B16.5 drilling”</td><td>外径 345 / 节圆 298.5 mm / 8×Ø22.2 / 凸面 Ø269.7</td><td>标准表值</td></tr>
+  <tr><td>GLB 校验</td><td>—</td><td id="calGlb">23 meshes · 9740 三角面</td><td>已用脚本解析 GLB 头/JSON 块核验</td></tr>
+</table>
+<p class="note">公式(NPS 8 内径 202.2 mm 时):面间距=0.028+0.21·D;手轮外径=2.31·D;手轮平面高=4.48·D;升降杆行程=0.35·D·open;闸板=1.55D×2.25D×clamp(0.035D,4–14mm);其余口径同公式缩放 + B16.5 法兰表。简化项:阀体内腔/密封座未建模(实心圆盘挖通孔),颜色与手轮样式为本重建选择,不代表原模型配色;此 GLB 是我们的工作成果,不是 Deck Twin 分发文件。</p>
+</div>
+
+<footer>
+  <h2 style="border-color:var(--line)">来源与备注</h2>
+  <ul>
+    <li>组件页:<a href="https://decktwin.com/components/knife-gate-valve">decktwin.com/components/knife-gate-valve</a>;机读 Markdown:<a href="https://decktwin.com/r/knife-gate-valve.md">/r/knife-gate-valve.md</a>(全文入仓 <code>data/knife-gate-valve.md</code>)</li>
+    <li>符号页:<a href="https://decktwin.com/symbols/valve-knife-gate">decktwin.com/symbols/valve-knife-gate</a>;标准页:<a href="https://decktwin.com/standards/asme-b16-5">ASME B16.5</a>、<a href="https://decktwin.com/standards/asme-b16-34">ASME B16.34</a></li>
+    <li>CLI 与访问规则核查:npm 包 <code>decktwin@0.5.0</code>(registry.npmjs.org)——<code>/r/&lt;name&gt;.json</code> 需 Bearer token,<code>/r/index.json</code> 免登录;原始 GLB 需免费账号(个人使用),源代码在更高计划。</li>
+    <li>厂商典型值反例:<a href="https://savvyvalves.com/product/stainless-steel-knife-gate-valve-slurry-valve/">Savvy Valves 8″-150LB lugged 316SS knife gate valve</a>(高 838 mm、手轮 Ø356 mm、面间距约 178 mm、约 51 kg)——仅作差异说明,非 Deck Twin 数据。MSS SP-81 表格中 NPS8/DN200 法兰外径 345 mm、节圆 298.5 mm 与 B16.5 一致。</li>
+    <li>商标归各自权利人;Deck Twin 名称与预览图为其资产,本报告仅作引用与说明。重建模型代码 MIT(与本仓库一致),GLB 为本仓生成物。</li>
+    <li>沙箱网络限制:出站仅允许 github/npm/pypi 等主机,故 decktwin.com 的二进制(缩略图/SVG/DXF/OG 图)无法经沙箱转存——页面可渲染的文本则已完整抓取;清单逐项标注,仓内工具可在普通联网环境一键补下公开部分。</li>
+  </ul>
+</footer>
+</div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script>
+  window.__kgvTimer = setTimeout(() => {
+    if (!window.__kgvReady) document.getElementById('viewFallback').style.display = 'flex';
+  }, 6000);
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { buildKnifeGateValve, dimensionsFor, SUPPORTED_NPS } from '../model/knife-gate-valve.js';
+
+const $ = (id) => document.getElementById(id);
+const container = $('view');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a2733);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.01, 100);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+container.prepend(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xdfeaf5, 0x24313e, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 2.2);
+key.position.set(2.2, 3.2, 1.6); key.castShadow = true; scene.add(key);
+const rim = new THREE.DirectionalLight(0xbcd6f5, 0.8); rim.position.set(-2.4, 1.4, -2); scene.add(rim);
+const grid = new THREE.GridHelper(4, 40, 0x51748f, 0x33475c); scene.add(grid);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), new THREE.ShadowMaterial({ opacity: 0.22 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+function makeLabel(text, color = '#ffb020') {
+  const c = document.createElement('canvas'); c.width = 256; c.height = 128;
+  const g = c.getContext('2d');
+  g.font = 'bold 72px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = color; g.fillText(text, 128, 64);
+  const tex = new THREE.CanvasTexture(c);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false }));
+  return sp;
+}
+
+let current = null, markers = null, bboxHelper = null, nominalBox = null;
+function dispose(obj) { obj?.traverse((o) => { o.geometry?.dispose?.(); }); }
+
+function rebuild() {
+  const nps = Number($('npsSel').value);
+  const open = Number($('openRange').value);
+  if (current) { scene.remove(current.group); dispose(current.group); }
+  if (markers) { scene.remove(markers); dispose(markers); }
+  if (bboxHelper) { scene.remove(bboxHelper); dispose(bboxHelper); bboxHelper = null; }
+  if (nominalBox) { scene.remove(nominalBox); dispose(nominalBox); nominalBox = null; }
+
+  current = buildKnifeGateValve({ nps, open, tag: 'HV' });
+  current.group.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; o.material.wireframe = $('chkWire').checked; } });
+  scene.add(current.group);
+  const d = current.dims;
+  const box = new THREE.Box3().setFromObject(current.group);
+  const size = box.getSize(new THREE.Vector3());
+
+  // port markers A/B at the flange faces
+  markers = new THREE.Group();
+  const r = Math.max(0.01, d.boreD * 0.05);
+  for (const [id, sx] of [['A', -1], ['B', 1]]) {
+    const s = new THREE.Mesh(new THREE.SphereGeometry(r, 20, 14),
+      new THREE.MeshBasicMaterial({ color: 0xffb020 }));
+    s.position.set(sx * d.faceToFace / 2, 0, 0);
+    const lab = makeLabel(id);
+    const ls = Math.max(0.07, d.boreD * 0.75); lab.scale.set(ls, ls / 2, 1);
+    lab.position.set(sx * (d.faceToFace / 2 + d.boreD * 0.55), d.boreD * 0.42, 0);
+    markers.add(s, lab);
+  }
+  markers.visible = $('chkPorts').checked;
+  scene.add(markers);
+
+  // bbox: Deck Twin nominal box at NPS 8, otherwise measured box
+  if (nps === 8) {
+    nominalBox = new THREE.LineSegments(
+      new THREE.EdgesGeometry(new THREE.BoxGeometry(0.47, 1.17, 0.47)),
+      new THREE.LineBasicMaterial({ color: 0xffb020 }));
+    nominalBox.position.y = -0.1725 + 1.17 / 2; // body bottom (-OD/2 at NPS 8) .. +1.17
+    nominalBox.visible = $('chkBBox').checked;
+    scene.add(nominalBox);
+  } else {
+    bboxHelper = new THREE.Box3Helper(box, 0xffb020);
+    bboxHelper.visible = $('chkBBox').checked;
+    scene.add(bboxHelper);
+  }
+
+  grid.position.y = box.min.y - 0.001;
+  ground.position.y = box.min.y - 0.002;
+  controls.target.set(0, (box.min.y + box.max.y) / 2, 0);
+  $('bboxReadout').textContent =
+    `${size.x.toFixed(3)} × ${size.y.toFixed(3)} × ${size.z.toFixed(3)} m`;
+  $('f2fReadout').textContent = `${(d.faceToFace * 1000).toFixed(1)} mm`;
+  updateGateLabel(open);
+  return box;
+}
+
+function updateGateLabel(o) {
+  $('openVal').textContent = `${Math.round(o * 100)}%`;
+  $('gateState').textContent =
+    o <= 0.02 ? 'CLOSED — 闸板盖住孔口' : o >= 0.98 ? 'OPEN — 闸板升出孔口' : 'PARTIAL — 部分开启';
+}
+
+function frameView(mode, box) {
+  const h = box.max.y - box.min.y, cy = (box.min.y + box.max.y) / 2, dist = h * 2.1;
+  const t = new THREE.Vector3(0, cy, 0);
+  const pos = {
+    iso:   [dist * 0.85, cy + h * 0.55, dist * 0.95],
+    front: [dist * 1.15, cy, 0],
+    side:  [0, cy + h * 0.08, dist * 1.15],
+    top:   [0.001, cy + dist * 1.2, 0.001],
+  }[mode];
+  camera.position.set(...pos);
+  controls.target.copy(t); controls.update();
+}
+
+// controls wiring
+for (const n of SUPPORTED_NPS) {
+  const opt = document.createElement('option'); opt.value = n; opt.textContent = `NPS ${n}`;
+  if (n === 8) opt.selected = true;
+  $('npsSel').append(opt);
+}
+let lastBox = rebuild();
+frameView('iso', lastBox);
+$('npsSel').addEventListener('change', () => { lastBox = rebuild(); frameView('iso', lastBox); });
+$('openRange').addEventListener('input', (e) => {
+  const o = Number(e.target.value);
+  current.setOpen(o); updateGateLabel(o);
+  const sz = new THREE.Box3().setFromObject(current.group).getSize(new THREE.Vector3());
+  $('bboxReadout').textContent = `${sz.x.toFixed(3)} × ${sz.y.toFixed(3)} × ${sz.z.toFixed(3)} m`;
+});
+$('chkPorts').addEventListener('change', (e) => { if (markers) markers.visible = e.target.checked; });
+$('chkBBox').addEventListener('change', (e) => {
+  if (bboxHelper) bboxHelper.visible = e.target.checked;
+  if (nominalBox) nominalBox.visible = e.target.checked;
+});
+$('chkWire').addEventListener('change', (e) => {
+  current.group.traverse((o) => { if (o.isMesh) o.material.wireframe = e.target.checked; });
+});
+$('chkSpin').addEventListener('change', (e) => { controls.autoRotate = e.target.checked; controls.autoRotateSpeed = 1.4; });
+document.querySelectorAll('[data-view]').forEach((b) =>
+  b.addEventListener('click', () => frameView(b.dataset.view, new THREE.Box3().setFromObject(current.group))));
+
+function resize() {
+  const w = container.clientWidth, h = container.clientHeight;
+  renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(container); resize();
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+window.__kgvReady = true; clearTimeout(window.__kgvTimer);
+
+/* ---------- charts ---------- */
+function groupedBarChart(svg, cats, series, unit) {
+  const W = 760, H = 300, L = 54, B = 34, T = 18, pw = W - L - 14, ph = H - T - B;
+  const max = Math.max(...series.flatMap((s) => s.vals)) * 1.12;
+  const gw = pw / cats.length, bw = Math.min(26, (gw * 0.72) / series.length);
+  const y = (v) => T + ph - (v / max) * ph;
+  let out = `<line x1="${L}" y1="${T + ph}" x2="${W - 14}" y2="${T + ph}" stroke="#8a97a3"/>`;
+  for (let i = 0; i <= 4; i++) {
+    const v = (max / 4) * i, yy = y(v);
+    out += `<line x1="${L}" y1="${yy}" x2="${W - 14}" y2="${yy}" stroke="#e3eaf0"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end" font-size="11" fill="#5b6b7a">${Math.round(v)}</text>`;
+  }
+  cats.forEach((c, i) => {
+    const cx = L + gw * i + gw / 2;
+    series.forEach((s, si) => {
+      const v = s.vals[i], x = cx - (bw * series.length) / 2 + si * bw;
+      out += `<rect x="${x.toFixed(1)}" y="${y(v).toFixed(1)}" width="${bw - 2}" height="${(T + ph - y(v)).toFixed(1)}" fill="${s.color}"><title>${s.name} ${c}: ${v} ${unit}</title></rect>`;
+      out += `<text x="${(x + bw / 2).toFixed(1)}" y="${(y(v) - 4).toFixed(1)}" text-anchor="middle" font-size="10.5" fill="#40566b">${v}</text>`;
+    });
+    out += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="12" fill="#16202b">${c}</text>`;
+  });
+  let lx = L;
+  series.forEach((s) => {
+    out += `<rect x="${lx}" y="2" width="11" height="11" fill="${s.color}"/><text x="${lx + 15}" y="12" font-size="11.5" fill="#40566b">${s.name}</text>`;
+    lx += 15 + s.name.length * 7.5 + 22;
+  });
+  svg.innerHTML = out;
+}
+
+{
+  const cats = [2, 4, 6, 8, 10, 12].map((n) => `NPS ${n}`);
+  const dims = [2, 4, 6, 8, 10, 12].map(dimensionsFor);
+  groupedBarChart($('chartNps'), cats, [
+    { name: '整机高(开) mm', color: '#2f5d8a', vals: dims.map((d) => Math.round(d.overallHeightOpen * 1000)) },
+    { name: '手轮外径 mm', color: '#b3271e', vals: dims.map((d) => Math.round(d.handwheelD * 1000)) },
+    { name: '法兰外径 mm', color: '#7ba05b', vals: dims.map((d) => Math.round(d.flange.od * 1000)) },
+    { name: '面间距 mm', color: '#e0a100', vals: dims.map((d) => Math.round(d.faceToFace * 1000)) },
+  ], 'mm');
+  groupedBarChart($('chartCompare'), ['全开高度', '手轮外径', '面间距'], [
+    { name: 'Deck Twin 公布', color: '#2f5d8a', vals: [1170, 470, 70] },
+    { name: '厂商典型值(参照)', color: '#8a97a3', vals: [838, 356, 178] },
+  ], 'mm');
+}
+
+/* ---------- asset manifest (single source of truth) ---------- */
+fetch('../data/asset-manifest.json')
+  .then((r) => r.json())
+  .then((man) => {
+    const cls = (s) => s.startsWith('downloaded') ? 'downloaded' : s.startsWith('blocked') ? 'blocked'
+      : s.startsWith('gated') ? 'gated' : 'partial';
+    const label = { downloaded: '✓ 已入仓', blocked: '⊘ 沙箱拦截', gated: '🔒 需账号/付费', partial: '◐ 部分' };
+    const counts = {};
+    for (const a of man.assets) { const c = cls(a.status); counts[c] = (counts[c] || 0) + 1; }
+    const colors = { downloaded: '#1e7d46', blocked: '#e0a100', gated: '#b3271e', partial: '#2f5d8a' };
+    const total = man.assets.length;
+    let acc = 0; const segs = [];
+    for (const c of ['downloaded', 'blocked', 'gated', 'partial']) {
+      if (!counts[c]) continue;
+      const from = (acc / total) * 360; acc += counts[c];
+      segs.push(`${colors[c]} ${(from).toFixed(1)}deg ${((acc / total) * 360).toFixed(1)}deg`);
+    }
+    $('donut').style.background = `conic-gradient(${segs.join(',')})`;
+    $('donutLegend').innerHTML = Object.keys(counts).map((c) =>
+      `<span class="dot" style="background:${colors[c]}"></span>${label[c]} ${counts[c]} 项`).join('<br>')
+      + `<br>共 ${total} 项资产条目(见下表;本仓重建 GLB 为自有成果,不计入此分母)`;
+    $('assetTableBody').innerHTML = man.assets.map((a) => `<tr>
+      <td><b>${a.name}</b><br><code>${a.url}</code></td><td>${a.kind}</td><td>${a.access}</td>
+      <td><span class="st ${cls(a.status)}">${label[cls(a.status)]}</span></td>
+      <td>${a.local ? `<code>${a.local}</code>` : '—'}${a.note ? `<br><span class="note">${a.note}</span>` : ''}</td>
+      <td><code>${a.sha256 ? a.sha256.slice(0, 12) + '…' : '—'}</code></td></tr>`).join('');
+    if (man.glb) $('calGlb').textContent =
+      `${man.glb.meshes} meshes · ${man.glb.triangles} 三角面 · ${man.glb.bytes} bytes`;
+  })
+  .catch(() => { $('donutLegend').textContent = '清单读取失败:请通过 HTTP 服务打开本页,或直接查看 ../data/asset-manifest.json。'; });
+</script>
+</body>
+</html>
