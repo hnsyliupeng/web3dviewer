@@ -49,3 +49,4 @@ python3 assets/decktwin-catalog/tools/download_all_decktwin.py --glb-checklist
 - 进度更新 2027-01-01：已下载 Markdown **228/228**（完整分类：drilling 12/12、electrical 12/12、environment 2/2、instruments 15/15、interiors 11/11、lifting 8/8、onshore 14/14、packages 12/12、piping 31/31、rotating 18/18、safety 30/30、structure 15/15、thermal 12/12、valves 15/15、vessels 11/11、wellhead 10/10，另含已建档的 subsea-tree）；剩余分类：——继续逐批下或在本机 `--public` 一次取齐。
 - 已完整建档的组件：`knife-gate-valve`、`subsea-tree`（见 `../knife-gate-valve/`、`../subsea-tree/`，PR #15）；
   其余模型在你的机器完成下载后，如需逐个做参数化归档/可视化报告，按同样模式增量进行即可。
+- 进度更新 2027-01-01：全库 228 个部件的原创重建 GLB 已生成（`reconstructions/<slug>-reconstruction.glb`，约 7.2 MB，由 `tools/generate_reconstructions.mjs` 按已归档公开规格建模并校准包围盒/接口；不读官网源码）。官方 GLB 仍 0/228，待登录下载至 `downloads/glb/`（清单 `downloads/glb/CHECKLIST.md`），审计分开计数。

@@ -6,92 +6,2372 @@
     "components": 228,
     "official_glb_downloaded": 0,
     "official_glb_missing": 228,
-    "local_reconstructions": 2,
-    "glb_files_in_repo": 2
+    "local_reconstructions": 223,
+    "glb_files_in_repo": 230
   },
   "by_category": {
     "drilling": {
       "total": 12,
       "official": 0,
-      "reconstruction": 1
+      "reconstruction": 12
     },
     "electrical": {
       "total": 12,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 12
     },
     "environment": {
       "total": 2,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 2
     },
     "instruments": {
       "total": 15,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 15
     },
     "interiors": {
       "total": 11,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 11
     },
     "lifting": {
       "total": 8,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 8
     },
     "onshore": {
       "total": 14,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 14
     },
     "packages": {
       "total": 12,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 12
     },
     "piping": {
       "total": 31,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 31
     },
     "rotating": {
       "total": 18,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 18
     },
     "safety": {
       "total": 30,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 27
     },
     "structure": {
       "total": 15,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 14
     },
     "thermal": {
       "total": 12,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 12
     },
     "valves": {
       "total": 15,
       "official": 0,
-      "reconstruction": 1
+      "reconstruction": 14
     },
     "vessels": {
       "total": 11,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 11
     },
     "wellhead": {
       "total": 10,
       "official": 0,
-      "reconstruction": 0
+      "reconstruction": 10
     }
   },
   "glb_inventory": [
+    {
+      "path": "assets/decktwin-catalog/reconstructions/access-platform-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29096,
+      "sha256": "605e309bb850405007a7fd074563c0ceb6339a9cfdfd018922c2359fa7294259",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/acoustic-gas-leak-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15892,
+      "sha256": "284f73e4d765cda77387e10034bd3559c83f09fc23a8f39991124a05a6561863",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/air-cooled-exchanger-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 38704,
+      "sha256": "78e070d0e7d7c9685b565a8ba1d11e56e0987de4a50310ac4722f9b7966e3cd9",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/air-receiver-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32400,
+      "sha256": "bf5d2f7dc4e91fc0888e0511a06ab73e85f047a17a44ceffe4331f591dfe4304",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/alarm-beacon-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15860,
+      "sha256": "188f1ac8de2e76ee5d75d417748c5c07d3e6232d70a45c859ef3380d6a5bacde",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/analyser-shelter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11372,
+      "sha256": "1ee29460441485539627312752ce38d4b95b04ccb55455e410a1d8854f4b94b1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/aspirating-smoke-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15888,
+      "sha256": "959db9b518006a0e834d025a85f4f99569bf10ec569b31c31aa27c7d91ce13de",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/ball-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52304,
+      "sha256": "b940ece7ae6d3cf786e23a2bff41614d9e8472690639e409f75499a59949bbcf",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/basket-strainer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 41732,
+      "sha256": "f103795ee73ab859eab0cfe60967f2671a6ac96ea1ca74cb98b8366c27b4fca8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 15,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/beam-smoke-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15884,
+      "sha256": "e5007042a85ba4f05ac72dca85e1657bd9449826c307f2074adaed80bbcd4957",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/between-bearings-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33840,
+      "sha256": "fcccadc166f86c3c952b9abe9f3463c81bf8064df532b27289e7450335f5adcf",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/blind-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24848,
+      "sha256": "406769ce59dff4b31a7dbd9d5819c5c188c97c94365829de67ee3c4263fd4ac0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/blowdown-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52288,
+      "sha256": "9b8e90fe068d1d84891a303fac89e5d275472dc0e277ce2fde2fd74e0de4e899",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/bop-stack-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 37156,
+      "sha256": "407bcf369e3206d7c97a6018978710caa669ec91190625ae98d24302be7cd8e1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/breathing-apparatus-cabinet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11452,
+      "sha256": "78b2c95417ff8a16efdbc3aa48423bd672063448e58bf9be5b1851417199fc55",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/bridge-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29336,
+      "sha256": "088345bf00d8f225199c5a7174392b73e27fe7c132c99d7fbe0a8b6d7cd8ccb7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/bullet-tank-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 73472,
+      "sha256": "b46e0420ff99a7dcf3a61bf3ee6d828995bae4f074ab209c492cd8609db8c8f8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 14,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/bund-wall-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23596,
+      "sha256": "a6d79770bc277fc4f0e87af6684174373510f4d363092c7bca1089c8b727227b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/busbar-gantry-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29104,
+      "sha256": "67d082f2fa48813b3eee2076391bc6a473380f7c7bee34e940bd78148cc3f0df",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/butterfly-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52372,
+      "sha256": "9362f825b8339d9758a1ca2de18bb6771552799d22953730d0e1019b72c5af6a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cable-tray-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29108,
+      "sha256": "db39886ac32e181c47110f4b51aef135065b76ecbb9c578cd11a373a31008c93",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/caisson-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 47112,
+      "sha256": "e01805cec4c468a5e9829471dfe5f87067f13b54bc7816cbf7bf577d4fd2ac10",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 20,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cargo-basket-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23608,
+      "sha256": "ea16f50d06c4b5dc3e7945f9c9d7a39be63ddd355682b0b4702612e20bce55a4",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cartridge-filter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 49968,
+      "sha256": "e13d918acd996122e56ef75ccfa132c796e04a7992bab7134e76dc5408918d10",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cctv-camera-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14588,
+      "sha256": "3284af5c0c363df2896a5b904c2d91f5233866fe9afc7e67dd4478953ad44f23",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cement-unit-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 41100,
+      "sha256": "5cb1229ca5eac7db6f406f8958616efebfe917de7a10af23418df5f48a389ac7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/centrifugal-compressor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42324,
+      "sha256": "6b00a1a988aa71b040d3b84661adb6fe00a2bab80bbdd521565e1b21f8ee261c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/centrifugal-fan-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32360,
+      "sha256": "d27522f1de5894eb102c48a93d2c4158e0799d7bd46a290e0ea48a9514aea607",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/centrifugal-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33696,
+      "sha256": "7befb9be2321ab2be2dd4afd19fdb597828221d682905a54e6d61656204b84e7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/check-valve-piston-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52324,
+      "sha256": "d30ac6b83e3fdf3fad407e448ad238684e87d831b10301c68dddb1f13d152c41",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/chemical-injection-skid-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52380,
+      "sha256": "efcf5f9087e7b88909dfbb5c6783373241aea46e29117f61886a3e39b4d08c70",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/choke-and-kill-manifold-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 49292,
+      "sha256": "d8f29e0f2e619c4ae51ca3f543923c94daed7a7132b0c239fe96a810c8000574",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/choke-manifold-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 58268,
+      "sha256": "e88ff0ea5ef3d791813fb0bbe0f1eec6bce8aacb325e1952d7225aae2601ba28",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 15,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/choke-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52132,
+      "sha256": "cc6d7c5aedb391f17eb68d7bd193c9c418452a95dc6dc68c7bee90a1e6b0eca7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/christmas-tree-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 64064,
+      "sha256": "514c29246c7e6fb874481ac6d729241b39f47b69f6c81b98d1637141268de7f5",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/coiled-tubing-unit-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23608,
+      "sha256": "155b6af8e4908bf988e1672cad1cdaf8f55265a1da2766f801577c9377db61bd",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/column-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 105384,
+      "sha256": "6e11f9eedb12d6080757eef39aa1c46e7b6d2085b89b2f5b8e489e5eadb09f03",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 20,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/compact-prover-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 34676,
+      "sha256": "6f6aa2c7cda4af3a79c05c57b8414bbdf37dda25e4a0d0fb59b02436a0ed575f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/control-console-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15528,
+      "sha256": "98e292699c684a4f61cd117d6af8d1e2cf8fafcd2564241aa2fe3fd0124c3090",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/control-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52272,
+      "sha256": "0db0692359051dbcb4ba517fde3ba04a7f0c92aad67708742f912a1379c5e6cf",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/cooling-tower-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 47208,
+      "sha256": "33cfc7165296883ef78a84f2959609927b8c44b5040a1e342ffb7bcee44455c8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 20,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/coriolis-flowmeter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29280,
+      "sha256": "8606de80cbb8a43b08d1fdced6ae967f3c44063ea3ba0ae79b95fbf0f849dabe",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/davit-crane-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 21408,
+      "sha256": "f058f2f05b6157820fbbcb3bc7e38e741ecc1121116b260aa2c9f52fad17ee27",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/deck-module-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 83488,
+      "sha256": "f81d6d2ea000e1f5dae9d9969ea19d8ccaca14d3b6375e80ef536a90a4a6601f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 23,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/deluge-nozzle-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24892,
+      "sha256": "0bbead753829b248ca5d081c36ae2f77b93be37aa4b1eccbcfa31f44c64b5db5",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/deluge-valve-skid-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52292,
+      "sha256": "c09c84993676ec21b816132fe4308b49cf29f06e48258e4deeff7e9115852616",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/desander-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 41112,
+      "sha256": "48b906178e0a8ce7cc5dfa01c5948331f853cbbda9152d09d175e5c29a4f21a3",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/desk-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15452,
+      "sha256": "9d4a5fa3c7ef45f41f71c604e12b59129ffb9907b98505e92595fa8c2beb5c54",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/diesel-firewater-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24952,
+      "sha256": "4ba2745a6453d872ec90f74c43d0df12a40838a0c5cc9f9973d616fd00a4b03d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/diesel-generator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32208,
+      "sha256": "c91c18e0f5f4e23e2c5440b7fe7f348d917d1d672a3b8cd0253626e333cfdb89",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/disconnector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14572,
+      "sha256": "56c5b9f15050e03250dc719262bafdd8b90519a5c01872ff07ca85f4b77f8d9a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/door-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 6428,
+      "sha256": "2347ea1218e3b2402e334b93b8f8d14d5ceda5e8e1c5e63c87eb62242b0a01b9",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/dp-transmitter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29332,
+      "sha256": "5324732f73c4b1ed681398754eb9452626c9c29301ff45d679b3ff6043ee3b80",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/drain-hub-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24652,
+      "sha256": "40a5c3e1dd4f2c65b918cb2addf8571792ce38626594a9348621ab527b70aee1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/drilling-derrick-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 67524,
+      "sha256": "d5a0fc0190b8c6a539e73db6e356018d5ef1a73e8d11827145f598f5040d2c59",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 27,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/dual-plate-check-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52352,
+      "sha256": "ab003309ba1f633fa6935e084c6eb4fb0e0c0bf0e1ef14622e4b9663a5b8dab0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/e-house-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 13428,
+      "sha256": "f283d121ff3b36a1879ba023715ecf25a5d91ff7e0d6c248be9ae34c3b6e302d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/elbow-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 38104,
+      "sha256": "b2a62037181ef0c35d4277b5c8a523643d752bada4129b970428ac99891d1bb8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/electric-heater-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32828,
+      "sha256": "8da725f0f77c1e18c275f3fcc446b587342b81b7e3ba0a7158edff5f22eff7c9",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/electric-motor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15848,
+      "sha256": "adedcd7b5673259ceecea0c994ea4cdcc9034b6a0f87919f6d66dff8d9de2c8f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/emergency-light-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15880,
+      "sha256": "0b545b5e08d6953419ff0a2153a9a129cb7da0eeed4b6bc37e0a3264e9119450",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/emergency-telephone-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15876,
+      "sha256": "cdd3cc908dca1d48720500bedcc0a4fb82c82408b20da327eaa0ccbcec702400",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/escape-sign-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15876,
+      "sha256": "e4e97a1b448414c919ac98529fa581ed517fb0592c0d307a1d1f7aa60706a255",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/esd-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52316,
+      "sha256": "5b65fb50c84952ed8ab451f949f1a5689a513ffc4f9bf3b33968c94bc49def34",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/expansion-joint-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33652,
+      "sha256": "bb168250ab60b45295a3ce541fb3835215debb95b08da5077d2892b056d46709",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/filter-separator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 88500,
+      "sha256": "8a524f2b254a963a944ad01da7c63942732e3f2920eb63b8bcde5afefa00270e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 18,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fire-alarm-panel-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11492,
+      "sha256": "a4d95a1b90835d503ba2b603c62977c8fbcc7e28a85fc9bd799e1b4e41cb70d6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fire-blanket-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15908,
+      "sha256": "2a1811d48c4b9ac55be74e927dcf19037c190e10ff69973cc683e7145860236b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fire-extinguisher-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15880,
+      "sha256": "9f8af3fe893d30f51564f7484256db0d9e90fd04e50506e4e8403b1d43f354bf",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fire-hydrant-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 25032,
+      "sha256": "8aeda87c249e8eebcc8f5c8a39f3aa8fb3908a82359ec12146446cc60501a771",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fire-monitor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 25044,
+      "sha256": "7b86b78a8f79dac97b760b4a8a7bd3f33afa82c8479e3d53ad663b6e39248ad0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/fired-heater-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 41808,
+      "sha256": "eafe29b89659bcbe48a56cfb84aa0a9eb5ad3218c084301234943e654987a69b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/first-aid-station-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15864,
+      "sha256": "4dcf27cc1bddc00e1434117bccf23e3e5cb17ac58f00895123b5cc50091bb3a8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/flame-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15864,
+      "sha256": "70cd9a1a42af5c848b0971f0ac628c83565ba1b1b08d51edc7a65c7b63231439",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/flanged-joint-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33660,
+      "sha256": "b3fd4917046aa4e25d231ab1dd2307d8d6535bdabefeb5f3b74183caf8779033",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/flare-boom-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24008,
+      "sha256": "41cfbc8c642b1f60eef85fd05ceeb88420f40c1ff11adb3807e6ecedbffe5f41",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/flare-stack-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23992,
+      "sha256": "35d24855b6df0269a8f567dbc19cacf69c18af37627693db543f3eb1f2eb6331",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/flexible-hose-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33628,
+      "sha256": "5a2c3f3b17971e48121c39b61c17fe9d479f26793aa276cfd9af63aae2c36a8c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gas-cylinder-quad-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 60328,
+      "sha256": "ada3c0bae124e73b7e0dc98484ad5ebba1584e9628ea1642e4b7b1d752077180",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 21,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gas-turbine-compressor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 51212,
+      "sha256": "6601544230de7e4de53d7fa469f994c99ac985f0f5a4b132f5fe84f55ae2ea2b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gas-turbine-generator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33832,
+      "sha256": "0652805eab1e433aa2922439b1890912c1a96d97c46d85ba67c84c8ea1ec23d1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gasket-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15760,
+      "sha256": "4e26bdba6fcf3d69d942c1ba9a4b0462992054ab1ab04c5e3ebc1f8d115433f8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gate-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52328,
+      "sha256": "a4dcac61c39fe1f7754aa409919f3b94ba07d92ae9815022fe4a012c43015421",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/gatehouse-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 13424,
+      "sha256": "3fa24f7515d061efde8faf3738f71ffc13daec3b6833aa5f2dc8c65de8f3fee1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/globe-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52308,
+      "sha256": "c4aa5ce71221dc5cece3c4325e72c6ddfc3ce588e2a4f8695fe1c419a14790c8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/grating-panel-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11452,
+      "sha256": "211223caed06dde62ab92bcb5f3c9fa14aed626e7fbf090eb83053e56c15ace8",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/guided-wave-radar-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20304,
+      "sha256": "b040cd417ab856f797ac92aae63859800d0271805031de6060e00b4420f8b1df",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hairpin-exchanger-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 60960,
+      "sha256": "b794c92767530a9f103cfc3734e1e48f3863ec7e22c9cdb450ac47a8a34294ff",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hammer-union-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33672,
+      "sha256": "a6105126f85b18fe272c9b12bc96a4a0c7921c2d7dfc902e677a2f4311eb6b33",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/handrail-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29376,
+      "sha256": "c9afe778c1f5a1f4882489490654d3c943f699c711ef7f9a8f5417b690356b9f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/heat-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15892,
+      "sha256": "24ba2f592eaea80d59c99b41368910cf100fd788b258a1a1baa7daf8edbb45ef",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/helideck-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29120,
+      "sha256": "69d3a50de306047fdfd5407997d09fafee5ac9ba6160f47b3cb0336cde152f38",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/horizontal-separator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 88844,
+      "sha256": "945645e5db205f033453ccee1c1bf79e50cc1d865f3cd494d0f3166da8ff5977",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 18,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hose-reel-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24872,
+      "sha256": "efcbd07867e62335052ce087c237d329cf893c69bbecad9a352fa998c4ebef96",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hv-circuit-breaker-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14596,
+      "sha256": "165d2d5c325e76063c3e330cf68c0c29cb0f905b70cdc3f3eaca417e6a4deaf7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hydraulic-power-unit-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 34716,
+      "sha256": "f5174137a5e900e766a6f7b66fe5bba2be18d23a2e6226dc8cb11cc27fa75412",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hydrocyclone-package-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 43540,
+      "sha256": "02bded28acbce9025cbab3a37b18aa08b752a4cb36f73e2954c7a3dfe8289dc6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hydrogen-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15904,
+      "sha256": "a89a5e05a7872e0cdce7afa08ae0c5c5e933535f37b0476980c19658b6fe6d63",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/hypochlorite-generator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 43400,
+      "sha256": "eb9bb5a1a7d169fcc07476369237b5bbfa8cb6aaf81804f8d704e5642dd5e95b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/industrial-building-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 13488,
+      "sha256": "42cc742b13e192762887159b27f69962e8a6bcee6173338ec6583033db0d8b32",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/instrument-air-dryer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52224,
+      "sha256": "9aa4b4b05a90a275386f6d77c44c6132b4e425f75ae7f315b90de1b83fc8265f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/instrument-air-package-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 25828,
+      "sha256": "0385e9e7388c726d7e33d21d97b00507c089b2512551468514744c2fca59abec",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/instrument-transformer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14584,
+      "sha256": "88b5d63ae63e76946a11c52116238b0af6efed230a04b7d7962a860744c2c637",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/insulating-joint-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33688,
+      "sha256": "6f3aebb21194625a6ab2ca71546a70d4eed9a9518f6a5b836d27061d2e59303c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/jacket-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 46836,
+      "sha256": "6a0ffb5b174fe7dc39d39c6242ce0bb4f0d99290bf95a2be343640c5c05114ba",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 20,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/junction-box-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11444,
+      "sha256": "1c467fc8930d40fc191e970fb3bd28fbc18eede16fef55f9b10708937bc5df95",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/knife-gate-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52344,
+      "sha256": "74a16e8231d0493b877c68f8073fcae6cdddd6ff1c20d1ce6a004ce3ab80be22",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/ladder-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29348,
+      "sha256": "2a2fd60e2b6de1d961412a747ffa191aff1689c8356919ab7c300daf780891ec",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/lap-joint-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24924,
+      "sha256": "5728869b88d8e9e6380831a1a58ca905ba1a18c1ce2f8ccceda6a363ab335ada",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/level-switch-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20468,
+      "sha256": "58ef77ff5e500942e91ce32d68d350e9c822dbd662424c0e36f31a41bfe1eaf4",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/life-ring-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15908,
+      "sha256": "9d98d2c8f33ddefb17774ee9f43032d70d5db68bfbb02926a80a08591c48f254",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/lifeboat-davit-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42836,
+      "sha256": "86d2f375d3022de94cfdeb788789eec75b0590d7a035f7ab400a1d3a3de438dd",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/lifejacket-box-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15888,
+      "sha256": "deb21057f1d90a634cb09127d6c07ae7df1e9f132038e734e01b47acd6b00b8d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/lighting-mast-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11416,
+      "sha256": "9be4dd29c5233f81bfbb484645b2413f62787e5391d325ba03b61392e178e46b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/lightning-protection-mast-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11388,
+      "sha256": "8923405786d95afe8860ff8e02ba06b7a95a19b678b2d6aa280b3b4d19d0fd4b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/local-control-station-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11460,
+      "sha256": "192bc275f005ea7bbebc5d79aaa1aa077229b2d9cde8f0b3d2892dd8aefd0ed6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/magnetic-flowmeter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29296,
+      "sha256": "a84a1e077364d54ed9b27b3093be489658fb2ccc7e3a5230b4e6f7bab37730c7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/magnetic-level-gauge-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29308,
+      "sha256": "e4f66d8f40f3a2633c30d6091581d246fcac1e81e8afd010cf019f98eadab65d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/manual-call-point-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15868,
+      "sha256": "f3dad983b9e2cc80a2698ecfd07742e0589e93138531daa8ef9dfb3038fd3d0b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/marine-loading-arm-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23596,
+      "sha256": "030008d94dc4c7f214f45bb4f7d946869ec3d8738a8f96b32dc046479e9012c0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/metering-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33580,
+      "sha256": "4ff9d86068ce8e052a8dda5bd37765520f4d5d899b2869a0630c52f1c2fee1cd",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/metering-skid-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52400,
+      "sha256": "d0b16dd7531c8496938a75e4055cc8a911a3ce16e6f65fb9f076cc96582873ca",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/module-frame-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 13488,
+      "sha256": "ccecb79bcaedefbe6c0caa168129adfae126978be5a6919fc516d553114903fd",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/monorail-hoist-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 19400,
+      "sha256": "844253e5dcf596af4e029228f27c6ad5ac566019d1b6c189d2af77015e6f6858",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/motor-operated-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 37716,
+      "sha256": "e14c16651d765b9a3d27837853bcdf9a92548abd0da5824bd98d378604c9c938",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/mud-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42708,
+      "sha256": "777aebdc4fade6e35e4edfa25a5e13618c9a861e73e45f1f82640497bfc5e31b",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/mud-tank-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 65228,
+      "sha256": "5047e7a43adfdeea27349bc06f0dceb56d3418a9bb653d2f82697881744f6092",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 12,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/navigation-aid-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11468,
+      "sha256": "1d3a6fe94abd4e0943ed4956d5677d5bcf844372fd2cf2000fd9f607d0006a5e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/needle-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52360,
+      "sha256": "02124e2257c60e164def9e81f6250ab96b81cec08386ba77736c13bd536b6199",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/neutral-earthing-resistor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11416,
+      "sha256": "fcd30ce288b77c230ffaaf8b545376946dca783d995173a1642015a3cf04b70d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/nitrogen-generator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 43396,
+      "sha256": "d0b1aaa445bbb414b3366ef152c53f123cec63faf43b274c90ad976b8a1a50a6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/ocean-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 2232,
+      "sha256": "1ed808cd21351fe120ef92e6bf83daaba5627ceda96d8a3443997ecfcd3740df",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 1,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/oily-water-separator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 71508,
+      "sha256": "b2a0685bf28f05144e6a70b797955d3e62aff6752093291c137bafcc1d4c8d5c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 14,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/olet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42348,
+      "sha256": "4dfc05022895214942d7195d70052b8ec1996a27ce105ff3d08d248cc6500287",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/open-path-gas-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15876,
+      "sha256": "e5bd278e7ba02e846b337fd9e7e743fc8f91dbbd515ad5a617567746121fe684",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/operator-chair-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 22812,
+      "sha256": "51977e022f9555b86eaa7be07a6724a5300104bed9f81acee0b4db99a6e84ce7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/orifice-flowmeter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29312,
+      "sha256": "3950bd14841496026cf04d41eb3c2eaa95afc67c221655014e20f8449b08f51a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pa-loudspeaker-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15876,
+      "sha256": "e77a8ed45cb892d9c2104cb698c773c3e0e6fef09b6f8247402e3bd5106d4585",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/packaged-boiler-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 50712,
+      "sha256": "b397f551d737b6e092c2d53c45cb1a2c27521c9d602c8f3f1c4e86f0f8c5714d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 12,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pedestal-crane-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 26564,
+      "sha256": "1082192627361b12a388670780b38f3d8aeedb3cce130e08dc2d186e096e9796",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/perimeter-fence-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14592,
+      "sha256": "ec772d3a08f0a13e33abebcd7112deb9729150eab6076b7e9f25cc117bc2b4cc",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pig-launcher-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 70376,
+      "sha256": "7fa6947a76b8095e9e6c1c94149e4f8c3a99f375607f5fe8fb27864ff3cee179",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipe-clamp-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15860,
+      "sha256": "f71e982f5ad55b6d43a6716b271d2a7390cfacef602cbfa446f823a43a6deee9",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipe-handling-catwalk-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14596,
+      "sha256": "fa8cc16a357da7ff8ed2c5c46b3f0d21ca462bc9c7368c3f62922da82a4892fa",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipe-rack-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29216,
+      "sha256": "7a5ca12b056f2ea60c4876a258b3b733a2b076661c94c322115a5fe4f0e56200",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipe-spool-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33660,
+      "sha256": "c6d58b871db7e8aa1341caaafdaa1e6b64061397445d51252e18e3234f125b66",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipe-support-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15880,
+      "sha256": "464aa91dcd294c89fa459a40b7d25081a6b69272476bbb7082c649344112ced2",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pipeline-valve-station-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52232,
+      "sha256": "b7addaf12280ba418888d6ca1c6d383900ddfc64ecaa9820b2dac756058b4aba",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/plate-heat-exchanger-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 61392,
+      "sha256": "bba7d8b9e2675e3da7132f8a71c03c1beb51b46d87087c28a3f945d9e8699f44",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/plem-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 49688,
+      "sha256": "a4d5dba7c8cbc83dfc01631de001fed545cddd0c3d8c0ff1171a4920a0b35b54",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/plet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32276,
+      "sha256": "c43147ee060b13ae746597e337b78bb3d0b58e2e7f553aee3074d60798ac0fe5",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/plug-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52288,
+      "sha256": "88b844bcb5b4ec046b80c1ab00ae8093fc44bcee7776c1c70585758811d1bc78",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/point-gas-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15908,
+      "sha256": "b07e1d4a3ad422708576d3cb4c6b0efd74775edeb369db2fc9f750f5ce71e84e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pressure-gauge-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20272,
+      "sha256": "e215d5388712263f44eeae1616ef751f54ad3292c52e8d5bd4500959b98b7ccb",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pressure-safety-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52236,
+      "sha256": "f3204934ed05e7df6fe948fd6655f84c5b64081fb9a6bee73ced4c0b54fb9bac",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pressure-switch-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20268,
+      "sha256": "b9e252d30852869e33bd12af7a562edefa2dda17aaf463890ea7f6b42a958078",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pressure-transmitter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20480,
+      "sha256": "558b4ff11e74f05e816faf3373c4f3c18286a9e4bd10123ea72855035f812bb9",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/printed-circuit-heat-exchanger-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 61276,
+      "sha256": "e8ffa70d7df3619dc2e7f8b6e125f09ee520480a8fbb4394db2f66b0f7764018",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/production-manifold-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 102392,
+      "sha256": "596b7f959755c43558ab6d18ffa99093dcb62150e53803cf780334de92062730",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 25,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/progressive-cavity-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33672,
+      "sha256": "066cad496746e568032a8e673aa1560bce469f29bdcec76b756be635286f766d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/pump-drive-engine-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 104356,
+      "sha256": "323face0942b3a92e78b5460b812909f191904432247f016565d2c2067eb2757",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 25,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/reciprocating-compressor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33668,
+      "sha256": "544eac676dff750aef29a384d18f932a894b01bf87aec867758e7dc01a8cce45",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/reciprocating-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33868,
+      "sha256": "4fbecc6244cfab388599f7a8b9bb2474e945781c1461aea963ae7ec2f573c2f5",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/reducer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 38832,
+      "sha256": "a277d54bc519da4d9ad2ea3da14116f4516ca1c03198860cc91766c4cd14f490",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/restriction-orifice-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33676,
+      "sha256": "b10b49722d0375ba691e7816979afd113effbf9ee0163e343f7553bcb2bcbc7e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/riser-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42668,
+      "sha256": "defebe6b56b7e0314609c8cb8abca61ac3d9b666254eba9ddf3a42ad4fafc9e0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 8,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/room-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 7832,
+      "sha256": "1a7309a8c92e82b76b8a453650ab964ae0f1bd0c612489e0c2292a380971abaa",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/rupture-disc-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33688,
+      "sha256": "bffc50add9f3f4a61b6182ae1242ba56153983060b9203283b062b97b41dd27a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/safety-shower-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 25032,
+      "sha256": "fdd175589c6ac55171228dba2cabf2d27a630c01a890f0a60f907c117ea330e5",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/screw-compressor-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33672,
+      "sha256": "d7dedaf4e1b11c48a31ae8338cbf46943cf16614814dd81888e0b8a1961315f2",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/shale-shaker-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23616,
+      "sha256": "d7e64ff68a4718c6236e234d97ba53caff4d49af41a735836ff512a8481ecf9e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/shell-and-tube-exchanger-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 60688,
+      "sha256": "7f3d4e305ef5c5455781f7f15ec074bc96477ceb0eb9e04e9ed069d0275c601f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/shipping-container-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11484,
+      "sha256": "68f778e6bd0c7875e90437e87a1919222e8c55797c244193b67a2b2db5a50161",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/sight-glass-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33684,
+      "sha256": "c39e1f2137b47b76a2e434d28f482096873b3fa65d735e6ddaccdd08716f3e75",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/sky-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 19436,
+      "sha256": "e7a864815dfc95323d05be36fbce89df53e54be9eaee47c6c1ee13352c56a2f4",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 1,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/slip-on-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24848,
+      "sha256": "8baf41c442b712930579843234419826967e702cd34e26f5eeac4429fd31f576",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/slug-catcher-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 41316,
+      "sha256": "0610365aea054eaf0dc9e12db295c750d2e93e298a1248ad666538dcd2e9d088",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/small-bore-fitting-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33624,
+      "sha256": "744b322d2d4b5b16361ce63f7e18484daeb1b9e380153c74c3775ecb0dea46d7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/smoke-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15912,
+      "sha256": "cb8a5b58f1c1373ae42811928ca2c2fa57b51e02efe9d1030c2554bae442e56d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/socket-weld-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24856,
+      "sha256": "63755191d47a96dcdc1f93a6d4bbb03a7a2d7943b478b1b2bd243bd475039db7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/spectacle-blind-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33716,
+      "sha256": "ec50cae6d20d197213905c7696cea9de1d815a15406a6b1c70ee87379fc3547d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/spherical-tank-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 56048,
+      "sha256": "a15d51953831a5be2757c680791708f7d811bf4b471a1b6951d874af84aec83f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/stair-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29128,
+      "sha256": "792a27c5ff3c6bba15fac1332003a4ae02f1a16dec1d992992be64dfcd76d7de",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/steam-trap-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33724,
+      "sha256": "30201864ba1862ba979fefe4b04f67db33d9d775922198a21e5eb972fd8f6190",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/steel-beam-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29212,
+      "sha256": "691c774b9a331108daad7870994bb6d58e5351bb9d7d47257e9d4a072f437ba1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 16,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/steel-column-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 6020,
+      "sha256": "ac61c564b55f046e332c57b18e863fc6e3d70c56f869c03c60f3658761b61b1c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/storage-tank-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 56988,
+      "sha256": "07b485ddce8662d73302f2bcf9d46c1dc045c3dc137e36193fe4033256770af3",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/stud-bolt-set-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15900,
+      "sha256": "812c8d330d2598a0f3fb9cbe8e99f4322e9c5f5baf98ae0d4ceeb193f54be4f7",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/submersible-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24956,
+      "sha256": "814293f1e5a167196db549e359511a656a5aa29de5733dfa8bd7cf0ffa0d3936",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/subsea-manifold-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 83776,
+      "sha256": "bbf572bb37dc64359429953d68f80058e6e3d0f4cfd274479110faac549701f1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 21,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/subsea-tree-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32448,
+      "sha256": "161ef19f062b7217665cf19f21d4d9647b868e0808459bd6b114af03aee2e498",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/surge-arrester-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 14560,
+      "sha256": "5893280d6db4cc809fdbe31b344bb7a23586fd4e14ed6d1e11847dae92e50d8e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/swing-check-valve-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52284,
+      "sha256": "058d1f2d2563a66f29a8bdcf944a35041f4a3e24685cc7907059e86d5f08e15d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/switchgear-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11484,
+      "sha256": "819b836a3d960d87aa07364c02a1384cbfd185de2c50ff044bb878b2cc516e2c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/swivel-ring-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24912,
+      "sha256": "409ea4e764624b0bcd805303c8d91dd397afe46585a9d3e709847195e90f2df6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/system-cabinet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11500,
+      "sha256": "abbe212f1dff4c2b1aba7099bc98f77d2566bf250f7a1c962696a39ed3b5c21f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/tee-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 46928,
+      "sha256": "6642843244396638536c7578737678665eb84d593247d000be9ba33c91464749",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 10,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/teg-regeneration-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52208,
+      "sha256": "ded68cb58558bdbd066f958dc760f7b948efeeff9757da9d0ff2e6938097835a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/temperature-gauge-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20276,
+      "sha256": "611a71eebcdf8306e92de2c6e383ed24d9aff4a662703fd37d0937bb854a9201",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/temperature-transmitter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 20280,
+      "sha256": "9ae57b5a5af5150fa253b540d4b8fc42a4c2ec93d42b15398d335c75e79d9cfa",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/threaded-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24824,
+      "sha256": "c78a4e15497c46485f73293907f5be9a78b59ef8dfbf45b15c173e81e524eb93",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/tote-tank-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 43192,
+      "sha256": "5fbbfbbec31cdb212c1b0cad1ffd93f43adbe6e6f7b28e0623c12bdab1bbc54c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 15,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/toxic-gas-detector-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15896,
+      "sha256": "811b1c82a07cfe78edebb8dff2f1f85b87df4e680bbb09f5a59b89f928986644",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/toxic-gas-panel-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11464,
+      "sha256": "486f564e1ff44c722c55af358ac4ae02cf262ff20f5ffff4ad991946030e4010",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/transformer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11392,
+      "sha256": "cbc6b29bc4f1d450d7f3a5df0a7a4af53ea87b2010607218daa9d4a97cfa6637",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/truck-loading-bay-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 32436,
+      "sha256": "460e2c780932367585d3836ae73c06507851fa9084e8801b1b44c1ca6b218d4f",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/ultrasonic-flowmeter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29296,
+      "sha256": "5d3b441c28b2c225997b1930a6882cdaa5549a6bf6cf4a699d1d52388024bd90",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/umbilical-termination-assembly-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 50164,
+      "sha256": "c86df84efe09bfcf184ac5effe1bcacde28b5decd69fe409c7fca9559aee7a93",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/ups-battery-cabinet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11408,
+      "sha256": "14b79b983fc418f798138692c3b53e1ccd7c527df513b0237e859cc3785728a2",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/utility-station-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 42068,
+      "sha256": "90a002b5a4c4a3909cf1f245147cca9f63f9ac780baf1b8e52383c068de90de6",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vent-boom-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 50324,
+      "sha256": "db860cce3fee9963426dbe6b05f3547ed0798904e99fd9988c8dadcd2ca3e89a",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vent-stack-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 23992,
+      "sha256": "0ffefc2572b0e36705140e25a96b7721e37e1bbef161d662fb14fd35914725fe",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vertical-inline-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33844,
+      "sha256": "9c6d41f5f9a8a8df62e5ad1567f97c1ef737a03bb313fc9fd2f513a70785bd3d",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 9,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vertical-separator-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 97764,
+      "sha256": "cc1c269ca74051f7ebe512277dd68af446b7b7619c7d2619415fe20ae74f12c2",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 20,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vertical-turbine-pump-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24996,
+      "sha256": "958afc35b290062f036afd548b84f0d9fff99c707909e90024aa2f61dcf48706",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vfd-cabinet-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11456,
+      "sha256": "0cc61d1fc2f3f769cbc97516451857d2598fd7c04133ea0397a0804c0f9ab2a3",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vibration-probe-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11444,
+      "sha256": "716d0e2aa849e3292c740bdecd34c3decd182bcffa3ccd4367b79de791fb1738",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/video-wall-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 27820,
+      "sha256": "e122a42e054d0b8fdf363824fbec21b1e0676fa3f545ac696e718dd96df06d3e",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 15,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/vortex-flowmeter-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 29284,
+      "sha256": "d11add2d559bc5e3ed2d04d72c66a70e79bdf253989e8db95c5eeac193d7b207",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/wall-display-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 9372,
+      "sha256": "80b12a04ac8ad631942bce406ec1903723a0dfa17a7dc49f84831dfb41ff40a0",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/waste-injection-skid-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 52384,
+      "sha256": "b0de0f42df2852a0a7cde3897a6948afec2c2ef720dfac9bf3cf24d2a267aeca",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/water-filter-package-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 43560,
+      "sha256": "547f8825e50a4dbcc2f3c025024a275f8d9919fccdd1f9d67d96cd4b6fe03f67",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 11,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/weld-neck-flange-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 24884,
+      "sha256": "2eac814c0be1ceea9c0936f8348ef1e2cd85132eb01ed36eb03c1f9f41180efa",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 5,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/wellhead-control-panel-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 11420,
+      "sha256": "8cae2571fc46af305ecefa664d31987708cdf8b7972c26efb08bf490547be1ba",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 6,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/wellhead-housing-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 64092,
+      "sha256": "d3977eadb4ae7aa4370b1b926023e0e308deb4c78168bdb4b58c8eeee2e70890",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 13,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/window-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 6252,
+      "sha256": "f90ab767058923c85ba76ff14c182a140922cfdf54d5c769e78636d7c5462a06",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 3,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/windsock-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 15868,
+      "sha256": "791fda4ec42624f78683dede76da4873520a94d8c87c623b55cce91e9708340c",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 4,
+      "generator": "THREE.GLTFExporter"
+    },
+    {
+      "path": "assets/decktwin-catalog/reconstructions/y-strainer-reconstruction.glb",
+      "kind": "reconstruction",
+      "bytes": 33728,
+      "sha256": "1d71f521aed4366d5dccd391959448b9da0edc4e3da3dd1a28b91b62762715f1",
+      "glb_version": 2,
+      "declared_length_ok": true,
+      "meshes": 7,
+      "generator": "THREE.GLTFExporter"
+    },
     {
       "path": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
       "kind": "reconstruction",
@@ -120,7 +2400,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/basket-strainer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -130,7 +2410,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/expansion-joint-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -140,7 +2420,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/blind-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -150,7 +2430,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/olet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -160,7 +2440,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/elbow-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -170,7 +2450,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/flanged-joint-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -180,7 +2460,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/flexible-hose-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -190,7 +2470,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gasket-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -200,7 +2480,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hammer-union-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -210,7 +2490,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/insulating-joint-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -220,7 +2500,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/lap-joint-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -230,7 +2510,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/drain-hub-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -240,7 +2520,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipe-clamp-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -250,7 +2530,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipe-spool-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -260,7 +2540,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipe-support-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -270,7 +2550,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/reducer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -280,7 +2560,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/restriction-orifice-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -290,7 +2570,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/rupture-disc-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -300,7 +2580,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/sight-glass-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -310,7 +2590,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/slip-on-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -320,7 +2600,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/small-bore-fitting-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -330,7 +2610,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/socket-weld-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -340,7 +2620,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/spectacle-blind-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -350,7 +2630,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/steam-trap-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -360,7 +2640,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/stud-bolt-set-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -370,7 +2650,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/swivel-ring-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -380,7 +2660,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/steel-column-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -390,7 +2670,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/threaded-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -400,7 +2680,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/utility-station-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -410,7 +2690,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/weld-neck-flange-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -420,7 +2700,7 @@
       "category": "piping",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/y-strainer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -430,7 +2710,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/ball-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -440,7 +2720,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/blowdown-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -450,7 +2730,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/butterfly-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -460,7 +2740,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/control-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -470,7 +2750,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/dual-plate-check-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -480,7 +2760,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/esd-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -490,7 +2770,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gate-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -500,7 +2780,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/globe-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -520,7 +2800,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/motor-operated-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -530,7 +2810,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/needle-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -540,7 +2820,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/check-valve-piston-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -550,7 +2830,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/plug-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -560,7 +2840,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pressure-safety-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -570,7 +2850,7 @@
       "category": "valves",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/swing-check-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -580,7 +2860,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/air-receiver-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -590,7 +2870,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/storage-tank-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -600,7 +2880,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cartridge-filter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -610,7 +2890,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/slug-catcher-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -620,7 +2900,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/filter-separator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -630,7 +2910,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/horizontal-separator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -640,7 +2920,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/bullet-tank-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -650,7 +2930,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/spherical-tank-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -660,7 +2940,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/column-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -670,7 +2950,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vertical-separator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -680,7 +2960,7 @@
       "category": "vessels",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/desander-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -690,7 +2970,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/air-cooled-exchanger-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -700,7 +2980,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vent-stack-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -710,7 +2990,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cooling-tower-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -720,7 +3000,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/electric-heater-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -730,7 +3010,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fired-heater-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -740,7 +3020,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/flare-boom-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -750,7 +3030,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/flare-stack-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -760,7 +3040,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/plate-heat-exchanger-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -770,7 +3050,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hairpin-exchanger-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -780,7 +3060,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/printed-circuit-heat-exchanger-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -790,7 +3070,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/shell-and-tube-exchanger-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -800,7 +3080,7 @@
       "category": "thermal",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vent-boom-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -810,7 +3090,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/centrifugal-compressor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -820,7 +3100,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/centrifugal-fan-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -830,7 +3110,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/centrifugal-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -840,7 +3120,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/metering-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -850,7 +3130,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pump-drive-engine-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -860,7 +3140,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/diesel-firewater-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -870,7 +3150,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/diesel-generator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -880,7 +3160,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/electric-motor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -890,7 +3170,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gas-turbine-generator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -900,7 +3180,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gas-turbine-compressor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -910,7 +3190,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/between-bearings-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -920,7 +3200,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/screw-compressor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -930,7 +3210,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/progressive-cavity-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -940,7 +3220,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/reciprocating-compressor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -950,7 +3230,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/reciprocating-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -960,7 +3240,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/submersible-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -970,7 +3250,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vertical-inline-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -980,7 +3260,7 @@
       "category": "rotating",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vertical-turbine-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -990,7 +3270,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/bop-stack-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1000,7 +3280,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/choke-and-kill-manifold-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1010,7 +3290,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/christmas-tree-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1020,7 +3300,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pig-launcher-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1030,7 +3310,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/drilling-derrick-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1040,7 +3320,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/production-manifold-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1050,7 +3330,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/riser-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1060,7 +3340,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/wellhead-housing-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1070,7 +3350,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/choke-valve-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1080,7 +3360,7 @@
       "category": "wellhead",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/wellhead-control-panel-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1090,7 +3370,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/mud-tank-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1100,7 +3380,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cement-unit-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1110,7 +3390,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/choke-manifold-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1120,7 +3400,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/coiled-tubing-unit-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1130,7 +3410,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/mud-pump-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1140,7 +3420,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipe-handling-catwalk-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1150,7 +3430,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/plem-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1160,7 +3440,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/plet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1170,7 +3450,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/shale-shaker-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1180,7 +3460,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/subsea-manifold-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1190,7 +3470,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": "assets/subsea-tree/model/subsea-tree-reconstruction-default.glb",
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/subsea-tree-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1200,7 +3480,7 @@
       "category": "drilling",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/umbilical-termination-assembly-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1210,7 +3490,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/coriolis-flowmeter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1220,7 +3500,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/dp-transmitter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1230,7 +3510,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/magnetic-flowmeter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1240,7 +3520,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/guided-wave-radar-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1250,7 +3530,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/magnetic-level-gauge-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1260,7 +3540,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/orifice-flowmeter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1270,7 +3550,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pressure-gauge-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1280,7 +3560,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pressure-switch-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1290,7 +3570,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pressure-transmitter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1300,7 +3580,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/temperature-gauge-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1310,7 +3590,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/temperature-transmitter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1320,7 +3600,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/ultrasonic-flowmeter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1330,7 +3610,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/level-switch-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1340,7 +3620,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vibration-probe-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1350,7 +3630,7 @@
       "category": "instruments",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vortex-flowmeter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1360,7 +3640,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/acoustic-gas-leak-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1370,7 +3650,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/alarm-beacon-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1390,7 +3670,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/breathing-apparatus-cabinet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1400,7 +3680,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/deluge-nozzle-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1410,7 +3690,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/deluge-valve-skid-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1420,7 +3700,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/emergency-telephone-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1430,7 +3710,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/escape-sign-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1440,7 +3720,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/emergency-light-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1450,7 +3730,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fire-blanket-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1460,7 +3740,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fire-extinguisher-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1470,7 +3750,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hose-reel-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1480,7 +3760,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fire-monitor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1490,7 +3770,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/first-aid-station-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1500,7 +3780,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/heat-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1510,7 +3790,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hydrogen-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1520,7 +3800,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/flame-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1540,7 +3820,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/life-ring-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1550,7 +3830,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/manual-call-point-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1560,7 +3840,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/open-path-gas-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1570,7 +3850,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pa-loudspeaker-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1580,7 +3860,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fire-hydrant-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1590,7 +3870,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/point-gas-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1610,7 +3890,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/safety-shower-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1620,7 +3900,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/aspirating-smoke-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1630,7 +3910,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/toxic-gas-panel-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1640,7 +3920,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/toxic-gas-detector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1650,7 +3930,7 @@
       "category": "safety",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/windsock-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1660,7 +3940,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/access-platform-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1670,7 +3950,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/grating-panel-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1680,7 +3960,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cable-tray-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1690,7 +3970,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/ladder-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1700,7 +3980,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/caisson-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1710,7 +3990,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/module-frame-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1720,7 +4000,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/handrail-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1730,7 +4010,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/deck-module-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1740,7 +4020,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/helideck-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1750,7 +4030,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/jacket-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1760,7 +4040,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipe-rack-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1770,7 +4050,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/bridge-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1780,7 +4060,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/stair-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1790,7 +4070,7 @@
       "category": "structure",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/steel-beam-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1810,7 +4090,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/analyser-shelter-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1820,7 +4100,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/e-house-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1830,7 +4110,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/junction-box-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1840,7 +4120,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/lighting-mast-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1850,7 +4130,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/lightning-protection-mast-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1860,7 +4140,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/local-control-station-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1870,7 +4150,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/navigation-aid-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1880,7 +4160,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/neutral-earthing-resistor-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1890,7 +4170,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/transformer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1900,7 +4180,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/switchgear-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1910,7 +4190,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/ups-battery-cabinet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1920,7 +4200,7 @@
       "category": "electrical",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/vfd-cabinet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1930,7 +4210,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/operator-chair-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1940,7 +4220,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/control-console-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1950,7 +4230,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/door-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1960,7 +4240,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cctv-camera-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1970,7 +4250,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/fire-alarm-panel-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1980,7 +4260,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/room-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -1990,7 +4270,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/desk-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2000,7 +4280,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/system-cabinet-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2010,7 +4290,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/video-wall-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2020,7 +4300,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/wall-display-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2030,7 +4310,7 @@
       "category": "interiors",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/window-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2040,7 +4320,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gas-cylinder-quad-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2050,7 +4330,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/shipping-container-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2060,7 +4340,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/lifeboat-davit-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2070,7 +4350,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/monorail-hoist-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2080,7 +4360,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/cargo-basket-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2090,7 +4370,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/tote-tank-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2100,7 +4380,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pedestal-crane-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2110,7 +4390,7 @@
       "category": "lifting",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/davit-crane-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2120,7 +4400,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/chemical-injection-skid-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2130,7 +4410,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/compact-prover-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2140,7 +4420,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hydrocyclone-package-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2150,7 +4430,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hypochlorite-generator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2160,7 +4440,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/metering-skid-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2170,7 +4450,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hydraulic-power-unit-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2180,7 +4460,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/instrument-air-dryer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2190,7 +4470,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/instrument-air-package-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2200,7 +4480,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/nitrogen-generator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2210,7 +4490,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/water-filter-package-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2220,7 +4500,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/teg-regeneration-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2230,7 +4510,7 @@
       "category": "packages",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/waste-injection-skid-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2240,7 +4520,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/bund-wall-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2250,7 +4530,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/gatehouse-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2260,7 +4540,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/hv-circuit-breaker-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2270,7 +4550,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/disconnector-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2280,7 +4560,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/industrial-building-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2290,7 +4570,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/instrument-transformer-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2300,7 +4580,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/marine-loading-arm-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2310,7 +4590,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/oily-water-separator-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2320,7 +4600,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/packaged-boiler-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2330,7 +4610,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/perimeter-fence-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2340,7 +4620,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/pipeline-valve-station-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2350,7 +4630,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/busbar-gantry-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2360,7 +4640,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/surge-arrester-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2370,7 +4650,7 @@
       "category": "onshore",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/truck-loading-bay-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2380,7 +4660,7 @@
       "category": "environment",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/ocean-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     },
@@ -2390,7 +4670,7 @@
       "category": "environment",
       "official_glb": null,
       "official_glb_status": "missing-gated-signed-in-download",
-      "reconstruction_glb": null,
+      "reconstruction_glb": "assets/decktwin-catalog/reconstructions/sky-reconstruction.glb",
       "markdown_downloaded": true,
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token"
     }
