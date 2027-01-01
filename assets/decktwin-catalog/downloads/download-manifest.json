@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "209/228 markdown files downloaded. Remaining by category: interiors 11, lifting 8. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "220/228 markdown files downloaded. Remaining by category: lifting 8. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -188,6 +188,14 @@
       "sha256": "b7c65c764e3e9fac6e4f119107014b639c728a16e026119dd4607ffbd4883e69"
     },
     {
+      "slug": "cctv-camera",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/cctv-camera.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cctv-camera.md",
+      "bytes": 2475,
+      "sha256": "d1bb04fb5a1f5442572dd038615d49627199e335f8e9ca666b9906a3afac8727"
+    },
+    {
       "slug": "cement-unit",
       "category": "drilling",
       "url": "https://decktwin.com/r/cement-unit.md",
@@ -292,6 +300,14 @@
       "sha256": "269585f1a3f9f4844867a7032ae6b52c24e8a88b81e41533ed6183c4b2f913da"
     },
     {
+      "slug": "control-console",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/control-console.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/control-console.md",
+      "bytes": 3108,
+      "sha256": "057cc88e92cd8d28a998f7f1326f280d3bad839d07235419571202a82b0387d2"
+    },
+    {
       "slug": "control-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/control-valve.md",
@@ -348,6 +364,14 @@
       "sha256": "0ea8ad3dbd44d8ab975adff7281ba3309562ec6bf07a67086e32e0e10336a3f6"
     },
     {
+      "slug": "desk",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/desk.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/desk.md",
+      "bytes": 3323,
+      "sha256": "2e22b74ab786278ce0169b36b197fc95802b06374dc5c269a7eb25700a17edf0"
+    },
+    {
       "slug": "diesel-firewater-pump",
       "category": "rotating",
       "url": "https://decktwin.com/r/diesel-firewater-pump.md",
@@ -370,6 +394,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/disconnector.md",
       "bytes": 2584,
       "sha256": "7cd59fa52fc41b7c656909c3a55829d9557ffa18826c6b69cb2a2191a17b0429"
+    },
+    {
+      "slug": "door",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/door.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/door.md",
+      "bytes": 3387,
+      "sha256": "8abebf69589d92e3ae287b05ce12d2b80a81f3a24695c4f4976b44da90c960f8"
     },
     {
       "slug": "dp-transmitter",
@@ -482,6 +514,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/filter-separator.md",
       "bytes": 3274,
       "sha256": "ad03ca79449bf3538a86725aff918c04d0cf991bb88d771d36c288d9f11c8698"
+    },
+    {
+      "slug": "fire-alarm-panel",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/fire-alarm-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-alarm-panel.md",
+      "bytes": 4008,
+      "sha256": "6a7e285ac7dcd7f1280693c77e63a9e20a3b7ad850e2a3b54fbd62c14124e8e5"
     },
     {
       "slug": "fire-blanket",
@@ -1004,6 +1044,14 @@
       "sha256": "9ed498db6e8cf00e9b287fce630184f16d4dd8e88d113c1fa21a95fa79814602"
     },
     {
+      "slug": "operator-chair",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/operator-chair.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/operator-chair.md",
+      "bytes": 1909,
+      "sha256": "42ec972f780f25398c7b06a8b56590f157370692e7218eeff04a399f3beeb738"
+    },
+    {
       "slug": "orifice-flowmeter",
       "category": "instruments",
       "url": "https://decktwin.com/r/orifice-flowmeter.md",
@@ -1236,6 +1284,14 @@
       "sha256": "dc62121251bcc80b76501f613c4ef7e68ec8559fbcf35fa465fcc0d483475268"
     },
     {
+      "slug": "room",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/room.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/room.md",
+      "bytes": 3108,
+      "sha256": "6f345dfa4fe27427c745868c2bd7902184d6de0d1b1722cdde99bd1084dbdb9a"
+    },
+    {
       "slug": "rupture-disc",
       "category": "piping",
       "url": "https://decktwin.com/r/rupture-disc.md",
@@ -1452,6 +1508,14 @@
       "sha256": "7eb5559020b795844cb9d55f10bedeb90cc9e47abb80bca8e3ebae8ce6036a7a"
     },
     {
+      "slug": "system-cabinet",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/system-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/system-cabinet.md",
+      "bytes": 2869,
+      "sha256": "095c4fbb5b2abb07e02e44bd5d5ccb2e0f2459c3a94abfdc202139568e516dc5"
+    },
+    {
       "slug": "tee",
       "category": "piping",
       "url": "https://decktwin.com/r/tee.md",
@@ -1612,12 +1676,28 @@
       "sha256": "3e4514c374f7007fcc1cc3b0a562bd921dceb45886e2347ec57c1d93ce866497"
     },
     {
+      "slug": "video-wall",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/video-wall.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/video-wall.md",
+      "bytes": 2513,
+      "sha256": "df9738f30a0b06fa4a45dc61712dbc1755becd8c9e4c35edfdc9d4eaa1f57653"
+    },
+    {
       "slug": "vortex-flowmeter",
       "category": "instruments",
       "url": "https://decktwin.com/r/vortex-flowmeter.md",
       "local": "assets/decktwin-catalog/downloads/markdown/vortex-flowmeter.md",
       "bytes": 2477,
       "sha256": "ae9917a0509152072bfefb7d9eca2691168195445401102dbc5c958c50cdc43d"
+    },
+    {
+      "slug": "wall-display",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/wall-display.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wall-display.md",
+      "bytes": 2336,
+      "sha256": "f0206f7dbce1fe31b29a574c4a639b02b97ff8c347520cf3870efcb3a0334cd7"
     },
     {
       "slug": "waste-injection-skid",
@@ -1658,6 +1738,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/wellhead-housing.md",
       "bytes": 2833,
       "sha256": "ac56c7ca86773d32d7027172f28cc41d2bd65373c44070a7d98e119470987c56"
+    },
+    {
+      "slug": "window",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/window.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/window.md",
+      "bytes": 2583,
+      "sha256": "80a22c3436ecc5e30928e5962815cc20e03bc4243ae6f9cf98591b39ecf29d9b"
     },
     {
       "slug": "windsock",
