@@ -1,4 +1,4 @@
-# Subsea Xmas tree — Deck Twin 数据建档（阶段一）
+# Subsea Xmas tree — Deck Twin 资产归档与可视化报告
 
 来源：<https://decktwin.com/components/subsea-tree> · 检索日期 2027-01-01
 
@@ -16,14 +16,23 @@
 
 关键规格（起始参数）：垂直树、生产 5" / 环空 2"、含 choke；端口 `production` (2.500, 2.300, 0) → +X，`annulus` (−2.400, 2.300, 0) → −X；海床 y=0，hub 无法兰等级。
 
+## 已完成（阶段二）
+
+| 入口 | 说明 |
+|---|---|
+| [`report/index.html`](report/index.html) | **完整可视化报告**：交互 3D(树型/NPS/choke/hub 可调)、变体包围盒与尺寸图表、P&ID、资产清单 |
+| [`REPORT.md`](REPORT.md) | 文字版完整报告：规格、下载状态、重建验证、补下方法 |
+| [`model/subsea-tree.js`](model/subsea-tree.js) | 参数化 three.js 重建构建器(props 与原组件同名) |
+| [`model/subsea-tree-reconstruction-default.glb`](model/subsea-tree-reconstruction-default.glb) | 重建 GLB(默认变体;实测 5.320×5.480×4.820 m vs 公布 5.30×5.48×4.82 m) |
+| [`data/asset-manifest.json`](data/asset-manifest.json) | 逐项资产状态 + SHA-256 |
+| [`data/reconstruction-variants.json`](data/reconstruction-variants.json) | 六变体实测包围盒 |
+
 ## 未完成（与刀闸阀相同的门控）
 
 - **GLB/STEP/STL**：需登录账号在页面下载（个人使用）。下载后把 `.glb` 上传到对话，
   或本地运行刀闸阀归档的 `tools/download_decktwin_assets.py` 同类流程后推送本分支。
 - **源代码**：仅更高计划；本归档不从网页查看器 JS 分块中提取/逆向其参数化源代码。
-- **独立重建模型/可视化报告**：尚未实施。确认需要后可按刀闸阀归档的模式再建
-  （`assets/knife-gate-valve/`，PR #15）：
-  参数化 three.js 构建器 + GLB 导出校验 + 交互报告。
+- **官方 GLB 入仓与对比验证**：待账号持有人下载后按上方流程导入。
 
 ## 刀型闸阀（上一任务）的正确下载路径
 
