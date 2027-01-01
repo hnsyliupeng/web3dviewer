@@ -726,7 +726,7 @@
       "thumbnail": "https://decktwin.com/thumbs/air-receiver.webp",
       "og_image": "https://decktwin.com/og/components/air-receiver.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "storage-tank",
@@ -740,7 +740,7 @@
       "thumbnail": "https://decktwin.com/thumbs/storage-tank.webp",
       "og_image": "https://decktwin.com/og/components/storage-tank.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "cartridge-filter",
@@ -754,7 +754,7 @@
       "thumbnail": "https://decktwin.com/thumbs/cartridge-filter.webp",
       "og_image": "https://decktwin.com/og/components/cartridge-filter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "slug-catcher",
@@ -768,7 +768,7 @@
       "thumbnail": "https://decktwin.com/thumbs/slug-catcher.webp",
       "og_image": "https://decktwin.com/og/components/slug-catcher.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "filter-separator",
@@ -782,7 +782,7 @@
       "thumbnail": "https://decktwin.com/thumbs/filter-separator.webp",
       "og_image": "https://decktwin.com/og/components/filter-separator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "horizontal-separator",
@@ -796,7 +796,7 @@
       "thumbnail": "https://decktwin.com/thumbs/horizontal-separator.webp",
       "og_image": "https://decktwin.com/og/components/horizontal-separator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "bullet-tank",
@@ -810,7 +810,7 @@
       "thumbnail": "https://decktwin.com/thumbs/bullet-tank.webp",
       "og_image": "https://decktwin.com/og/components/bullet-tank.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "spherical-tank",
@@ -824,7 +824,7 @@
       "thumbnail": "https://decktwin.com/thumbs/spherical-tank.webp",
       "og_image": "https://decktwin.com/og/components/spherical-tank.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "column",
@@ -838,7 +838,7 @@
       "thumbnail": "https://decktwin.com/thumbs/column.webp",
       "og_image": "https://decktwin.com/og/components/column.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vertical-separator",
@@ -852,7 +852,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vertical-separator.webp",
       "og_image": "https://decktwin.com/og/components/vertical-separator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "desander",
@@ -866,7 +866,7 @@
       "thumbnail": "https://decktwin.com/thumbs/desander.webp",
       "og_image": "https://decktwin.com/og/components/desander.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "air-cooled-exchanger",
@@ -3246,7 +3246,7 @@
       "thumbnail": "https://decktwin.com/thumbs/ocean.webp",
       "og_image": "https://decktwin.com/og/components/ocean.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "sky",
@@ -3260,7 +3260,7 @@
       "thumbnail": "https://decktwin.com/thumbs/sky.webp",
       "og_image": "https://decktwin.com/og/components/sky.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     }
   ]
 }

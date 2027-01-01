@@ -1,10 +1,19 @@
 {
   "generated": "2027-01-01",
-  "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct binary/download requests to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer). knife-gate-valve.md copied from the already-archived assets/knife-gate-valve/data/knife-gate-valve.md (same retrieval).",
-  "selection": "All 15 components in category 'valves'",
+  "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
+  "progress": "29/228 markdown files downloaded (valves 15/15, vessels 11/11, environment 2/2, plus subsea-tree 1/1 of its siblings already archived). Remaining categories: piping 31, thermal 12, rotating 18, wellhead 10, drilling 11 remaining (subsea-tree done), instruments 15, safety 30, structure 15, electrical 12, interiors 11, lifting 8, packages 12, onshore 14.",
   "files": [
     {
+      "slug": "air-receiver",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/air-receiver.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/air-receiver.md",
+      "bytes": 2855,
+      "sha256": "62803cc6cdf998fe906254a8b3faf138a1fb28cc8589dfe77a9bf7915e8768a4"
+    },
+    {
       "slug": "ball-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/ball-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/ball-valve.md",
       "bytes": 4242,
@@ -12,34 +21,71 @@
     },
     {
       "slug": "blowdown-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/blowdown-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/blowdown-valve.md",
       "bytes": 2584,
       "sha256": "aa6bba79cbbc9ba625802b0a1bdc667a9469ecde07cdcefa064473a97c1c409c"
     },
     {
+      "slug": "bullet-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/bullet-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bullet-tank.md",
+      "bytes": 4735,
+      "sha256": "5ffce29d3c14c919aa852f009ff14efa63fc6004d73ac71908bdc1a0f9407665"
+    },
+    {
       "slug": "butterfly-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/butterfly-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/butterfly-valve.md",
       "bytes": 4647,
       "sha256": "c56ed6e8ee89910063e9935031c17d7a9d2d8dbd769744fd7e310e1f8f244e17"
     },
     {
+      "slug": "cartridge-filter",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/cartridge-filter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cartridge-filter.md",
+      "bytes": 3224,
+      "sha256": "b7c65c764e3e9fac6e4f119107014b639c728a16e026119dd4607ffbd4883e69"
+    },
+    {
       "slug": "check-valve-piston",
+      "category": "valves",
       "url": "https://decktwin.com/r/check-valve-piston.md",
       "local": "assets/decktwin-catalog/downloads/markdown/check-valve-piston.md",
       "bytes": 3352,
       "sha256": "5d1d076d3224039c10a754615056e5acb6eb31f30c662267f190fe3f15531924"
     },
     {
+      "slug": "column",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/column.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/column.md",
+      "bytes": 3764,
+      "sha256": "5b17ee6e33846dcfbc7aab6f8007f41266e65d458a55e90ba7d21543ab1d7b9a"
+    },
+    {
       "slug": "control-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/control-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/control-valve.md",
       "bytes": 4453,
       "sha256": "073f186a3425f642aca2683b209ebbf31189f028a44352a99d75b346b6c0d047"
     },
     {
+      "slug": "desander",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/desander.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/desander.md",
+      "bytes": 4662,
+      "sha256": "0ea8ad3dbd44d8ab975adff7281ba3309562ec6bf07a67086e32e0e10336a3f6"
+    },
+    {
       "slug": "dual-plate-check-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/dual-plate-check-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/dual-plate-check-valve.md",
       "bytes": 2640,
@@ -47,13 +93,23 @@
     },
     {
       "slug": "esd-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/esd-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/esd-valve.md",
       "bytes": 4584,
       "sha256": "5954358db9f74382cb45d47dc07022b827f130bed50d5d3c73eb3cb095096a4d"
     },
     {
+      "slug": "filter-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/filter-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/filter-separator.md",
+      "bytes": 3274,
+      "sha256": "ad03ca79449bf3538a86725aff918c04d0cf991bb88d771d36c288d9f11c8698"
+    },
+    {
       "slug": "gate-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/gate-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/gate-valve.md",
       "bytes": 2524,
@@ -61,13 +117,23 @@
     },
     {
       "slug": "globe-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/globe-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/globe-valve.md",
       "bytes": 3731,
       "sha256": "36ac2551d45e9debc1d77b6cbe2c29eb54bc66b850ce07af51682994d2ee0f35"
     },
     {
+      "slug": "horizontal-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/horizontal-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/horizontal-separator.md",
+      "bytes": 3444,
+      "sha256": "2749a1f6a134822f154e166f89232897d247c3c41891ffeca08d126f37056d07"
+    },
+    {
       "slug": "knife-gate-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/knife-gate-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/knife-gate-valve.md",
       "bytes": 3264,
@@ -75,6 +141,7 @@
     },
     {
       "slug": "motor-operated-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/motor-operated-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/motor-operated-valve.md",
       "bytes": 3978,
@@ -82,13 +149,23 @@
     },
     {
       "slug": "needle-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/needle-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/needle-valve.md",
       "bytes": 3220,
       "sha256": "6325e36e41afbdec37d21ddac3110033e350924701dbdcf2a7def8a356644d2d"
     },
     {
+      "slug": "ocean",
+      "category": "environment",
+      "url": "https://decktwin.com/r/ocean.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ocean.md",
+      "bytes": 2060,
+      "sha256": "e2b86949b238b360daa2e013d8b101a06bd3a0ddb49912ca067676ff22630f37"
+    },
+    {
       "slug": "plug-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/plug-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/plug-valve.md",
       "bytes": 2376,
@@ -96,17 +173,67 @@
     },
     {
       "slug": "pressure-safety-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/pressure-safety-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/pressure-safety-valve.md",
       "bytes": 4804,
       "sha256": "bc446b8a4bca2f9ea4ba568fb315576ef57c11c0d331d1766abbafde758d7210"
     },
     {
+      "slug": "sky",
+      "category": "environment",
+      "url": "https://decktwin.com/r/sky.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/sky.md",
+      "bytes": 1764,
+      "sha256": "3aea4a3304dfc9985beacda709b68e166d7f87f74549c54f933fcd7e42b1c673"
+    },
+    {
+      "slug": "slug-catcher",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/slug-catcher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/slug-catcher.md",
+      "bytes": 2868,
+      "sha256": "fcd6373443474d8929b01b313e3db0efb512eab03bb61cbd557bfa03fccb1b44"
+    },
+    {
+      "slug": "spherical-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/spherical-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/spherical-tank.md",
+      "bytes": 4289,
+      "sha256": "7ebc32033ecfa9e71c517558920f93f4ae03f3d226c3c6974f6a3860a3b2194c"
+    },
+    {
+      "slug": "storage-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/storage-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/storage-tank.md",
+      "bytes": 3304,
+      "sha256": "240f19e151963d920cc7f3f45af2d6eee5834dfd50df47d3ccbc5f7c20051ca3"
+    },
+    {
+      "slug": "subsea-tree",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/subsea-tree.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/subsea-tree.md",
+      "bytes": 5514,
+      "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e"
+    },
+    {
       "slug": "swing-check-valve",
+      "category": "valves",
       "url": "https://decktwin.com/r/swing-check-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/swing-check-valve.md",
       "bytes": 4043,
       "sha256": "fd45809d6761c1e09094ac14f7603e6f73bf816ea33836d921ecde6c646c1a8a"
+    },
+    {
+      "slug": "vertical-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/vertical-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-separator.md",
+      "bytes": 3498,
+      "sha256": "b71af25692cd040334011fd0b904f6e1db3fff95f7e8042af9e71f3005bf713c"
     }
   ]
 }
