@@ -1,0 +1,112 @@
+{
+  "generated": "2027-01-01",
+  "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct binary/download requests to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer). knife-gate-valve.md copied from the already-archived assets/knife-gate-valve/data/knife-gate-valve.md (same retrieval).",
+  "selection": "All 15 components in category 'valves'",
+  "files": [
+    {
+      "slug": "ball-valve",
+      "url": "https://decktwin.com/r/ball-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ball-valve.md",
+      "bytes": 4242,
+      "sha256": "7ee73e8405b612cf5515fb4c27e6dffef00b184aaef4a68b4be762a760161362"
+    },
+    {
+      "slug": "blowdown-valve",
+      "url": "https://decktwin.com/r/blowdown-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/blowdown-valve.md",
+      "bytes": 2584,
+      "sha256": "aa6bba79cbbc9ba625802b0a1bdc667a9469ecde07cdcefa064473a97c1c409c"
+    },
+    {
+      "slug": "butterfly-valve",
+      "url": "https://decktwin.com/r/butterfly-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/butterfly-valve.md",
+      "bytes": 4647,
+      "sha256": "c56ed6e8ee89910063e9935031c17d7a9d2d8dbd769744fd7e310e1f8f244e17"
+    },
+    {
+      "slug": "check-valve-piston",
+      "url": "https://decktwin.com/r/check-valve-piston.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/check-valve-piston.md",
+      "bytes": 3352,
+      "sha256": "5d1d076d3224039c10a754615056e5acb6eb31f30c662267f190fe3f15531924"
+    },
+    {
+      "slug": "control-valve",
+      "url": "https://decktwin.com/r/control-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/control-valve.md",
+      "bytes": 4453,
+      "sha256": "073f186a3425f642aca2683b209ebbf31189f028a44352a99d75b346b6c0d047"
+    },
+    {
+      "slug": "dual-plate-check-valve",
+      "url": "https://decktwin.com/r/dual-plate-check-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/dual-plate-check-valve.md",
+      "bytes": 2640,
+      "sha256": "8e5ef37108ebeccc0f28d31de9056105bc69034a3c239b5c7c22e989501166f2"
+    },
+    {
+      "slug": "esd-valve",
+      "url": "https://decktwin.com/r/esd-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/esd-valve.md",
+      "bytes": 4584,
+      "sha256": "5954358db9f74382cb45d47dc07022b827f130bed50d5d3c73eb3cb095096a4d"
+    },
+    {
+      "slug": "gate-valve",
+      "url": "https://decktwin.com/r/gate-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gate-valve.md",
+      "bytes": 2524,
+      "sha256": "bb35e92c9f3ee78698d97320ea3d4790fa38e7b36b6f8299a108946be28244ef"
+    },
+    {
+      "slug": "globe-valve",
+      "url": "https://decktwin.com/r/globe-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/globe-valve.md",
+      "bytes": 3731,
+      "sha256": "36ac2551d45e9debc1d77b6cbe2c29eb54bc66b850ce07af51682994d2ee0f35"
+    },
+    {
+      "slug": "knife-gate-valve",
+      "url": "https://decktwin.com/r/knife-gate-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/knife-gate-valve.md",
+      "bytes": 3264,
+      "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e"
+    },
+    {
+      "slug": "motor-operated-valve",
+      "url": "https://decktwin.com/r/motor-operated-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/motor-operated-valve.md",
+      "bytes": 3978,
+      "sha256": "c4b9c5fbabcd2145e63ffcea583255a908ba71a23dca19f8331968d62b5d1ade"
+    },
+    {
+      "slug": "needle-valve",
+      "url": "https://decktwin.com/r/needle-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/needle-valve.md",
+      "bytes": 3220,
+      "sha256": "6325e36e41afbdec37d21ddac3110033e350924701dbdcf2a7def8a356644d2d"
+    },
+    {
+      "slug": "plug-valve",
+      "url": "https://decktwin.com/r/plug-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plug-valve.md",
+      "bytes": 2376,
+      "sha256": "7b41050ba6ff0ba55dd2847496eda082a55fdbc189a053b0fd6f62d1ef831002"
+    },
+    {
+      "slug": "pressure-safety-valve",
+      "url": "https://decktwin.com/r/pressure-safety-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pressure-safety-valve.md",
+      "bytes": 4804,
+      "sha256": "bc446b8a4bca2f9ea4ba568fb315576ef57c11c0d331d1766abbafde758d7210"
+    },
+    {
+      "slug": "swing-check-valve",
+      "url": "https://decktwin.com/r/swing-check-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/swing-check-valve.md",
+      "bytes": 4043,
+      "sha256": "fd45809d6761c1e09094ac14f7603e6f73bf816ea33836d921ecde6c646c1a8a"
+    }
+  ]
+}
