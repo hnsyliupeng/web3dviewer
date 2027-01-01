@@ -1048,7 +1048,7 @@
       "thumbnail": "https://decktwin.com/thumbs/centrifugal-compressor.webp",
       "og_image": "https://decktwin.com/og/components/centrifugal-compressor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "centrifugal-fan",
@@ -1062,7 +1062,7 @@
       "thumbnail": "https://decktwin.com/thumbs/centrifugal-fan.webp",
       "og_image": "https://decktwin.com/og/components/centrifugal-fan.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "centrifugal-pump",
@@ -1076,7 +1076,7 @@
       "thumbnail": "https://decktwin.com/thumbs/centrifugal-pump.webp",
       "og_image": "https://decktwin.com/og/components/centrifugal-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "metering-pump",
@@ -1090,7 +1090,7 @@
       "thumbnail": "https://decktwin.com/thumbs/metering-pump.webp",
       "og_image": "https://decktwin.com/og/components/metering-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pump-drive-engine",
@@ -1104,7 +1104,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pump-drive-engine.webp",
       "og_image": "https://decktwin.com/og/components/pump-drive-engine.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "diesel-firewater-pump",
@@ -1118,7 +1118,7 @@
       "thumbnail": "https://decktwin.com/thumbs/diesel-firewater-pump.webp",
       "og_image": "https://decktwin.com/og/components/diesel-firewater-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "diesel-generator",
@@ -1132,7 +1132,7 @@
       "thumbnail": "https://decktwin.com/thumbs/diesel-generator.webp",
       "og_image": "https://decktwin.com/og/components/diesel-generator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "electric-motor",
@@ -1146,7 +1146,7 @@
       "thumbnail": "https://decktwin.com/thumbs/electric-motor.webp",
       "og_image": "https://decktwin.com/og/components/electric-motor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "gas-turbine-generator",
@@ -1160,7 +1160,7 @@
       "thumbnail": "https://decktwin.com/thumbs/gas-turbine-generator.webp",
       "og_image": "https://decktwin.com/og/components/gas-turbine-generator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "gas-turbine-compressor",
@@ -1174,7 +1174,7 @@
       "thumbnail": "https://decktwin.com/thumbs/gas-turbine-compressor.webp",
       "og_image": "https://decktwin.com/og/components/gas-turbine-compressor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "between-bearings-pump",
@@ -1188,7 +1188,7 @@
       "thumbnail": "https://decktwin.com/thumbs/between-bearings-pump.webp",
       "og_image": "https://decktwin.com/og/components/between-bearings-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "screw-compressor",
@@ -1202,7 +1202,7 @@
       "thumbnail": "https://decktwin.com/thumbs/screw-compressor.webp",
       "og_image": "https://decktwin.com/og/components/screw-compressor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "progressive-cavity-pump",
@@ -1216,7 +1216,7 @@
       "thumbnail": "https://decktwin.com/thumbs/progressive-cavity-pump.webp",
       "og_image": "https://decktwin.com/og/components/progressive-cavity-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "reciprocating-compressor",
@@ -1230,7 +1230,7 @@
       "thumbnail": "https://decktwin.com/thumbs/reciprocating-compressor.webp",
       "og_image": "https://decktwin.com/og/components/reciprocating-compressor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "reciprocating-pump",
@@ -1244,7 +1244,7 @@
       "thumbnail": "https://decktwin.com/thumbs/reciprocating-pump.webp",
       "og_image": "https://decktwin.com/og/components/reciprocating-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "submersible-pump",
@@ -1258,7 +1258,7 @@
       "thumbnail": "https://decktwin.com/thumbs/submersible-pump.webp",
       "og_image": "https://decktwin.com/og/components/submersible-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vertical-inline-pump",
@@ -1272,7 +1272,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vertical-inline-pump.webp",
       "og_image": "https://decktwin.com/og/components/vertical-inline-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vertical-turbine-pump",
@@ -1286,7 +1286,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vertical-turbine-pump.webp",
       "og_image": "https://decktwin.com/og/components/vertical-turbine-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "bop-stack",

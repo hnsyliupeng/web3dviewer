@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "90/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, structure 15, thermal 12, wellhead 10. Official GLB: 0/228 (see ../GLB-AUDIT.md).",
+  "progress": "108/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, structure 15, thermal 12, wellhead 10. Official GLB: 0/228 (see ../GLB-AUDIT.md).",
   "files": [
     {
       "slug": "acoustic-gas-leak-detector",
@@ -60,6 +60,14 @@
       "sha256": "c02f470f7ff6b7267c0ee3665db1f29e8613dd57cc3b664f9db7edbd5d67a147"
     },
     {
+      "slug": "between-bearings-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/between-bearings-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/between-bearings-pump.md",
+      "bytes": 5104,
+      "sha256": "9f72b38cf6d7c9e5fa87959415aa2da94b2620a9fc2129f76f6e5041d89bbb22"
+    },
+    {
       "slug": "blind-flange",
       "category": "piping",
       "url": "https://decktwin.com/r/blind-flange.md",
@@ -106,6 +114,30 @@
       "local": "assets/decktwin-catalog/downloads/markdown/cartridge-filter.md",
       "bytes": 3224,
       "sha256": "b7c65c764e3e9fac6e4f119107014b639c728a16e026119dd4607ffbd4883e69"
+    },
+    {
+      "slug": "centrifugal-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-compressor.md",
+      "bytes": 5064,
+      "sha256": "9d043a8392396ab038cb83ee7802a79ac150778c39fbb388463dc1752e148b5e"
+    },
+    {
+      "slug": "centrifugal-fan",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-fan.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-fan.md",
+      "bytes": 4266,
+      "sha256": "633107aaa0547d886df238b12abd3d4bb87ca65e46039f08654267810709433b"
+    },
+    {
+      "slug": "centrifugal-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-pump.md",
+      "bytes": 4836,
+      "sha256": "26b8a6053c55d51b1f04f7736f80e2b05b202e593c524f0d0f23c15fe37d2a9d"
     },
     {
       "slug": "check-valve-piston",
@@ -156,6 +188,22 @@
       "sha256": "0ea8ad3dbd44d8ab975adff7281ba3309562ec6bf07a67086e32e0e10336a3f6"
     },
     {
+      "slug": "diesel-firewater-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/diesel-firewater-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/diesel-firewater-pump.md",
+      "bytes": 3550,
+      "sha256": "edf95316046e56358685eb45cd1146e7fc2e4e6ad0d4e858129a8f47d3086a8a"
+    },
+    {
+      "slug": "diesel-generator",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/diesel-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/diesel-generator.md",
+      "bytes": 3073,
+      "sha256": "05fbec306ac436a155e88590cd2f9c892723238155fb41a68e6f9670922ccf98"
+    },
+    {
       "slug": "drain-hub",
       "category": "piping",
       "url": "https://decktwin.com/r/drain-hub.md",
@@ -178,6 +226,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/elbow.md",
       "bytes": 4302,
       "sha256": "b934d717e2d160765d29affe96246bcf39a9fffa376aa8af0a3804b099db5204"
+    },
+    {
+      "slug": "electric-motor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/electric-motor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/electric-motor.md",
+      "bytes": 2449,
+      "sha256": "7a97d4dbf2b18916c6b22a24993358096a31368da9f14dfec14d090f2e38dcdc"
     },
     {
       "slug": "emergency-light",
@@ -292,6 +348,22 @@
       "sha256": "8837f434d0068f6f464c26523f9eb4dc7f567480ea55a1bd8c2661d7f4a1bbf3"
     },
     {
+      "slug": "gas-turbine-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/gas-turbine-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-turbine-compressor.md",
+      "bytes": 5026,
+      "sha256": "410842e4ae054a55b342eca58242378fde8d0fef595cd6c6ccc5defa8bdc7103"
+    },
+    {
+      "slug": "gas-turbine-generator",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/gas-turbine-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-turbine-generator.md",
+      "bytes": 3653,
+      "sha256": "6dd6988e23425729cc3cec5117c5643cc6675e9e1fa6cd4ca37444b29530d732"
+    },
+    {
       "slug": "gasket",
       "category": "piping",
       "url": "https://decktwin.com/r/gasket.md",
@@ -404,6 +476,14 @@
       "sha256": "7334dc5725b6efb16e66bd0e4fff4aa9a694ca555e213ce1e945a0f15f1078e7"
     },
     {
+      "slug": "metering-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/metering-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/metering-pump.md",
+      "bytes": 3325,
+      "sha256": "4edeaa0a470b9aac8980f4a53c396f9dfcbe1b2a5bdc3293c515240cdaabf4e4"
+    },
+    {
       "slug": "motor-operated-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/motor-operated-valve.md",
@@ -500,6 +580,38 @@
       "sha256": "bc446b8a4bca2f9ea4ba568fb315576ef57c11c0d331d1766abbafde758d7210"
     },
     {
+      "slug": "progressive-cavity-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/progressive-cavity-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/progressive-cavity-pump.md",
+      "bytes": 4702,
+      "sha256": "eb7152cc6819ed595557e2cff70c1560fe7b0cfe8232f3954e4821c2d7cf2381"
+    },
+    {
+      "slug": "pump-drive-engine",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/pump-drive-engine.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pump-drive-engine.md",
+      "bytes": 8046,
+      "sha256": "f097c22f9a8d770c23ebc5e7865ada9b9f73c51f91770981564756253982b676"
+    },
+    {
+      "slug": "reciprocating-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/reciprocating-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reciprocating-compressor.md",
+      "bytes": 4775,
+      "sha256": "5f04705d5fde00b282c6da81500a3ddf0c5e42e8dedf6c52f53e509c3328acc8"
+    },
+    {
+      "slug": "reciprocating-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/reciprocating-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reciprocating-pump.md",
+      "bytes": 4610,
+      "sha256": "38fe1da16a39be4826ad677100c06b73e405d57a21508c06a45b9488439bc227"
+    },
+    {
       "slug": "reducer",
       "category": "piping",
       "url": "https://decktwin.com/r/reducer.md",
@@ -530,6 +642,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/safety-shower.md",
       "bytes": 2598,
       "sha256": "8794211e6d7c63abf8ab5abcceed40d003ec61cbfafbd06bdf093fb79415efcc"
+    },
+    {
+      "slug": "screw-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/screw-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/screw-compressor.md",
+      "bytes": 5072,
+      "sha256": "0fc7e71b7362e340bdef174ad81d95b717958e03a6e6d364639da6056fad7694"
     },
     {
       "slug": "sight-glass",
@@ -628,6 +748,14 @@
       "sha256": "825303f3469ca36062e7388494298428a0e8b3ebc3bed4bc0449df2013f256b4"
     },
     {
+      "slug": "submersible-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/submersible-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/submersible-pump.md",
+      "bytes": 2923,
+      "sha256": "4e73af6257443ee37dcaa7fcecb340054aeb2a99f831276235be376112ccd572"
+    },
+    {
       "slug": "subsea-tree",
       "category": "drilling",
       "url": "https://decktwin.com/r/subsea-tree.md",
@@ -692,12 +820,28 @@
       "sha256": "22f442e2a19ae82c91d8a3821f706a0238446a1148cd5f6d3398f485595c7a3e"
     },
     {
+      "slug": "vertical-inline-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/vertical-inline-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-inline-pump.md",
+      "bytes": 3056,
+      "sha256": "901ae009195cbab7542ed4f0cc5123765ff938719a4e226523dcd42356e7315e"
+    },
+    {
       "slug": "vertical-separator",
       "category": "vessels",
       "url": "https://decktwin.com/r/vertical-separator.md",
       "local": "assets/decktwin-catalog/downloads/markdown/vertical-separator.md",
       "bytes": 3498,
       "sha256": "b71af25692cd040334011fd0b904f6e1db3fff95f7e8042af9e71f3005bf713c"
+    },
+    {
+      "slug": "vertical-turbine-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/vertical-turbine-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-turbine-pump.md",
+      "bytes": 4082,
+      "sha256": "8921b6b0707495a4190ad32f5230d390f790436fc2c1ceb3ae96b7db94f8c294"
     },
     {
       "slug": "weld-neck-flange",
