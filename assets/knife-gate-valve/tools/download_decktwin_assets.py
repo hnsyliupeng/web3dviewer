@@ -40,7 +40,7 @@ PUBLIC_ASSETS = [
 ]
 
 GATED_INSTRUCTIONS = [
-    "GLB (free account, personal use): sign up, then download from",
+    "GLB (free account, personal use): sign in, set size/open on the component page, click Download GLB, then import it into the archive with:  python3 download_decktwin_assets.py --import-glb <downloaded.glb> --write-manifest",
     f"  {BASE}/sign-up?next=%2Fcomponents%2F{SLUG}",
     "Registry item incl. source files (token required, higher plans for source):",
     f"  GET {BASE}/r/{SLUG}.json  with header Authorization: Bearer $DECKTWIN_TOKEN",
@@ -62,6 +62,8 @@ def main():
                     help="directory the ../data and ../images paths are resolved against (default: this script's folder)")
     ap.add_argument("--token", default=os.environ.get("DECKTWIN_TOKEN"),
                     help="Deck Twin account token for /r/knife-gate-valve.json (or env DECKTWIN_TOKEN)")
+    ap.add_argument("--import-glb", metavar="PATH",
+                    help="Copy a GLB you downloaded while signed in (personal use) into ../model/knife-gate-valve-decktwin-original.glb and record it in the manifest")
     ap.add_argument("--write-manifest", action="store_true",
                     help="record sha256/size of fetched files into ../data/asset-manifest.json")
     args = ap.parse_args()
@@ -82,6 +84,20 @@ def main():
                "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
         results.append(rec)
         print(f"OK   {url} -> {rec['local']} ({len(data)} bytes, sha256 {rec['sha256'][:12]}...)")
+
+    if args.import_glb:
+        src = os.path.abspath(args.import_glb)
+        dest = os.path.normpath(os.path.join(args.out, "..", "model", f"{SLUG}-decktwin-original.glb"))
+        with open(src, "rb") as fh:
+            data = fh.read()
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(dest, "wb") as fh:
+            fh.write(data)
+        rec = {"url": f"{BASE}/components/{SLUG} (Download GLB, signed in)", "local": "../model/knife-gate-valve-decktwin-original.glb",
+               "status": "downloaded", "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+        results.append(rec)
+        print(f"OK   imported GLB -> {rec['local']} ({len(data)} bytes, sha256 {rec['sha256'][:12]}...)")
+        print("     NOTE: keep under Deck Twin personal-use terms; see asset-manifest.json note.")
 
     if args.token:
         url = f"{BASE}/r/{SLUG}.json"
@@ -110,7 +126,13 @@ def main():
         with open(man_path) as fh:
             man = json.load(fh)
         by_url = {r["url"]: r for r in results if r["status"].startswith("downloaded")}
+        glb_rec = next((r for r in results if r.get("local", "").endswith("knife-gate-valve-decktwin-original.glb")), None)
         for a in man["assets"]:
+            if a["kind"] == "GLB 3D 模型" and glb_rec and glb_rec["status"].startswith("downloaded"):
+                a.update({"status": "downloaded", "local": "assets/knife-gate-valve/model/knife-gate-valve-decktwin-original.glb",
+                          "sha256": glb_rec["sha256"], "bytes": glb_rec["bytes"],
+                          "note": "Downloaded by the account holder while signed in (personal use); imported with tools/download_decktwin_assets.py --import-glb"})
+                continue
             if a["url"] in by_url:
                 a.update({"status": "downloaded", "local": by_url[a["url"]]["local"],
                           "sha256": by_url[a["url"]]["sha256"], "bytes": by_url[a["url"]]["bytes"]})

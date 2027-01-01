@@ -82,6 +82,18 @@ Props：`nps` number 默认 8；`open` number 默认 1（0–1）；`tag` string
 
 ## 5. 如何补全官方资产（在你的机器上）
 
+> **2027-01-01 更新：** 账号已注册。沙箱出站代理仍拦截 decktwin.com（当日复测 curl /
+> `npx decktwin info` 仍失败），且登录令牌不应在聊天中传递，故官方 GLB 请按以下任一方式交付：
+>
+> - **方式一（最快）**：登录后在组件页设置好尺寸/`open` → 点 Download GLB，把下载的 `.glb`
+>   文件直接上传到本对话；我会校验并入仓（记录哈希、实测包围盒、与重建对比）并更新报告/PR。
+> - **方式二（本地）**：在自己电脑运行 download_decktwin_assets.py
+>   `python3 tools/download_decktwin_assets.py --import-glb <你下载的.glb> --write-manifest`
+>   后把改动 push 到本分支；公开二进制与 `DECKTWIN_TOKEN` 的注册表条目在本地一次取齐
+>   （令牌只留在你的机器上，不要发到聊天里）。
+> - 导入的官方 GLB 按 Deck Twin 个人使用条款保存于 `model/knife-gate-valve-decktwin-original.glb`，
+>   清单状态将由 `gated` 更新为 `downloaded` 并记录 SHA-256。
+
 1. 全部公开资产（MD、缩略图、OG 图、SVG、DXF）：
    `python3 tools/download_decktwin_assets.py`（可加 `--write-manifest` 回写哈希）
 2. GLB：注册免费账号（个人使用）后在组件页下载，或购买页面 “Model pass”（$5 / 30 天、任意尺寸）：

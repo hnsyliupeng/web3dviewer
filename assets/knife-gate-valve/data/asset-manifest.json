@@ -137,8 +137,8 @@
     },
     {
       "path": "assets/knife-gate-valve/REPORT.md",
-      "bytes": 9156,
-      "sha256": "d39f3a84de51685148f9dec53314f58655617925f45d38a46321b0fa30321c7f"
+      "bytes": 10198,
+      "sha256": "1c3764b7204e3b15f540ce98f4a507435305b6a43725976cfd99eef022cae729"
     },
     {
       "path": "assets/knife-gate-valve/data/component.json",
@@ -187,13 +187,18 @@
     },
     {
       "path": "assets/knife-gate-valve/report/index.html",
-      "bytes": 30342,
-      "sha256": "a74d19dbd04aafb8245e5686ff85ec03f0abee0c17b5b10015fccb046f0fd6a1"
+      "bytes": 30630,
+      "sha256": "58b0df125a202568815b98727a0802b88f436a6eaec601423d5f17daa3756705"
     },
     {
       "path": "assets/knife-gate-valve/tools/download_decktwin_assets.py",
-      "bytes": 5751,
-      "sha256": "0b584e6fb33c16676088113d562eabf3ff9b0c05faa280763ea1811b5da2e566"
+      "bytes": 7597,
+      "sha256": "feb4dc6b6b080e292ba97c7d204700376a470e85b67d59bab3da2d67e0557e5c"
     }
-  ]
+  ],
+  "account_status": {
+    "registered_reported_by_user": "2027-01-01",
+    "sandbox_reachability_retested": "2027-01-01: curl / npx decktwin info / fetch_page still cannot reach decktwin.com (proxy allowlist); account token cannot be used from the sandbox and must not be pasted into chat",
+    "next_step": "Account holder downloads GLB while signed in and either uploads the .glb file to the conversation, or runs tools/download_decktwin_assets.py --import-glb <file> --write-manifest locally and pushes this branch; on delivery the GLB asset status flips gated->downloaded with sha256 recorded."
+  }
 }
