@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "220/228 markdown files downloaded. Remaining by category: lifting 8. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "228/228 markdown files downloaded. Remaining by category: . Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -180,6 +180,14 @@
       "sha256": "347470a71ffef8c37ee390ce818596cc362a14563446449cbe489add89fc6db5"
     },
     {
+      "slug": "cargo-basket",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/cargo-basket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cargo-basket.md",
+      "bytes": 4266,
+      "sha256": "c866b9e37483d3f3a508502b04942d3bc17dc0fd7024d52e4d95e6a4a2b55be6"
+    },
+    {
       "slug": "cartridge-filter",
       "category": "vessels",
       "url": "https://decktwin.com/r/cartridge-filter.md",
@@ -330,6 +338,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/coriolis-flowmeter.md",
       "bytes": 2768,
       "sha256": "51a759aabae79ca0b9b1ef1ef86031d016b30a9246b4d23f1081d5f3c4cb22cc"
+    },
+    {
+      "slug": "davit-crane",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/davit-crane.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/davit-crane.md",
+      "bytes": 2213,
+      "sha256": "6c40c92542a2e52b21ca8611f9cc37fa5a0f199b6bbe0e493cc62f15ebb098e9"
     },
     {
       "slug": "deck-module",
@@ -612,6 +628,14 @@
       "sha256": "8837f434d0068f6f464c26523f9eb4dc7f567480ea55a1bd8c2661d7f4a1bbf3"
     },
     {
+      "slug": "gas-cylinder-quad",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/gas-cylinder-quad.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-cylinder-quad.md",
+      "bytes": 4047,
+      "sha256": "90deea15d55cb7ceba69fc9e5ee561ffd4568a9a4440def967c1ae731901f001"
+    },
+    {
       "slug": "gas-turbine-compressor",
       "category": "rotating",
       "url": "https://decktwin.com/r/gas-turbine-compressor.md",
@@ -868,6 +892,14 @@
       "sha256": "6fd4e4a7678b0b0fc372e970046c30d52901e63eae4fb6c901890eaaf02fedbd"
     },
     {
+      "slug": "lifeboat-davit",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/lifeboat-davit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lifeboat-davit.md",
+      "bytes": 2318,
+      "sha256": "0bed227bc0504f2abf64793b9def61eb9230fc24ce644712ca1e622a7201e983"
+    },
+    {
       "slug": "lifejacket-box",
       "category": "safety",
       "url": "https://decktwin.com/r/lifejacket-box.md",
@@ -954,6 +986,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/module-frame.md",
       "bytes": 2753,
       "sha256": "3562c0d7e750c0661c07469f8166c188a5379324cb5b0f7c64da7cd852609868"
+    },
+    {
+      "slug": "monorail-hoist",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/monorail-hoist.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/monorail-hoist.md",
+      "bytes": 2293,
+      "sha256": "f0690d8f15254f7961b290ea2814189d5c166f0f46cda957f9e188e2ce765d7b"
     },
     {
       "slug": "motor-operated-valve",
@@ -1074,6 +1114,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/packaged-boiler.md",
       "bytes": 4679,
       "sha256": "c78c7c5c88a48a295dff2bd7284a647ac5e7c3f6610eaab6e3eeacd1348ac775"
+    },
+    {
+      "slug": "pedestal-crane",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/pedestal-crane.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pedestal-crane.md",
+      "bytes": 4149,
+      "sha256": "1bb5995da33b373d6c2453d00358f0935867fda1e9c0419619e6a13fefcc1948"
     },
     {
       "slug": "perimeter-fence",
@@ -1332,6 +1380,14 @@
       "sha256": "3e1deb96bb9120931268a107487cf8018dac960373063a342558f784d0276370"
     },
     {
+      "slug": "shipping-container",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/shipping-container.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shipping-container.md",
+      "bytes": 2556,
+      "sha256": "f5627669e33d26723cd2f19f24ef39e1b6aa160f3ae3b4fd3afeb25e15061136"
+    },
+    {
       "slug": "sight-glass",
       "category": "piping",
       "url": "https://decktwin.com/r/sight-glass.md",
@@ -1554,6 +1610,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/threaded-flange.md",
       "bytes": 5182,
       "sha256": "afae8deab76a606f5fbe33c59d4962f08f03596450601cae0fe8a951868b88d6"
+    },
+    {
+      "slug": "tote-tank",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/tote-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/tote-tank.md",
+      "bytes": 3478,
+      "sha256": "2eaa85586fa23a93a6a7f600b5e0258fc6f272ca7f402a48cf968cd08e1aa0ff"
     },
     {
       "slug": "toxic-gas-detector",

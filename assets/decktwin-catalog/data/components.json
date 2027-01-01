@@ -2770,7 +2770,7 @@
       "thumbnail": "https://decktwin.com/thumbs/gas-cylinder-quad.webp",
       "og_image": "https://decktwin.com/og/components/gas-cylinder-quad.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "shipping-container",
@@ -2784,7 +2784,7 @@
       "thumbnail": "https://decktwin.com/thumbs/shipping-container.webp",
       "og_image": "https://decktwin.com/og/components/shipping-container.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "lifeboat-davit",
@@ -2798,7 +2798,7 @@
       "thumbnail": "https://decktwin.com/thumbs/lifeboat-davit.webp",
       "og_image": "https://decktwin.com/og/components/lifeboat-davit.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "monorail-hoist",
@@ -2812,7 +2812,7 @@
       "thumbnail": "https://decktwin.com/thumbs/monorail-hoist.webp",
       "og_image": "https://decktwin.com/og/components/monorail-hoist.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "cargo-basket",
@@ -2826,7 +2826,7 @@
       "thumbnail": "https://decktwin.com/thumbs/cargo-basket.webp",
       "og_image": "https://decktwin.com/og/components/cargo-basket.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "tote-tank",
@@ -2840,7 +2840,7 @@
       "thumbnail": "https://decktwin.com/thumbs/tote-tank.webp",
       "og_image": "https://decktwin.com/og/components/tote-tank.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pedestal-crane",
@@ -2854,7 +2854,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pedestal-crane.webp",
       "og_image": "https://decktwin.com/og/components/pedestal-crane.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "davit-crane",
@@ -2868,7 +2868,7 @@
       "thumbnail": "https://decktwin.com/thumbs/davit-crane.webp",
       "og_image": "https://decktwin.com/og/components/davit-crane.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "chemical-injection-skid",
