@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "152/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, packages 12, thermal 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "164/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, packages 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -18,6 +18,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/acoustic-gas-leak-detector.md",
       "bytes": 3801,
       "sha256": "882550e2f95471b81464b8fcc14a38df517457b963baa240877fde9fe444838b"
+    },
+    {
+      "slug": "air-cooled-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/air-cooled-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/air-cooled-exchanger.md",
+      "bytes": 3535,
+      "sha256": "719112a85cd226199b92efae3745f5d7c5c0827fcc6dee65c15ae428311feb70"
     },
     {
       "slug": "air-receiver",
@@ -212,6 +220,14 @@
       "sha256": "073f186a3425f642aca2683b209ebbf31189f028a44352a99d75b346b6c0d047"
     },
     {
+      "slug": "cooling-tower",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/cooling-tower.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cooling-tower.md",
+      "bytes": 3135,
+      "sha256": "78f4457535b4b9aacf61995fc0f04c09c781c0c2d670a758f5dcfe079217b331"
+    },
+    {
       "slug": "coriolis-flowmeter",
       "category": "instruments",
       "url": "https://decktwin.com/r/coriolis-flowmeter.md",
@@ -308,6 +324,14 @@
       "sha256": "b934d717e2d160765d29affe96246bcf39a9fffa376aa8af0a3804b099db5204"
     },
     {
+      "slug": "electric-heater",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/electric-heater.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/electric-heater.md",
+      "bytes": 2884,
+      "sha256": "1b1f483a2a046d18b96b1689f2b9a4212952761674a058eedcc8562333c5a9d9"
+    },
+    {
       "slug": "electric-motor",
       "category": "rotating",
       "url": "https://decktwin.com/r/electric-motor.md",
@@ -396,6 +420,14 @@
       "sha256": "7fcbaacca168c9822dac5e34680c2c822eec29c2db87f4822be80af8a1d38a56"
     },
     {
+      "slug": "fired-heater",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/fired-heater.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fired-heater.md",
+      "bytes": 3220,
+      "sha256": "fab3e132b757cb407c9dee8914d319ec8644d96476e53d77f4d462943dea962c"
+    },
+    {
       "slug": "first-aid-station",
       "category": "safety",
       "url": "https://decktwin.com/r/first-aid-station.md",
@@ -418,6 +450,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/flanged-joint.md",
       "bytes": 2542,
       "sha256": "f7f890bd98aecc65b4fa2e20c75e51b2a0a5b971d17c4fcb60edf5eb1dded287"
+    },
+    {
+      "slug": "flare-boom",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/flare-boom.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flare-boom.md",
+      "bytes": 4227,
+      "sha256": "d5e3cc2826dd501fb20e858d5fd04aa485f6b9c545af6698ea6edafb30b5c57f"
+    },
+    {
+      "slug": "flare-stack",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/flare-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flare-stack.md",
+      "bytes": 4656,
+      "sha256": "74d773f30006251a59877079dc0f67043ed4b37d614d1cb22d04ebf6e35f8503"
     },
     {
       "slug": "flexible-hose",
@@ -490,6 +538,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/guided-wave-radar.md",
       "bytes": 2992,
       "sha256": "b018f80ce2dcc6eda25be546993e720050b1504f292436be37ac1c6d4af67a28"
+    },
+    {
+      "slug": "hairpin-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/hairpin-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hairpin-exchanger.md",
+      "bytes": 2814,
+      "sha256": "412939756a59f1797758453ac55ea9b3ab3c6ebc13cc9d1daddd2250a666fece"
     },
     {
       "slug": "hammer-union",
@@ -804,6 +860,14 @@
       "sha256": "c5ff0abd8ab2cade75a9ec61e120c86eb04b2e65ad147506e1426e064889f911"
     },
     {
+      "slug": "plate-heat-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/plate-heat-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plate-heat-exchanger.md",
+      "bytes": 5331,
+      "sha256": "2752549badd465b8eed98e0de658e35f0aa9eb3fe2c3cd2b1ca99ce3b84450b3"
+    },
+    {
       "slug": "plug-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/plug-valve.md",
@@ -850,6 +914,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/pressure-transmitter.md",
       "bytes": 2749,
       "sha256": "8643f68cb2de2ba809c7a63453e0e615a6592c9253eaca8b00ccf00991bcb035"
+    },
+    {
+      "slug": "printed-circuit-heat-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/printed-circuit-heat-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/printed-circuit-heat-exchanger.md",
+      "bytes": 4588,
+      "sha256": "9e6e5227ae6e2bd7710ebdead94fb63902556f20910d72bbf942795274112959"
     },
     {
       "slug": "progressive-cavity-pump",
@@ -922,6 +994,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/screw-compressor.md",
       "bytes": 5072,
       "sha256": "0fc7e71b7362e340bdef174ad81d95b717958e03a6e6d364639da6056fad7694"
+    },
+    {
+      "slug": "shell-and-tube-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/shell-and-tube-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shell-and-tube-exchanger.md",
+      "bytes": 3688,
+      "sha256": "3e1deb96bb9120931268a107487cf8018dac960373063a342558f784d0276370"
     },
     {
       "slug": "sight-glass",
@@ -1154,6 +1234,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/utility-station.md",
       "bytes": 2758,
       "sha256": "22f442e2a19ae82c91d8a3821f706a0238446a1148cd5f6d3398f485595c7a3e"
+    },
+    {
+      "slug": "vent-boom",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/vent-boom.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vent-boom.md",
+      "bytes": 4829,
+      "sha256": "382e4d76e3c06e7ffcbe50dad2abcb3aab5e481e96ced7c5aafdac782598dd87"
+    },
+    {
+      "slug": "vent-stack",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/vent-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vent-stack.md",
+      "bytes": 4276,
+      "sha256": "07e045fe4340b150582c6e864c150a9c5844b414697cc263dd855b57deab2917"
     },
     {
       "slug": "vertical-inline-pump",

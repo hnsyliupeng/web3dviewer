@@ -880,7 +880,7 @@
       "thumbnail": "https://decktwin.com/thumbs/air-cooled-exchanger.webp",
       "og_image": "https://decktwin.com/og/components/air-cooled-exchanger.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vent-stack",
@@ -894,7 +894,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vent-stack.webp",
       "og_image": "https://decktwin.com/og/components/vent-stack.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "cooling-tower",
@@ -908,7 +908,7 @@
       "thumbnail": "https://decktwin.com/thumbs/cooling-tower.webp",
       "og_image": "https://decktwin.com/og/components/cooling-tower.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "electric-heater",
@@ -922,7 +922,7 @@
       "thumbnail": "https://decktwin.com/thumbs/electric-heater.webp",
       "og_image": "https://decktwin.com/og/components/electric-heater.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "fired-heater",
@@ -936,7 +936,7 @@
       "thumbnail": "https://decktwin.com/thumbs/fired-heater.webp",
       "og_image": "https://decktwin.com/og/components/fired-heater.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "flare-boom",
@@ -950,7 +950,7 @@
       "thumbnail": "https://decktwin.com/thumbs/flare-boom.webp",
       "og_image": "https://decktwin.com/og/components/flare-boom.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "flare-stack",
@@ -964,7 +964,7 @@
       "thumbnail": "https://decktwin.com/thumbs/flare-stack.webp",
       "og_image": "https://decktwin.com/og/components/flare-stack.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "plate-heat-exchanger",
@@ -978,7 +978,7 @@
       "thumbnail": "https://decktwin.com/thumbs/plate-heat-exchanger.webp",
       "og_image": "https://decktwin.com/og/components/plate-heat-exchanger.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "hairpin-exchanger",
@@ -992,7 +992,7 @@
       "thumbnail": "https://decktwin.com/thumbs/hairpin-exchanger.webp",
       "og_image": "https://decktwin.com/og/components/hairpin-exchanger.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "printed-circuit-heat-exchanger",
@@ -1006,7 +1006,7 @@
       "thumbnail": "https://decktwin.com/thumbs/printed-circuit-heat-exchanger.webp",
       "og_image": "https://decktwin.com/og/components/printed-circuit-heat-exchanger.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "shell-and-tube-exchanger",
@@ -1020,7 +1020,7 @@
       "thumbnail": "https://decktwin.com/thumbs/shell-and-tube-exchanger.webp",
       "og_image": "https://decktwin.com/og/components/shell-and-tube-exchanger.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vent-boom",
@@ -1034,7 +1034,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vent-boom.webp",
       "og_image": "https://decktwin.com/og/components/vent-boom.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "centrifugal-compressor",
