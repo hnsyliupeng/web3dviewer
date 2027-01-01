@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "188/228 markdown files downloaded. Remaining by category: drilling 11, interiors 11, lifting 8, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "199/228 markdown files downloaded. Remaining by category: interiors 11, lifting 8, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -180,6 +180,14 @@
       "sha256": "b7c65c764e3e9fac6e4f119107014b639c728a16e026119dd4607ffbd4883e69"
     },
     {
+      "slug": "cement-unit",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/cement-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cement-unit.md",
+      "bytes": 3169,
+      "sha256": "34f48cf6accc7d43b61565f70c163fb741878d59520a999905244559d74e9b42"
+    },
+    {
       "slug": "centrifugal-compressor",
       "category": "rotating",
       "url": "https://decktwin.com/r/centrifugal-compressor.md",
@@ -218,6 +226,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/chemical-injection-skid.md",
       "bytes": 5417,
       "sha256": "79f7fe21ffa8c5361264e331d2fc58eafb522e864909b93db22879b4642ea7a9"
+    },
+    {
+      "slug": "choke-manifold",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/choke-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-manifold.md",
+      "bytes": 5065,
+      "sha256": "7f48b51a7b5c68d142a14f3102e5b34cdcc31a3b9e51d45e9e0fa03b46da7562"
+    },
+    {
+      "slug": "coiled-tubing-unit",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/coiled-tubing-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/coiled-tubing-unit.md",
+      "bytes": 4191,
+      "sha256": "a2e216739af017a0e2d75f850bb66274000ea1206d6042fce67802b19ddeaf1b"
     },
     {
       "slug": "column",
@@ -860,6 +884,22 @@
       "sha256": "c4b9c5fbabcd2145e63ffcea583255a908ba71a23dca19f8331968d62b5d1ade"
     },
     {
+      "slug": "mud-pump",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/mud-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/mud-pump.md",
+      "bytes": 4375,
+      "sha256": "cb41798de1d8f28380dff782fbac7b8df7fd3d818fa1e4c42fb0071e1bc90c40"
+    },
+    {
+      "slug": "mud-tank",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/mud-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/mud-tank.md",
+      "bytes": 3367,
+      "sha256": "7d9ffb765e0153835ee541d34a5a594051046685ee6ac30b83ba83ad0217a68f"
+    },
+    {
       "slug": "navigation-aid",
       "category": "electrical",
       "url": "https://decktwin.com/r/navigation-aid.md",
@@ -964,6 +1004,14 @@
       "sha256": "6887f8338983c892d3a26277a3a8a298d27cba8e586bd1ae71f8045d8a2cfb4a"
     },
     {
+      "slug": "pipe-handling-catwalk",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/pipe-handling-catwalk.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-handling-catwalk.md",
+      "bytes": 2381,
+      "sha256": "6f3dcbfad509ef79abce59c939264669953b7f32b41a689496b9078e6bdc1202"
+    },
+    {
       "slug": "pipe-rack",
       "category": "structure",
       "url": "https://decktwin.com/r/pipe-rack.md",
@@ -1002,6 +1050,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/plate-heat-exchanger.md",
       "bytes": 5331,
       "sha256": "2752549badd465b8eed98e0de658e35f0aa9eb3fe2c3cd2b1ca99ce3b84450b3"
+    },
+    {
+      "slug": "plem",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/plem.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plem.md",
+      "bytes": 5520,
+      "sha256": "1eb2dc35dc3710ce43eea78be7e94e4ac002ce4a86714a5655314aaaaa5f22b8"
+    },
+    {
+      "slug": "plet",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/plet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plet.md",
+      "bytes": 4231,
+      "sha256": "e13d3f3e6778f808c272f88a5afc9e70d32e287adffa47b1ff7f7446de4cf159"
     },
     {
       "slug": "plug-valve",
@@ -1130,6 +1194,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/screw-compressor.md",
       "bytes": 5072,
       "sha256": "0fc7e71b7362e340bdef174ad81d95b717958e03a6e6d364639da6056fad7694"
+    },
+    {
+      "slug": "shale-shaker",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/shale-shaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shale-shaker.md",
+      "bytes": 2776,
+      "sha256": "bec57466974e8552b8ab840586c2e2e06f8810ac583de265ce76a787c2169153"
     },
     {
       "slug": "shell-and-tube-exchanger",
@@ -1268,6 +1340,14 @@
       "sha256": "4e73af6257443ee37dcaa7fcecb340054aeb2a99f831276235be376112ccd572"
     },
     {
+      "slug": "subsea-manifold",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/subsea-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/subsea-manifold.md",
+      "bytes": 4451,
+      "sha256": "68bc5f0340dac2e8fbb515ab66a10adf5ad4da67397540865ab5d1684fd70ad1"
+    },
+    {
       "slug": "subsea-tree",
       "category": "drilling",
       "url": "https://decktwin.com/r/subsea-tree.md",
@@ -1386,6 +1466,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/ultrasonic-flowmeter.md",
       "bytes": 2856,
       "sha256": "18e7342ea14329dc6d4d160df4ce3a56178f9410c88083806d97cc5f2c05298e"
+    },
+    {
+      "slug": "umbilical-termination-assembly",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/umbilical-termination-assembly.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/umbilical-termination-assembly.md",
+      "bytes": 3200,
+      "sha256": "6ccc058e11ddeb80bd119654eb9ceffb1a78fd3e874bac9e6d31d3660fa60653"
     },
     {
       "slug": "ups-battery-cabinet",

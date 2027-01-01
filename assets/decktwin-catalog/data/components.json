@@ -1440,7 +1440,7 @@
       "thumbnail": "https://decktwin.com/thumbs/mud-tank.webp",
       "og_image": "https://decktwin.com/og/components/mud-tank.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "cement-unit",
@@ -1454,7 +1454,7 @@
       "thumbnail": "https://decktwin.com/thumbs/cement-unit.webp",
       "og_image": "https://decktwin.com/og/components/cement-unit.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "choke-manifold",
@@ -1468,7 +1468,7 @@
       "thumbnail": "https://decktwin.com/thumbs/choke-manifold.webp",
       "og_image": "https://decktwin.com/og/components/choke-manifold.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "coiled-tubing-unit",
@@ -1482,7 +1482,7 @@
       "thumbnail": "https://decktwin.com/thumbs/coiled-tubing-unit.webp",
       "og_image": "https://decktwin.com/og/components/coiled-tubing-unit.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "mud-pump",
@@ -1496,7 +1496,7 @@
       "thumbnail": "https://decktwin.com/thumbs/mud-pump.webp",
       "og_image": "https://decktwin.com/og/components/mud-pump.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pipe-handling-catwalk",
@@ -1510,7 +1510,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pipe-handling-catwalk.webp",
       "og_image": "https://decktwin.com/og/components/pipe-handling-catwalk.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "plem",
@@ -1524,7 +1524,7 @@
       "thumbnail": "https://decktwin.com/thumbs/plem.webp",
       "og_image": "https://decktwin.com/og/components/plem.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "plet",
@@ -1538,7 +1538,7 @@
       "thumbnail": "https://decktwin.com/thumbs/plet.webp",
       "og_image": "https://decktwin.com/og/components/plet.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "shale-shaker",
@@ -1552,7 +1552,7 @@
       "thumbnail": "https://decktwin.com/thumbs/shale-shaker.webp",
       "og_image": "https://decktwin.com/og/components/shale-shaker.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "subsea-manifold",
@@ -1566,7 +1566,7 @@
       "thumbnail": "https://decktwin.com/thumbs/subsea-manifold.webp",
       "og_image": "https://decktwin.com/og/components/subsea-manifold.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "subsea-tree",
@@ -1594,7 +1594,7 @@
       "thumbnail": "https://decktwin.com/thumbs/umbilical-termination-assembly.webp",
       "og_image": "https://decktwin.com/og/components/umbilical-termination-assembly.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "coriolis-flowmeter",
