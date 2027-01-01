@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "80/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, safety 10, structure 15, thermal 12, wellhead 10. Official GLB: 0/228 (see ../GLB-AUDIT.md).",
+  "progress": "90/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, structure 15, thermal 12, wellhead 10. Official GLB: 0/228 (see ../GLB-AUDIT.md).",
   "files": [
     {
       "slug": "acoustic-gas-leak-detector",
@@ -50,6 +50,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/basket-strainer.md",
       "bytes": 2596,
       "sha256": "0d6ca1ab80a2d135de38c5c86e35de0340a4499a5eccbea21069ebd210da7704"
+    },
+    {
+      "slug": "beam-smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/beam-smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/beam-smoke-detector.md",
+      "bytes": 2372,
+      "sha256": "c02f470f7ff6b7267c0ee3665db1f29e8613dd57cc3b664f9db7edbd5d67a147"
     },
     {
       "slug": "blind-flange",
@@ -236,6 +244,14 @@
       "sha256": "63cf6b0d65208f1865930163decae948c9e76282c8abfbd76b547f131637f5e2"
     },
     {
+      "slug": "fire-hydrant",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-hydrant.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-hydrant.md",
+      "bytes": 2780,
+      "sha256": "a30a7342d45b591c9dfb0633c874211485fdc796888cc3a20c59d58d5688cd56"
+    },
+    {
       "slug": "fire-monitor",
       "category": "safety",
       "url": "https://decktwin.com/r/fire-monitor.md",
@@ -420,6 +436,22 @@
       "sha256": "468385eb7868a0b0ce0e99c977f88b2a7830aa413856788582b34a6267b36da9"
     },
     {
+      "slug": "open-path-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/open-path-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/open-path-gas-detector.md",
+      "bytes": 3152,
+      "sha256": "9ed498db6e8cf00e9b287fce630184f16d4dd8e88d113c1fa21a95fa79814602"
+    },
+    {
+      "slug": "pa-loudspeaker",
+      "category": "safety",
+      "url": "https://decktwin.com/r/pa-loudspeaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pa-loudspeaker.md",
+      "bytes": 2348,
+      "sha256": "4ee799eb0b32d47c3e290f25a7044709ed22a521b1ab2c9d9bb508d41eaac99d"
+    },
+    {
       "slug": "pipe-clamp",
       "category": "piping",
       "url": "https://decktwin.com/r/pipe-clamp.md",
@@ -452,6 +484,14 @@
       "sha256": "7b41050ba6ff0ba55dd2847496eda082a55fdbc189a053b0fd6f62d1ef831002"
     },
     {
+      "slug": "point-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/point-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/point-gas-detector.md",
+      "bytes": 5125,
+      "sha256": "feb9b0febc7def20f25f83d7dfba9e543f0710641b28f68055ff7373cd9549ae"
+    },
+    {
       "slug": "pressure-safety-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/pressure-safety-valve.md",
@@ -482,6 +522,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/rupture-disc.md",
       "bytes": 5137,
       "sha256": "c621fc09c2a973296e20e56a591c57d81aaeca4dab48163d130630d2181a2490"
+    },
+    {
+      "slug": "safety-shower",
+      "category": "safety",
+      "url": "https://decktwin.com/r/safety-shower.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/safety-shower.md",
+      "bytes": 2598,
+      "sha256": "8794211e6d7c63abf8ab5abcceed40d003ec61cbfafbd06bdf093fb79415efcc"
     },
     {
       "slug": "sight-glass",
@@ -522,6 +570,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/small-bore-fitting.md",
       "bytes": 4972,
       "sha256": "282635e302de37bff976d5083b8350ffd2248a80a7f92dac65a3b6daad948415"
+    },
+    {
+      "slug": "smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/smoke-detector.md",
+      "bytes": 1907,
+      "sha256": "42e20dd6c430547aeac1772dd7ded8ec6937d9338bbdd104033d5da4fdbbd9fd"
     },
     {
       "slug": "socket-weld-flange",
@@ -612,6 +668,22 @@
       "sha256": "afae8deab76a606f5fbe33c59d4962f08f03596450601cae0fe8a951868b88d6"
     },
     {
+      "slug": "toxic-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/toxic-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/toxic-gas-detector.md",
+      "bytes": 3895,
+      "sha256": "29e61a0d19a0a0165f9e97db87b6176989226c272246bb956ff5e8a7f23815c6"
+    },
+    {
+      "slug": "toxic-gas-panel",
+      "category": "safety",
+      "url": "https://decktwin.com/r/toxic-gas-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/toxic-gas-panel.md",
+      "bytes": 4757,
+      "sha256": "38daa8df051d2e6a74827c4e9031ac32a9ddcd76c746e7cb69fe52fb6819741e"
+    },
+    {
       "slug": "utility-station",
       "category": "piping",
       "url": "https://decktwin.com/r/utility-station.md",
@@ -634,6 +706,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/weld-neck-flange.md",
       "bytes": 2731,
       "sha256": "087513d95688da7a2f55c6fcdefdc5327ac60040e25a84f4696ac8b1ff26c8a5"
+    },
+    {
+      "slug": "windsock",
+      "category": "safety",
+      "url": "https://decktwin.com/r/windsock.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/windsock.md",
+      "bytes": 3635,
+      "sha256": "5d337886dff5126a050a3510a9e7a4a0528b691184fdebd26839b391d97f87ac"
     },
     {
       "slug": "y-strainer",
