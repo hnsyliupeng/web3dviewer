@@ -1,8 +1,16 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "60/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, safety 30, structure 15, thermal 12, wellhead 10.",
+  "progress": "80/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, instruments 15, interiors 11, lifting 8, onshore 14, packages 12, rotating 18, safety 10, structure 15, thermal 12, wellhead 10. Official GLB: 0/228 (see ../GLB-AUDIT.md).",
   "files": [
+    {
+      "slug": "acoustic-gas-leak-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/acoustic-gas-leak-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/acoustic-gas-leak-detector.md",
+      "bytes": 3801,
+      "sha256": "882550e2f95471b81464b8fcc14a38df517457b963baa240877fde9fe444838b"
+    },
     {
       "slug": "air-receiver",
       "category": "vessels",
@@ -10,6 +18,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/air-receiver.md",
       "bytes": 2855,
       "sha256": "62803cc6cdf998fe906254a8b3faf138a1fb28cc8589dfe77a9bf7915e8768a4"
+    },
+    {
+      "slug": "alarm-beacon",
+      "category": "safety",
+      "url": "https://decktwin.com/r/alarm-beacon.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/alarm-beacon.md",
+      "bytes": 2399,
+      "sha256": "054f69bada1589f78aacf9e011e7dd08ad562442056d80900d196cdf0e4448cc"
+    },
+    {
+      "slug": "aspirating-smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/aspirating-smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/aspirating-smoke-detector.md",
+      "bytes": 2441,
+      "sha256": "a85f92881213fa944e86cbf576bcc441890beb495be81672143796b232987633"
     },
     {
       "slug": "ball-valve",
@@ -42,6 +66,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/blowdown-valve.md",
       "bytes": 2584,
       "sha256": "aa6bba79cbbc9ba625802b0a1bdc667a9469ecde07cdcefa064473a97c1c409c"
+    },
+    {
+      "slug": "breathing-apparatus-cabinet",
+      "category": "safety",
+      "url": "https://decktwin.com/r/breathing-apparatus-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/breathing-apparatus-cabinet.md",
+      "bytes": 2468,
+      "sha256": "a2a84e14a87f4dca0189c08f6b7f070ca534bdfa317f5bebe19e1b72b7d21f96"
     },
     {
       "slug": "bullet-tank",
@@ -92,6 +124,22 @@
       "sha256": "073f186a3425f642aca2683b209ebbf31189f028a44352a99d75b346b6c0d047"
     },
     {
+      "slug": "deluge-nozzle",
+      "category": "safety",
+      "url": "https://decktwin.com/r/deluge-nozzle.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deluge-nozzle.md",
+      "bytes": 4969,
+      "sha256": "e34b52b735703bdb14a4ce024180f818b4bc2e423dc18bd96b320e09ec871feb"
+    },
+    {
+      "slug": "deluge-valve-skid",
+      "category": "safety",
+      "url": "https://decktwin.com/r/deluge-valve-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deluge-valve-skid.md",
+      "bytes": 4301,
+      "sha256": "d917cbe61d9bcac41cd852527a0e40e0d3ceaa68408733c5ef039685e312d5f8"
+    },
+    {
       "slug": "desander",
       "category": "vessels",
       "url": "https://decktwin.com/r/desander.md",
@@ -124,6 +172,30 @@
       "sha256": "b934d717e2d160765d29affe96246bcf39a9fffa376aa8af0a3804b099db5204"
     },
     {
+      "slug": "emergency-light",
+      "category": "safety",
+      "url": "https://decktwin.com/r/emergency-light.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/emergency-light.md",
+      "bytes": 2295,
+      "sha256": "357f198581ae66e5d265389c3f3e10781419f66f9e0fbc4fb1a884fe48d5fd36"
+    },
+    {
+      "slug": "emergency-telephone",
+      "category": "safety",
+      "url": "https://decktwin.com/r/emergency-telephone.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/emergency-telephone.md",
+      "bytes": 2462,
+      "sha256": "eb3a59c1d9546326cdfcf611f40c2f2a10a6972b2d825de0e58844046c6bc0af"
+    },
+    {
+      "slug": "escape-sign",
+      "category": "safety",
+      "url": "https://decktwin.com/r/escape-sign.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/escape-sign.md",
+      "bytes": 2468,
+      "sha256": "c635dc6e07572d4d2dc743b298ddce895bf6193db0df823b55f8cf89138e284d"
+    },
+    {
       "slug": "esd-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/esd-valve.md",
@@ -146,6 +218,46 @@
       "local": "assets/decktwin-catalog/downloads/markdown/filter-separator.md",
       "bytes": 3274,
       "sha256": "ad03ca79449bf3538a86725aff918c04d0cf991bb88d771d36c288d9f11c8698"
+    },
+    {
+      "slug": "fire-blanket",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-blanket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-blanket.md",
+      "bytes": 2055,
+      "sha256": "6109464e0bdf140ed17556bc64866be75fed84cfbee0dfb32214b0890461680d"
+    },
+    {
+      "slug": "fire-extinguisher",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-extinguisher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-extinguisher.md",
+      "bytes": 2551,
+      "sha256": "63cf6b0d65208f1865930163decae948c9e76282c8abfbd76b547f131637f5e2"
+    },
+    {
+      "slug": "fire-monitor",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-monitor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-monitor.md",
+      "bytes": 4386,
+      "sha256": "7fcbaacca168c9822dac5e34680c2c822eec29c2db87f4822be80af8a1d38a56"
+    },
+    {
+      "slug": "first-aid-station",
+      "category": "safety",
+      "url": "https://decktwin.com/r/first-aid-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/first-aid-station.md",
+      "bytes": 2098,
+      "sha256": "c8151cdcae0d8e15ba189392dea3968e4139297f0b15163e2d4fd182c51ed673"
+    },
+    {
+      "slug": "flame-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/flame-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flame-detector.md",
+      "bytes": 3933,
+      "sha256": "59bb2d6ab0ee9ade378964ff163a4f6c6d152661b87c4e22c188d474b470e6dd"
     },
     {
       "slug": "flanged-joint",
@@ -196,12 +308,36 @@
       "sha256": "0a4bec322bf5bd49f7cc1d060cd8315a3279b19a01de7f356ff783d22e39f708"
     },
     {
+      "slug": "heat-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/heat-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/heat-detector.md",
+      "bytes": 2217,
+      "sha256": "2a9284517bea2b8b1658a36ad35fea2365f7cf7645d9de9bd2059f6f6bc06cf2"
+    },
+    {
       "slug": "horizontal-separator",
       "category": "vessels",
       "url": "https://decktwin.com/r/horizontal-separator.md",
       "local": "assets/decktwin-catalog/downloads/markdown/horizontal-separator.md",
       "bytes": 3444,
       "sha256": "2749a1f6a134822f154e166f89232897d247c3c41891ffeca08d126f37056d07"
+    },
+    {
+      "slug": "hose-reel",
+      "category": "safety",
+      "url": "https://decktwin.com/r/hose-reel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hose-reel.md",
+      "bytes": 2561,
+      "sha256": "1e6cfa33a3e212df7675ba565cfc5cac48809a6a33d842295f10d4ccb492c417"
+    },
+    {
+      "slug": "hydrogen-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/hydrogen-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydrogen-detector.md",
+      "bytes": 2423,
+      "sha256": "fce877744db8a1b19e4074dc399bae000e8c91c1095d7b7908aa686ec3d6433c"
     },
     {
       "slug": "insulating-joint",
@@ -226,6 +362,30 @@
       "local": "assets/decktwin-catalog/downloads/markdown/lap-joint-flange.md",
       "bytes": 2669,
       "sha256": "e01836be57dd18e4db02a122bf658392333f58acb1356bfdd96ddc1effc2055c"
+    },
+    {
+      "slug": "life-ring",
+      "category": "safety",
+      "url": "https://decktwin.com/r/life-ring.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/life-ring.md",
+      "bytes": 2054,
+      "sha256": "6fd4e4a7678b0b0fc372e970046c30d52901e63eae4fb6c901890eaaf02fedbd"
+    },
+    {
+      "slug": "lifejacket-box",
+      "category": "safety",
+      "url": "https://decktwin.com/r/lifejacket-box.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lifejacket-box.md",
+      "bytes": 3378,
+      "sha256": "ed13d2b263947a4a99115e449fc2028da61f81b619574446b7e343c60d6aaeed"
+    },
+    {
+      "slug": "manual-call-point",
+      "category": "safety",
+      "url": "https://decktwin.com/r/manual-call-point.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/manual-call-point.md",
+      "bytes": 4107,
+      "sha256": "7334dc5725b6efb16e66bd0e4fff4aa9a694ca555e213ce1e945a0f15f1078e7"
     },
     {
       "slug": "motor-operated-valve",
