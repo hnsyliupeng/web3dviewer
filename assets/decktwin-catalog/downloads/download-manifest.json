@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "176/228 markdown files downloaded. Remaining by category: drilling 11, interiors 11, lifting 8, packages 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "188/228 markdown files downloaded. Remaining by category: drilling 11, interiors 11, lifting 8, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -212,12 +212,28 @@
       "sha256": "5d1d076d3224039c10a754615056e5acb6eb31f30c662267f190fe3f15531924"
     },
     {
+      "slug": "chemical-injection-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/chemical-injection-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/chemical-injection-skid.md",
+      "bytes": 5417,
+      "sha256": "79f7fe21ffa8c5361264e331d2fc58eafb522e864909b93db22879b4642ea7a9"
+    },
+    {
       "slug": "column",
       "category": "vessels",
       "url": "https://decktwin.com/r/column.md",
       "local": "assets/decktwin-catalog/downloads/markdown/column.md",
       "bytes": 3764,
       "sha256": "5b17ee6e33846dcfbc7aab6f8007f41266e65d458a55e90ba7d21543ab1d7b9a"
+    },
+    {
+      "slug": "compact-prover",
+      "category": "packages",
+      "url": "https://decktwin.com/r/compact-prover.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/compact-prover.md",
+      "bytes": 4043,
+      "sha256": "269585f1a3f9f4844867a7032ae6b52c24e8a88b81e41533ed6183c4b2f913da"
     },
     {
       "slug": "control-valve",
@@ -620,6 +636,22 @@
       "sha256": "2c2861a8540865f4f0adcd3f2df46a822063c9fa53b729e8200cd0ea867336dc"
     },
     {
+      "slug": "hydraulic-power-unit",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hydraulic-power-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydraulic-power-unit.md",
+      "bytes": 3375,
+      "sha256": "eb29006e7b8687c4bd6ae37c6e94ebdf47be27f51175df075778de7d852bcb9b"
+    },
+    {
+      "slug": "hydrocyclone-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hydrocyclone-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydrocyclone-package.md",
+      "bytes": 3479,
+      "sha256": "b58b0d0c2f0d8db1c328d37c77d40241ad922230601ef67fa4ef389c5d4066c7"
+    },
+    {
       "slug": "hydrogen-detector",
       "category": "safety",
       "url": "https://decktwin.com/r/hydrogen-detector.md",
@@ -628,12 +660,36 @@
       "sha256": "fce877744db8a1b19e4074dc399bae000e8c91c1095d7b7908aa686ec3d6433c"
     },
     {
+      "slug": "hypochlorite-generator",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hypochlorite-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hypochlorite-generator.md",
+      "bytes": 3397,
+      "sha256": "053928771e96c528d6b9c68df9ce607b95404c0e9607efb74ef18cacebedcf43"
+    },
+    {
       "slug": "industrial-building",
       "category": "onshore",
       "url": "https://decktwin.com/r/industrial-building.md",
       "local": "assets/decktwin-catalog/downloads/markdown/industrial-building.md",
       "bytes": 2704,
       "sha256": "c406ffe31dac84c081b60be0ac59b91931a8d06e8e29e62f6daea5ca8480bcd1"
+    },
+    {
+      "slug": "instrument-air-dryer",
+      "category": "packages",
+      "url": "https://decktwin.com/r/instrument-air-dryer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-air-dryer.md",
+      "bytes": 5943,
+      "sha256": "df8a470f64848f0a3343361a111e61f931f5f1a55be0de2c28b38d6f82aca872"
+    },
+    {
+      "slug": "instrument-air-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/instrument-air-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-air-package.md",
+      "bytes": 4924,
+      "sha256": "a079f2b890e9c5777cc1cff0cc11c94b7838e54af5694dc763031bc4e32e3885"
     },
     {
       "slug": "instrument-transformer",
@@ -780,6 +836,14 @@
       "sha256": "4edeaa0a470b9aac8980f4a53c396f9dfcbe1b2a5bdc3293c515240cdaabf4e4"
     },
     {
+      "slug": "metering-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/metering-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/metering-skid.md",
+      "bytes": 4933,
+      "sha256": "55c424d7bd417b10a150c622ee0c2c2c99c4e759b556bb7be9eba31da739ebba"
+    },
+    {
       "slug": "module-frame",
       "category": "structure",
       "url": "https://decktwin.com/r/module-frame.md",
@@ -818,6 +882,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/neutral-earthing-resistor.md",
       "bytes": 4262,
       "sha256": "94cdecc2a32d225810ab9f0ba30d3f45c368c197b4c686dcb0a8b602d3732927"
+    },
+    {
+      "slug": "nitrogen-generator",
+      "category": "packages",
+      "url": "https://decktwin.com/r/nitrogen-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/nitrogen-generator.md",
+      "bytes": 4727,
+      "sha256": "ebd436f93d5d84f928b62467d60e824cb1f8bb1b30be2ade5bf75c713829f585"
     },
     {
       "slug": "ocean",
@@ -1244,6 +1316,14 @@
       "sha256": "132abee0fd242a8b89f53a22d50004053b157bf616a95f6cebb03a2b90b50cbe"
     },
     {
+      "slug": "teg-regeneration",
+      "category": "packages",
+      "url": "https://decktwin.com/r/teg-regeneration.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/teg-regeneration.md",
+      "bytes": 3525,
+      "sha256": "e585801e7ce481879cce2d385301d05604df1f0a4ec4c678e4314287e83d081b"
+    },
+    {
       "slug": "temperature-gauge",
       "category": "instruments",
       "url": "https://decktwin.com/r/temperature-gauge.md",
@@ -1386,6 +1466,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/vortex-flowmeter.md",
       "bytes": 2477,
       "sha256": "ae9917a0509152072bfefb7d9eca2691168195445401102dbc5c958c50cdc43d"
+    },
+    {
+      "slug": "waste-injection-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/waste-injection-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/waste-injection-skid.md",
+      "bytes": 5365,
+      "sha256": "eccb59e3bdd9bc70dff7aa4fb6b89bcc6eb35e4bcd10666c10b303df05fc8b08"
+    },
+    {
+      "slug": "water-filter-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/water-filter-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/water-filter-package.md",
+      "bytes": 3317,
+      "sha256": "d4270eee80a56277f31a9b8be76b72330f84281dcedb1abeafe5b6e3715c1d4c"
     },
     {
       "slug": "weld-neck-flange",
