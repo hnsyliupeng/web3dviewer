@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "164/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, packages 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "176/228 markdown files downloaded. Remaining by category: drilling 11, interiors 11, lifting 8, packages 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -42,6 +42,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/alarm-beacon.md",
       "bytes": 2399,
       "sha256": "054f69bada1589f78aacf9e011e7dd08ad562442056d80900d196cdf0e4448cc"
+    },
+    {
+      "slug": "analyser-shelter",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/analyser-shelter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/analyser-shelter.md",
+      "bytes": 4227,
+      "sha256": "9d294c537d4c235d8f5e6d6adeb26ed3c8c3d7f22749db6c4a2886ce0fa4aa57"
     },
     {
       "slug": "aspirating-smoke-detector",
@@ -314,6 +322,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/dual-plate-check-valve.md",
       "bytes": 2640,
       "sha256": "8e5ef37108ebeccc0f28d31de9056105bc69034a3c239b5c7c22e989501166f2"
+    },
+    {
+      "slug": "e-house",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/e-house.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/e-house.md",
+      "bytes": 3024,
+      "sha256": "3ae0c78bd7d5edece5840dfe05bd299568a8c3f3a083fee82e6edb925dcd996a"
     },
     {
       "slug": "elbow",
@@ -644,6 +660,14 @@
       "sha256": "06f92f380a427ca49c3ddd82da8080d12ae2243355e303df59a38e4c725992e1"
     },
     {
+      "slug": "junction-box",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/junction-box.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/junction-box.md",
+      "bytes": 2327,
+      "sha256": "77e738c54ce8a88b3365f6687454cd92c221eb754d3c749e2cf2962f455863d8"
+    },
+    {
       "slug": "knife-gate-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/knife-gate-valve.md",
@@ -690,6 +714,30 @@
       "local": "assets/decktwin-catalog/downloads/markdown/lifejacket-box.md",
       "bytes": 3378,
       "sha256": "ed13d2b263947a4a99115e449fc2028da61f81b619574446b7e343c60d6aaeed"
+    },
+    {
+      "slug": "lighting-mast",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/lighting-mast.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lighting-mast.md",
+      "bytes": 3353,
+      "sha256": "b806c848fd970a703a9a7f138d70045ab951c5e144c2d003c3d33d760a5b8720"
+    },
+    {
+      "slug": "lightning-protection-mast",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/lightning-protection-mast.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lightning-protection-mast.md",
+      "bytes": 4676,
+      "sha256": "faa2d05505727f82bacbc64edbff2308c0a8fa070e009b1966b03103d9abbcc3"
+    },
+    {
+      "slug": "local-control-station",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/local-control-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/local-control-station.md",
+      "bytes": 3949,
+      "sha256": "46b6871b95deaece5ed329e0d1477a3b9945f4e40590def3173ac29774ff600b"
     },
     {
       "slug": "magnetic-flowmeter",
@@ -748,12 +796,28 @@
       "sha256": "c4b9c5fbabcd2145e63ffcea583255a908ba71a23dca19f8331968d62b5d1ade"
     },
     {
+      "slug": "navigation-aid",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/navigation-aid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/navigation-aid.md",
+      "bytes": 2233,
+      "sha256": "e1ebb8025f258a2b59c6261775791b0b95367d465dd3f91c4992601bac533b52"
+    },
+    {
       "slug": "needle-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/needle-valve.md",
       "local": "assets/decktwin-catalog/downloads/markdown/needle-valve.md",
       "bytes": 3220,
       "sha256": "6325e36e41afbdec37d21ddac3110033e350924701dbdcf2a7def8a356644d2d"
+    },
+    {
+      "slug": "neutral-earthing-resistor",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/neutral-earthing-resistor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/neutral-earthing-resistor.md",
+      "bytes": 4262,
+      "sha256": "94cdecc2a32d225810ab9f0ba30d3f45c368c197b4c686dcb0a8b602d3732927"
     },
     {
       "slug": "ocean",
@@ -1156,6 +1220,14 @@
       "sha256": "fd45809d6761c1e09094ac14f7603e6f73bf816ea33836d921ecde6c646c1a8a"
     },
     {
+      "slug": "switchgear",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/switchgear.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/switchgear.md",
+      "bytes": 2399,
+      "sha256": "ce1b4f500569c55aebdf14b1af1e6ea77e64a6345dd9fadbeecc0a031149a784"
+    },
+    {
       "slug": "swivel-ring-flange",
       "category": "piping",
       "url": "https://decktwin.com/r/swivel-ring-flange.md",
@@ -1212,6 +1284,14 @@
       "sha256": "38daa8df051d2e6a74827c4e9031ac32a9ddcd76c746e7cb69fe52fb6819741e"
     },
     {
+      "slug": "transformer",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/transformer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/transformer.md",
+      "bytes": 2852,
+      "sha256": "f235d2b6e2c54251ba22c75ae0af7a813c7afaa07eac3bd2bca920118b939030"
+    },
+    {
       "slug": "truck-loading-bay",
       "category": "onshore",
       "url": "https://decktwin.com/r/truck-loading-bay.md",
@@ -1226,6 +1306,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/ultrasonic-flowmeter.md",
       "bytes": 2856,
       "sha256": "18e7342ea14329dc6d4d160df4ce3a56178f9410c88083806d97cc5f2c05298e"
+    },
+    {
+      "slug": "ups-battery-cabinet",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/ups-battery-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ups-battery-cabinet.md",
+      "bytes": 2366,
+      "sha256": "c27d547bd52e3c4b6b9a7f9d6795737d9856f7d3536aa81a77c8a7294bb45689"
     },
     {
       "slug": "utility-station",
@@ -1274,6 +1362,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/vertical-turbine-pump.md",
       "bytes": 4082,
       "sha256": "8921b6b0707495a4190ad32f5230d390f790436fc2c1ceb3ae96b7db94f8c294"
+    },
+    {
+      "slug": "vfd-cabinet",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/vfd-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vfd-cabinet.md",
+      "bytes": 3890,
+      "sha256": "6f967fe00792c1afdb7deaf1b883370895ff789f402c839a98d404136114ad28"
     },
     {
       "slug": "vibration-probe",

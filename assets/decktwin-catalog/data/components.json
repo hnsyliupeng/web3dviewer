@@ -2448,7 +2448,7 @@
       "thumbnail": "https://decktwin.com/thumbs/analyser-shelter.webp",
       "og_image": "https://decktwin.com/og/components/analyser-shelter.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "e-house",
@@ -2462,7 +2462,7 @@
       "thumbnail": "https://decktwin.com/thumbs/e-house.webp",
       "og_image": "https://decktwin.com/og/components/e-house.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "junction-box",
@@ -2476,7 +2476,7 @@
       "thumbnail": "https://decktwin.com/thumbs/junction-box.webp",
       "og_image": "https://decktwin.com/og/components/junction-box.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "lighting-mast",
@@ -2490,7 +2490,7 @@
       "thumbnail": "https://decktwin.com/thumbs/lighting-mast.webp",
       "og_image": "https://decktwin.com/og/components/lighting-mast.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "lightning-protection-mast",
@@ -2504,7 +2504,7 @@
       "thumbnail": "https://decktwin.com/thumbs/lightning-protection-mast.webp",
       "og_image": "https://decktwin.com/og/components/lightning-protection-mast.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "local-control-station",
@@ -2518,7 +2518,7 @@
       "thumbnail": "https://decktwin.com/thumbs/local-control-station.webp",
       "og_image": "https://decktwin.com/og/components/local-control-station.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "navigation-aid",
@@ -2532,7 +2532,7 @@
       "thumbnail": "https://decktwin.com/thumbs/navigation-aid.webp",
       "og_image": "https://decktwin.com/og/components/navigation-aid.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "neutral-earthing-resistor",
@@ -2546,7 +2546,7 @@
       "thumbnail": "https://decktwin.com/thumbs/neutral-earthing-resistor.webp",
       "og_image": "https://decktwin.com/og/components/neutral-earthing-resistor.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "transformer",
@@ -2560,7 +2560,7 @@
       "thumbnail": "https://decktwin.com/thumbs/transformer.webp",
       "og_image": "https://decktwin.com/og/components/transformer.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "switchgear",
@@ -2574,7 +2574,7 @@
       "thumbnail": "https://decktwin.com/thumbs/switchgear.webp",
       "og_image": "https://decktwin.com/og/components/switchgear.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "ups-battery-cabinet",
@@ -2588,7 +2588,7 @@
       "thumbnail": "https://decktwin.com/thumbs/ups-battery-cabinet.webp",
       "og_image": "https://decktwin.com/og/components/ups-battery-cabinet.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "vfd-cabinet",
@@ -2602,7 +2602,7 @@
       "thumbnail": "https://decktwin.com/thumbs/vfd-cabinet.webp",
       "og_image": "https://decktwin.com/og/components/vfd-cabinet.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "operator-chair",
