@@ -3050,7 +3050,7 @@
       "thumbnail": "https://decktwin.com/thumbs/bund-wall.webp",
       "og_image": "https://decktwin.com/og/components/bund-wall.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "gatehouse",
@@ -3064,7 +3064,7 @@
       "thumbnail": "https://decktwin.com/thumbs/gatehouse.webp",
       "og_image": "https://decktwin.com/og/components/gatehouse.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "hv-circuit-breaker",
@@ -3078,7 +3078,7 @@
       "thumbnail": "https://decktwin.com/thumbs/hv-circuit-breaker.webp",
       "og_image": "https://decktwin.com/og/components/hv-circuit-breaker.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "disconnector",
@@ -3092,7 +3092,7 @@
       "thumbnail": "https://decktwin.com/thumbs/disconnector.webp",
       "og_image": "https://decktwin.com/og/components/disconnector.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "industrial-building",
@@ -3106,7 +3106,7 @@
       "thumbnail": "https://decktwin.com/thumbs/industrial-building.webp",
       "og_image": "https://decktwin.com/og/components/industrial-building.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "instrument-transformer",
@@ -3120,7 +3120,7 @@
       "thumbnail": "https://decktwin.com/thumbs/instrument-transformer.webp",
       "og_image": "https://decktwin.com/og/components/instrument-transformer.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "marine-loading-arm",
@@ -3134,7 +3134,7 @@
       "thumbnail": "https://decktwin.com/thumbs/marine-loading-arm.webp",
       "og_image": "https://decktwin.com/og/components/marine-loading-arm.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "oily-water-separator",
@@ -3148,7 +3148,7 @@
       "thumbnail": "https://decktwin.com/thumbs/oily-water-separator.webp",
       "og_image": "https://decktwin.com/og/components/oily-water-separator.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "packaged-boiler",
@@ -3162,7 +3162,7 @@
       "thumbnail": "https://decktwin.com/thumbs/packaged-boiler.webp",
       "og_image": "https://decktwin.com/og/components/packaged-boiler.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "perimeter-fence",
@@ -3176,7 +3176,7 @@
       "thumbnail": "https://decktwin.com/thumbs/perimeter-fence.webp",
       "og_image": "https://decktwin.com/og/components/perimeter-fence.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "pipeline-valve-station",
@@ -3190,7 +3190,7 @@
       "thumbnail": "https://decktwin.com/thumbs/pipeline-valve-station.webp",
       "og_image": "https://decktwin.com/og/components/pipeline-valve-station.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "busbar-gantry",
@@ -3204,7 +3204,7 @@
       "thumbnail": "https://decktwin.com/thumbs/busbar-gantry.webp",
       "og_image": "https://decktwin.com/og/components/busbar-gantry.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "surge-arrester",
@@ -3218,7 +3218,7 @@
       "thumbnail": "https://decktwin.com/thumbs/surge-arrester.webp",
       "og_image": "https://decktwin.com/og/components/surge-arrester.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "truck-loading-bay",
@@ -3232,7 +3232,7 @@
       "thumbnail": "https://decktwin.com/thumbs/truck-loading-bay.webp",
       "og_image": "https://decktwin.com/og/components/truck-loading-bay.jpg",
       "glb_access": "free account (personal use) via component page signed-in download; registry item needs bearer token",
-      "archive_status": "catalogued; not yet downloaded in sandbox"
+      "archive_status": "markdown downloaded (downloads/markdown/, via text channel 2027-01-01); GLB gated signed-in"
     },
     {
       "slug": "ocean",

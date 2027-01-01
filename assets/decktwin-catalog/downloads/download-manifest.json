@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "138/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, onshore 14, packages 12, thermal 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "152/228 markdown files downloaded. Remaining by category: drilling 11, electrical 12, interiors 11, lifting 8, packages 12, thermal 12, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -114,6 +114,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/bullet-tank.md",
       "bytes": 4735,
       "sha256": "5ffce29d3c14c919aa852f009ff14efa63fc6004d73ac71908bdc1a0f9407665"
+    },
+    {
+      "slug": "bund-wall",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/bund-wall.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bund-wall.md",
+      "bytes": 6441,
+      "sha256": "bf9d42c2e18b4bb45657c73637f86a7ce4e561aa00461d55dbaef35142fbd27c"
+    },
+    {
+      "slug": "busbar-gantry",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/busbar-gantry.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/busbar-gantry.md",
+      "bytes": 2050,
+      "sha256": "df691a02000152b9d17c9599f7088f21a71005796f505eb1690c50d70a4610ba"
     },
     {
       "slug": "butterfly-valve",
@@ -250,6 +266,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/diesel-generator.md",
       "bytes": 3073,
       "sha256": "05fbec306ac436a155e88590cd2f9c892723238155fb41a68e6f9670922ccf98"
+    },
+    {
+      "slug": "disconnector",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/disconnector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/disconnector.md",
+      "bytes": 2584,
+      "sha256": "7cd59fa52fc41b7c656909c3a55829d9557ffa18826c6b69cb2a2191a17b0429"
     },
     {
       "slug": "dp-transmitter",
@@ -436,6 +460,14 @@
       "sha256": "bb35e92c9f3ee78698d97320ea3d4790fa38e7b36b6f8299a108946be28244ef"
     },
     {
+      "slug": "gatehouse",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/gatehouse.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gatehouse.md",
+      "bytes": 1781,
+      "sha256": "bff4243f528c8397afd8689c03e59bb842d3c42b80d6eef3980ef843a5c9dada"
+    },
+    {
       "slug": "globe-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/globe-valve.md",
@@ -508,12 +540,36 @@
       "sha256": "1e6cfa33a3e212df7675ba565cfc5cac48809a6a33d842295f10d4ccb492c417"
     },
     {
+      "slug": "hv-circuit-breaker",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/hv-circuit-breaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hv-circuit-breaker.md",
+      "bytes": 2271,
+      "sha256": "2c2861a8540865f4f0adcd3f2df46a822063c9fa53b729e8200cd0ea867336dc"
+    },
+    {
       "slug": "hydrogen-detector",
       "category": "safety",
       "url": "https://decktwin.com/r/hydrogen-detector.md",
       "local": "assets/decktwin-catalog/downloads/markdown/hydrogen-detector.md",
       "bytes": 2423,
       "sha256": "fce877744db8a1b19e4074dc399bae000e8c91c1095d7b7908aa686ec3d6433c"
+    },
+    {
+      "slug": "industrial-building",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/industrial-building.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/industrial-building.md",
+      "bytes": 2704,
+      "sha256": "c406ffe31dac84c081b60be0ac59b91931a8d06e8e29e62f6daea5ca8480bcd1"
+    },
+    {
+      "slug": "instrument-transformer",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/instrument-transformer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-transformer.md",
+      "bytes": 2302,
+      "sha256": "e07923a1712d1ad48713758e7218773e1c73a2f2000ce686e5184964028ca1a5"
     },
     {
       "slug": "insulating-joint",
@@ -604,6 +660,14 @@
       "sha256": "7334dc5725b6efb16e66bd0e4fff4aa9a694ca555e213ce1e945a0f15f1078e7"
     },
     {
+      "slug": "marine-loading-arm",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/marine-loading-arm.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/marine-loading-arm.md",
+      "bytes": 3078,
+      "sha256": "474603950b92f2a6cce9499f6fe2876f8b7cbf732e0dfa7f2008d9f21c6c00a8"
+    },
+    {
       "slug": "metering-pump",
       "category": "rotating",
       "url": "https://decktwin.com/r/metering-pump.md",
@@ -644,6 +708,14 @@
       "sha256": "e2b86949b238b360daa2e013d8b101a06bd3a0ddb49912ca067676ff22630f37"
     },
     {
+      "slug": "oily-water-separator",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/oily-water-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/oily-water-separator.md",
+      "bytes": 4258,
+      "sha256": "7b078e24552bb5adb7e29c8c434ecab131387f918369b647714156ffded78010"
+    },
+    {
       "slug": "olet",
       "category": "piping",
       "url": "https://decktwin.com/r/olet.md",
@@ -676,6 +748,22 @@
       "sha256": "4ee799eb0b32d47c3e290f25a7044709ed22a521b1ab2c9d9bb508d41eaac99d"
     },
     {
+      "slug": "packaged-boiler",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/packaged-boiler.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/packaged-boiler.md",
+      "bytes": 4679,
+      "sha256": "c78c7c5c88a48a295dff2bd7284a647ac5e7c3f6610eaab6e3eeacd1348ac775"
+    },
+    {
+      "slug": "perimeter-fence",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/perimeter-fence.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/perimeter-fence.md",
+      "bytes": 2389,
+      "sha256": "bcf1e3faa9354527d5f400514c860740bbd046e7ad61cfb41fdd9f65a0b9d824"
+    },
+    {
       "slug": "pipe-clamp",
       "category": "piping",
       "url": "https://decktwin.com/r/pipe-clamp.md",
@@ -706,6 +794,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/pipe-support.md",
       "bytes": 2351,
       "sha256": "6260d23a83b7d3aa474ea8dd2da93cd0ae819f9fc7372d20048e6c034f1fb4ea"
+    },
+    {
+      "slug": "pipeline-valve-station",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/pipeline-valve-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipeline-valve-station.md",
+      "bytes": 3272,
+      "sha256": "c5ff0abd8ab2cade75a9ec61e120c86eb04b2e65ad147506e1426e064889f911"
     },
     {
       "slug": "plug-valve",
@@ -964,6 +1060,14 @@
       "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e"
     },
     {
+      "slug": "surge-arrester",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/surge-arrester.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/surge-arrester.md",
+      "bytes": 1918,
+      "sha256": "57d8059efaa8e3764047014c7f135a51f106c8ff0776a943ca9068ba9e8d3e50"
+    },
+    {
       "slug": "swing-check-valve",
       "category": "valves",
       "url": "https://decktwin.com/r/swing-check-valve.md",
@@ -1026,6 +1130,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/toxic-gas-panel.md",
       "bytes": 4757,
       "sha256": "38daa8df051d2e6a74827c4e9031ac32a9ddcd76c746e7cb69fe52fb6819741e"
+    },
+    {
+      "slug": "truck-loading-bay",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/truck-loading-bay.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/truck-loading-bay.md",
+      "bytes": 2915,
+      "sha256": "04424ca00d06ed73c07b33eeb272331a7373a98f8518fc8c1ffc7f190eef0d21"
     },
     {
       "slug": "ultrasonic-flowmeter",
