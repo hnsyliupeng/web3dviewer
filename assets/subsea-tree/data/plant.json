@@ -1,0 +1,10 @@
+{
+  "note": "Deck Twin plant.json items entry for subsea-tree, exactly as documented on the source page (items list, not inline). Validate with: npx decktwin validate plant.json (needs network access to decktwin.com).",
+  "items": [
+    {
+      "tag": "TAG-1",
+      "component": "subsea-tree",
+      "position": [0, 0, 0]
+    }
+  ]
+}

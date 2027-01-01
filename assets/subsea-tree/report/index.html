@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subsea Xmas tree 水下采油树 — 资产下载与可视化报告 | Deck Twin</title>
+<style>
+  :root{--bg:#f4f6f8;--card:#fff;--ink:#16202b;--mut:#5b6b7a;--line:#d9e1e8;--blue:#2f5d8a;--red:#b3271e;--green:#1e7d46;--amber:#b07d1e}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:#132433;color:#eaf2f8;padding:28px 20px 22px} header .wrap{max-width:1120px;margin:0 auto}
+  h1{margin:0 0 6px;font-size:26px} h2{font-size:19px;margin:26px 0 10px;border-bottom:2px solid var(--blue);padding-bottom:6px}
+  .sub{color:#b9cddd;font-size:14px;line-height:1.6} .wrap{max-width:1120px;margin:0 auto;padding:0 20px 40px}
+  .badges{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .badge{font-size:12px;padding:3px 10px;border-radius:999px;background:#22384c;border:1px solid #35526d}
+  .badge.ok{background:#14402a;border-color:#1e7d46}.badge.warn{background:#4a3a12;border-color:#b07d1e}.badge.gate{background:#4a1d1d;border-color:#b3271e}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  #view{height:480px;border-radius:8px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#2b3d4f,#17242f);position:relative}
+  #view canvas{display:block} #viewFallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#dbe7f0;text-align:center;padding:20px;font-size:14px}
+  .controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .controls label{font-size:13px;color:var(--mut)}
+  select{padding:4px 8px;border:1px solid var(--line);border-radius:6px}
+  button{padding:5px 12px;border:1px solid var(--line);border-radius:6px;background:#eef3f7;cursor:pointer;font-size:13px}
+  button:hover{background:#dfeaf3} a.btn{display:inline-block;padding:6px 14px;border-radius:6px;background:var(--blue);color:#fff;text-decoration:none;font-size:13px}
+  .readout{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:13px;background:#eef3f7;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+  .readout b{color:var(--blue)}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .fact{background:#eef3f7;border:1px solid var(--line);border-radius:8px;padding:10px 12px}.fact .k{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}.fact .v{font-size:16px;font-weight:700;margin-top:3px}.fact .n{font-size:12px;color:var(--mut)}
+  table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0} th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:#eef3f7} code{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all}
+  pre{background:#132433;color:#dff0df;border-radius:8px;padding:14px;overflow:auto;font-size:13px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+  .dot{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+  .chart{width:100%;height:auto} .legend{font-size:12px;color:var(--mut);margin-top:6px;line-height:1.7}
+  .donutWrap{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.donut{width:150px;height:150px;border-radius:50%;flex:none}
+  .note{font-size:12.5px;color:var(--mut);line-height:1.7} .thumb{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .st{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .st.downloaded{background:#e2f2e7;color:var(--green)} .st.blocked{background:#f7ecd2;color:var(--amber)} .st.gated{background:#f8e3e1;color:var(--red)} .st.partial{background:#e3ecf7;color:var(--blue)}
+  footer{color:var(--mut);font-size:12px;line-height:1.8} li{margin:3px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Subsea Xmas tree 水下采油树 — 资产下载与可视化报告</h1>
+  <div class="sub">来源:<a style="color:#9fc6e8" href="https://decktwin.com/components/subsea-tree">decktwin.com/components/subsea-tree</a> ·
+  检索日期 2027-01-01(官方 Markdown 全文入仓,并与用户粘贴的同页 HTML 交叉核对) ·
+  模型为依据页面公开数据独立重建(非 Deck Twin 原始 GLB)</div>
+  <div class="badges">
+    <span class="badge ok">✓ 公开数据已下载并入仓</span>
+    <span class="badge ok">✓ 参数化重建 GLB 已生成并校验</span>
+    <span class="badge warn">! 二进制预览图被沙箱代理拦截(远程引用+工具补下)</span>
+    <span class="badge gate">✗ 官方 GLB/STEP/STL/源代码需账号/付费(未绕过)</span>
+  </div>
+</div></header>
+
+<div class="wrap">
+
+<h2>1. 三维可视化(可交互)</h2>
+<div class="card">
+  <div id="view"><div id="viewFallback">三维查看器未能加载(网络无法访问 CDN:jsdelivr)。<br>可直接打开 GLB:<code>model/subsea-tree-reconstruction-default.glb</code></div></div>
+  <div class="controls">
+    <label>树型 treeType <select id="treeTypeSel"><option value="vertical">vertical(垂直)</option><option value="horizontal">horizontal(水平)</option></select></label>
+    <label>生产 NPS <select id="prodSel"></select></label>
+    <label>环空 NPS <select id="annSel"></select></label>
+    <label>Hub <select id="hubSel"><option value="horizontal">horizontal</option><option value="vertical">vertical(上置 funnel)</option></select></label>
+    <label><input id="chkChoke" type="checkbox" checked> choke 模块</label>
+    <label><input id="chkPorts" type="checkbox" checked> 端口标记</label>
+    <label><input id="chkBBox" type="checkbox" checked> 包围盒</label>
+  </div>
+  <div class="controls">
+    <span class="note">视角:</span>
+    <button data-view="iso">等轴测</button><button data-view="front">正视 ROV 面板</button>
+    <button data-view="side">侧视(看翼线)</button><button data-view="top">俯视</button>
+    <a class="btn" href="../model/subsea-tree-reconstruction-default.glb" download>下载重建 GLB(默认变体)</a>
+  </div>
+  <div class="readout">
+    <span>实测包围盒 <b id="bboxReadout">—</b></span>
+    <span>公布值(默认) <b>5.30 × 5.48 × 4.82 m</b></span>
+    <span>当前变体 <b id="variantReadout">—</b></span>
+  </div>
+  <p class="note">拖动旋转 · 滚轮缩放。坐标系:原点为保护架中心 footprint、海床 y=0;+X 生产侧、−X 环空侧、Y 上、Z 横向。默认(水平 hub)端口:production (2.500, 2.300, 0) →+X;annulus (−2.400, 2.300, 0) →−X。</p>
+</div>
+
+<div class="card"><div class="facts">
+  <div class="fact"><div class="k">Model size</div><div class="v">5.30×4.82×5.48 m</div><div class="n">长×宽×高(起始设置)</div></div>
+  <div class="fact"><div class="k">Wellhead</div><div class="v">18-3/4"</div><div class="n">5"×2" 井</div></div>
+  <div class="fact"><div class="k">Protection frame</div><div class="v">4.2 × 3.5 m</div><div class="n">导向 funnel/吊眼/牺牲阳极</div></div>
+  <div class="fact"><div class="k">Guideposts</div><div class="v">4 × 6 ft 半径</div><div class="n">永久导向基座</div></div>
+  <div class="fact"><div class="k">P&ID tags</div><div class="v">XT / XV / PT / TT</div><div class="n">+ SXT、W</div></div>
+  <div class="fact"><div class="k">Standards</div><div class="v">API 17D</div><div class="n">ISO 13628-4 / 17H / 6A</div></div>
+</div></div>
+
+<h2>2. 结构解读</h2>
+<div class="card"><table>
+  <tr><th>部件</th><th>页面描述</th><th>本重建中的实现</th></tr>
+  <tr><td><span class="dot" style="background:#74828f"></span>保护架+导向系统</td><td>4.2×3.5 m 架体,导向 funnel、吊装 padeye、阳极;永久导向基座+6 ft 半径四导向柱</td><td>方钢管架+四角 funnel+padeye+阳极块+防撞条;柱子按 1.8288 m 半径 45° 布置</td></tr>
+  <tr><td><span class="dot" style="background:#2e5f8a"></span>井口+collet 连接器</td><td>液压 collet 锁紧树体,明显大于井口内径</td><td>井口筒+法兰+大型 collet 筒+8 个锁块</td></tr>
+  <tr><td><span class="dot" style="background:#2e5f8a"></span>阀块/ spool(树型相关)</td><td>vertical:PMV/PSV/AMV/ASV 摞在阀块,上接 re-entry mandrel 与树帽;horizontal:阀在 spool 本体,全通径顶 mandrel+debris cap</td><td>两变体均实现:垂直阀塔+树帽吊耳(顶 5.48 m)/ 水平 spool+顶 mandrel 和锥形 debris cap</td></tr>
+  <tr><td><span class="dot" style="background:#d97706"></span>执行器+ROV 超控</td><td>每阀失效安全液压执行器,超控杆接至带标 ROV bucket 的前面板,另有 hot stab 与 paddle valve</td><td>橙色执行器箱+银色 ROV 桶;前面板 6 桶+2 hot stab+手轮,液体管线示意</td></tr>
+  <tr><td><span class="dot" style="background:#8a3324"></span>可回收 choke 模块</td><td>production wing 经 choke 模块与 flowloop 通至 hub;`choke` 控制显隐</td><td>翼线上的垂直 choke 本体+盖+执行器+端法兰;关掉则恢复直通管</td></tr>
+  <tr><td><span class="dot" style="background:#c9a227"></span>SCM+飞线面板(背面)</td><td>水下控制模块、MQC 刺板与湿插电连接器、液压管路</td><td>背面黄色 SCM 箱+基座+飞线板+4 个湿插座+4 根竖直液压管示意</td></tr>
+  <tr><td><span class="dot" style="background:#9aa5ae"></span>双 hub</td><td>production/annulus;`hubOrientation` 水平在架边、竖直在 landing funnel 内向上</td><td>水平:法兰面在公布端口坐标+8 螺柱;竖直:弯头上置 funnel(端口位置随之上移,见端口表注)</td></tr>
+</table>
+<p class="note">典型供应商:OneSubsea (SLB)、TechnipFMC、Baker Hughes。通用参数化比例,不是厂商 CAD;阀门内部流道未建模。</p>
+</div>
+
+<h2>3. 参数(Props)</h2>
+<div class="card"><table>
+  <tr><th>Prop</th><th>类型</th><th>默认值</th><th>界面选项</th></tr>
+  <tr><td><code>treeType</code></td><td>"vertical" | "horizontal"</td><td>"vertical"</td><td>vertical / horizontal</td></tr>
+  <tr><td><code>productionNps</code></td><td>number (NPS, in)</td><td>5</td><td>4 / 5 / 6</td></tr>
+  <tr><td><code>annulusNps</code></td><td>number (NPS, in)</td><td>2</td><td>2 / 2.5 / 3</td></tr>
+  <tr><td><code>choke</code></td><td>boolean</td><td>true</td><td>开关(本查看器已接入)</td></tr>
+  <tr><td><code>hubOrientation</code></td><td>"horizontal" | "vertical"</td><td>"horizontal"</td><td>horizontal / vertical</td></tr>
+  <tr><td><code>tag</code></td><td>string</td><td>"XT-S01"</td><td>—</td></tr>
+  <tr><td><code>...group</code></td><td>position, rotation, scale…</td><td>—</td><td>—</td></tr>
+</table></div>
+
+<h2>4. 端口(Ports)</h2>
+<div class="card"><table>
+  <tr><th>Id</th><th>Label</th><th>Position (m)</th><th>Direction</th><th>Size</th><th>Class</th></tr>
+  <tr><td><code>production</code></td><td>Production flowline hub</td><td>2.500, 2.300, 0.000</td><td>1, 0, 0</td><td>5"(默认)</td><td>无(轮毂口)</td></tr>
+  <tr><td><code>annulus</code></td><td>Annulus hub</td><td>−2.400, 2.300, 0.000</td><td>−1, 0, 0</td><td>2"(默认)</td><td>无(轮毂口)</td></tr>
+</table>
+<p class="note">原点为保护架 footprint 中心、deck 面 y=0(海床)。`hubOrientation=vertical` 时两 hub 改为朝上置于 landing funnel,端口位置与方向随之改变(本重建约 (2.45, 3.35, 0)/((−2.35, 3.35, 0),朝上)——为本仓变体近似,公布端口表对应默认水平设置。</p>
+</div>
+
+<h2>5. 变体包围盒(实测)与尺寸缩放</h2>
+<div class="card">
+  <svg id="chartVariants" class="chart" viewBox="0 0 760 300" role="img" aria-label="Variant bounding boxes"></svg>
+  <div class="legend">由重建构建器逐变体实测(Box3):水平 spool 树高降至 4.20 m(吊眼/树帽塔消失),其余变体外廓基本不变;choke/口径变化主要影响翼线内部尺寸。</div>
+  <svg id="chartNps" class="chart" viewBox="0 0 760 300" role="img" aria-label="NPS pipe and hub scaling"></svg>
+  <div class="legend">管径/轮毂随 NPS 缩放(生产侧):管 OD≈1.12×NPS、hub Ø≈2.6×管 OD,由 <code>dimensionsFor()</code> 计算。</div>
+</div>
+
+<h2>6. P&ID</h2>
+<div class="card grid2">
+  <div><img class="thumb" src="../images/pid-symbol-redraw.svg" alt="Subsea tree P&ID sketch redrawn" width="420">
+  <p class="note">按页面文字独立重绘:虚线水下边界、海床线、带执行器的阀塔、choke 与双翼线。非 Deck Twin 符号原文件(为公开二进制,沙箱拦截未入仓)。</p></div>
+  <div>
+    <p style="font-size:14px;line-height:1.7">与地麵树同样的阀栈,但每个阀都带执行器(小方框),置于虚线水下边界内、海床线之上,环空线与 SCSSV 控制线并行。生产主阀(PMV)、生产翼阀(PWV)与水下 choke 位于通向 flowline/jumper 的侧出口。</p>
+    <p class="note">标签:XT、SXT、W;ISA XV、PT、TT。符号页:<a href="https://decktwin.com/symbols/ss-tree-vertical">ss-tree-vertical (VXT)</a>、<a href="https://decktwin.com/symbols/ss-tree-horizontal">ss-tree-horizontal (HXT)</a>。PMV/PWV/AMV/AWV 是水下阀标签,不是 ISA 字母码。</p>
+  </div>
+</div>
+
+<h2>7. 官方预览图(远程引用)</h2>
+<div class="card">
+  <img class="thumb" src="https://decktwin.com/thumbs/subsea-tree.webp" alt="Deck Twin subsea tree preview thumbnail (remote)" loading="lazy">
+  <p class="note">远程加载自 decktwin.com 的官方预览,仅作来源对照(二进制未入仓原因见第 9 节)。</p>
+</div>
+
+<h2>8. plant.json</h2>
+<div class="card">
+<pre>{
+  "tag": "TAG-1",
+  "component": "subsea-tree",
+  "position": [0, 0, 0]
+}</pre>
+  <p class="note">加入顶层 <code>items</code> 列表并以唯一 tag + 位置放置,用管线连接其 <code>production</code>/<code>annulus</code> 端口。在可联网机器执行 <code>npx decktwin validate plant.json</code> 校验(沙箱内 CLI 因代理无法联网)。</p>
+</div>
+
+<h2>9. 资产清单与下载状态</h2>
+<div class="card">
+  <div class="donutWrap"><div class="donut" id="donut"></div><div id="donutLegend" class="legend">读取 ../data/asset-manifest.json 中…</div></div>
+  <table><thead><tr><th>资产</th><th>类型</th><th>访问</th><th>状态</th><th>本地文件 / 说明</th><th>SHA-256</th></tr></thead>
+  <tbody id="assetTableBody"><tr><td colspan="6">清单加载中(经 HTTP 打开;或直接查看 data/asset-manifest.json)。</td></tr></tbody></table>
+  <p class="note">补全:登录后在组件页下载栏取 GLB/STEP/STL 上传到对话,或本地运行 <code>python3 tools/download_decktwin_assets.py --import-glb &lt;文件.glb&gt; --write-manifest</code>(含公开二进制与令牌注册表条目;令牌只留在本机)。源代码在更高计划。本归档不绕过登录/付费。</p>
+</div>
+
+<h2>10. 重建验证</h2>
+<div class="card"><table>
+  <tr><th>量</th><th>Deck Twin 公布(默认)</th><th>本重建实测</th><th>偏差</th></tr>
+  <tr><td>包围盒 X×Y×Z</td><td>5.30 × 5.48 × 4.82 m</td><td>5.320 × 5.480 × 4.820 m</td><td>X +0.4%,Y/Z 0%</td></tr>
+  <tr><td>端口</td><td>production (2.5,2.3,0)、annulus (−2.4,2.3,0)</td><td>按公布坐标原值放置法兰面</td><td>—</td></tr>
+  <tr><td>保护架/导向</td><td>4.2×3.5 m;导向柱 6 ft 半径</td><td>3.5(X)×4.2(Z) m;1.8288 m 半径四柱</td><td>按原文</td></tr>
+  <tr><td>GLB 校验</td><td>—</td><td id="calGlb">127 meshes · 10904 三角面</td><td>脚本解析核验</td></tr>
+</table>
+<p class="note">简化:阀内部流道、管汇细节未建模,执行器/ROV 桶为示意体,配色为本仓选择;水平树与竖直 hub 为近似变体。GLB 为本仓生成物,非 Deck Twin 分发文件。</p>
+</div>
+
+<footer>
+  <h2 style="border-color:var(--line)">来源与备注</h2>
+  <ul>
+    <li>组件页:<a href="https://decktwin.com/components/subsea-tree">decktwin.com/components/subsea-tree</a>;机读版:<a href="https://decktwin.com/r/subsea-tree.md">/r/subsea-tree.md</a>(全文入仓 <code>data/subsea-tree.md</code>)</li>
+    <li>用户 2027-01-01 粘贴的同页 HTML 与机读版交叉核对一致(尺寸/props/端口);HTML 中的 choke 关闭、tag 为空仅为查看器界面状态,非默认值。</li>
+    <li>访问规则沿刀闸阀归档核查结论:CLI <code>/r/&lt;name&gt;.json</code> 需令牌、GLB 需免费账号、源代码高计划;网页查看器 JS 分块未被提取/逆向。</li>
+    <li>供应商 OneSubsea (SLB)、TechnipFMC、Baker Hughes 为页面列举;几何为通用标准比例,非厂商 CAD。</li>
+    <li>商标归权利人;重建代码 MIT(与仓库一致),GLB 为本仓生成物。</li>
+  </ul>
+</footer>
+</div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+<script>
+  window.__stTimer = setTimeout(() => {
+    if (!window.__stReady) document.getElementById('viewFallback').style.display = 'flex';
+  }, 6000);
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { buildSubseaTree, dimensionsFor, SUPPORTED_PRODUCTION_NPS, SUPPORTED_ANNULUS_NPS } from '../model/subsea-tree.js';
+
+const $ = (id) => document.getElementById(id);
+const container = $('view');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x10202e);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.01, 200);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+container.prepend(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xdfeaf5, 0x24313e, 0.95));
+const key = new THREE.DirectionalLight(0xffffff, 2.2);
+key.position.set(5, 8, 4); key.castShadow = true; scene.add(key);
+const rim = new THREE.DirectionalLight(0xbcd6f5, 0.8); rim.position.set(-5, 3, -4); scene.add(rim);
+const grid = new THREE.GridHelper(14, 28, 0x51748f, 0x33475c); scene.add(grid);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: 0.2 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+function makeLabel(text) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 128;
+  const g = c.getContext('2d');
+  g.font = 'bold 54px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = '#ffb020'; g.fillText(text, 256, 64);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false }));
+  sp.scale.set(1.1, 0.28, 1);
+  return sp;
+}
+
+let current = null, markers = null, bboxHelper = null;
+function currentOpts() {
+  return {
+    treeType: $('treeTypeSel').value,
+    productionNps: Number($('prodSel').value),
+    annulusNps: Number($('annSel').value),
+    choke: $('chkChoke').checked,
+    hubOrientation: $('hubSel').value,
+    tag: 'XT-S01',
+  };
+}
+function rebuild() {
+  const opts = currentOpts();
+  for (const o of [current?.group, markers, bboxHelper]) {
+    if (o) { scene.remove(o); o.traverse((x) => x.geometry?.dispose?.()); }
+  }
+  current = buildSubseaTree(opts);
+  current.group.traverse((o) => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  scene.add(current.group);
+  const ports = current.group.userData.ports;
+  markers = new THREE.Group();
+  for (const p of ports) {
+    const s = new THREE.Mesh(new THREE.SphereGeometry(0.09, 18, 12), new THREE.MeshBasicMaterial({ color: 0xffb020 }));
+    s.position.set(...p.position);
+    const lab = makeLabel(p.id);
+    const up = p.direction[1] === 1;
+    lab.position.set(p.position[0], p.position[1] + (up ? 0.45 : 0.55), p.position[2]);
+    markers.add(s, lab);
+  }
+  markers.visible = $('chkPorts').checked;
+  scene.add(markers);
+  const box = new THREE.Box3().setFromObject(current.group);
+  bboxHelper = new THREE.Box3Helper(box, 0xffb020);
+  bboxHelper.visible = $('chkBBox').checked;
+  scene.add(bboxHelper);
+  controls.target.set(0, Math.max(1.2, box.max.y * 0.42), 0);
+  const size = box.getSize(new THREE.Vector3());
+  $('bboxReadout').textContent = `${size.x.toFixed(2)} × ${size.y.toFixed(2)} × ${size.z.toFixed(2)} m`;
+  $('variantReadout').textContent =
+    `${opts.treeType} · ${opts.productionNps}"×${opts.annulusNps}" · choke ${opts.choke ? 'on' : 'off'} · hub ${opts.hubOrientation}`;
+  return box;
+}
+function frameView(mode, box) {
+  const h = box.max.y - box.min.y, cy = (box.min.y + box.max.y) / 2, dist = Math.max(h, box.max.x - box.min.x) * 1.45;
+  const pos = {
+    iso: [dist * 0.75, cy + h * 0.5, dist * 0.85],
+    front: [0, cy + h * 0.05, dist * 1.16],
+    side: [dist * 1.16, cy, 0],
+    top: [0.01, cy + dist * 1.3, 0.01],
+  }[mode];
+  camera.position.set(...pos);
+  controls.target.set(0, cy, 0); controls.update();
+}
+for (const n of SUPPORTED_PRODUCTION_NPS) {
+  const o = document.createElement('option'); o.value = n; o.textContent = `${n}" NPS`;
+  if (n === 5) o.selected = true; $('prodSel').append(o);
+}
+for (const n of SUPPORTED_ANNULUS_NPS) {
+  const o = document.createElement('option'); o.value = n; o.textContent = `${n}" NPS`;
+  if (n === 2) o.selected = true; $('annSel').append(o);
+}
+let lastBox = rebuild(); frameView('iso', lastBox);
+for (const id of ['treeTypeSel', 'prodSel', 'annSel', 'hubSel', 'chkChoke']) {
+  $(id).addEventListener('change', () => { lastBox = rebuild(); });
+}
+$('chkPorts').addEventListener('change', (e) => { if (markers) markers.visible = e.target.checked; });
+$('chkBBox').addEventListener('change', (e) => { if (bboxHelper) bboxHelper.visible = e.target.checked; });
+document.querySelectorAll('[data-view]').forEach((b) =>
+  b.addEventListener('click', () => frameView(b.dataset.view, new THREE.Box3().setFromObject(current.group))));
+function resize() {
+  const w = container.clientWidth, h = container.clientHeight;
+  renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(container); resize();
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+window.__stReady = true; clearTimeout(window.__stTimer);
+
+function groupedBarChart(svg, cats, series, unit, ymax = null) {
+  const W = 760, H = 300, L = 54, B = 34, T = 18, pw = W - L - 14, ph = H - T - B;
+  const max = (ymax ?? Math.max(...series.flatMap((s) => s.vals))) * 1.12;
+  const gw = pw / cats.length, bw = Math.min(30, (gw * 0.72) / series.length);
+  const y = (v) => T + ph - (v / max) * ph;
+  let out = `<line x1="${L}" y1="${T + ph}" x2="${W - 14}" y2="${T + ph}" stroke="#8a97a3"/>`;
+  for (let i = 0; i <= 4; i++) {
+    const v = (max / 4) * i, yy = y(v);
+    out += `<line x1="${L}" y1="${yy}" x2="${W - 14}" y2="${yy}" stroke="#e3eaf0"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end" font-size="11" fill="#5b6b7a">${(Math.round(v * 10) / 10)}</text>`;
+  }
+  cats.forEach((c, i) => {
+    const cx = L + gw * i + gw / 2;
+    series.forEach((s, si) => {
+      const v = s.vals[i], x = cx - (bw * series.length) / 2 + si * bw;
+      out += `<rect x="${x.toFixed(1)}" y="${y(v).toFixed(1)}" width="${bw - 2}" height="${(T + ph - y(v)).toFixed(1)}" fill="${s.color}"><title>${s.name} ${c}: ${v} ${unit}</title></rect>`;
+      out += `<text x="${(x + bw / 2).toFixed(1)}" y="${(y(v) - 4).toFixed(1)}" text-anchor="middle" font-size="10.5" fill="#40566b">${v}</text>`;
+    });
+    out += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="12" fill="#16202b">${c}</text>`;
+  });
+  let lx = L;
+  series.forEach((s) => {
+    out += `<rect x="${lx}" y="2" width="11" height="11" fill="${s.color}"/><text x="${lx + 15}" y="12" font-size="11.5" fill="#40566b">${s.name}</text>`;
+    lx += 15 + s.name.length * 7.5 + 22;
+  });
+  svg.innerHTML = out;
+}
+groupedBarChart($('chartVariants'), ['默认 vertical', 'horizontal', 'hub vertical'], [
+  { name: '长度 X m', color: '#2f5d8a', vals: [5.32, 5.32, 5.29] },
+  { name: '高度 Y m', color: '#b3271e', vals: [5.48, 4.2, 5.48] },
+  { name: '宽度 Z m', color: '#7ba05b', vals: [4.82, 4.82, 4.82] },
+], 'm');
+{
+  const dims = [4, 5, 6].map((n) => dimensionsFor(n, 2));
+  groupedBarChart($('chartNps'), ['NPS 4', 'NPS 5', 'NPS 6'], [
+    { name: '生产管 OD mm', color: '#2f5d8a', vals: dims.map((d) => Math.round(d.prodPipeD * 1000)) },
+    { name: '生产 hub Ø mm', color: '#b3271e', vals: dims.map((d) => Math.round(d.prodHubD * 1000)) },
+  ], 'mm');
+}
+
+fetch('../data/asset-manifest.json')
+  .then((r) => r.json())
+  .then((man) => {
+    const cls = (s) => s.startsWith('downloaded') ? 'downloaded' : s.startsWith('blocked') ? 'blocked'
+      : s.startsWith('gated') ? 'gated' : 'partial';
+    const label = { downloaded: '✓ 已入仓', blocked: '⊘ 沙箱拦截', gated: '🔒 需账号/付费', partial: '◐ 部分' };
+    const counts = {};
+    for (const a of man.assets) { const c = cls(a.status); counts[c] = (counts[c] || 0) + 1; }
+    const colors = { downloaded: '#1e7d46', blocked: '#e0a100', gated: '#b3271e', partial: '#2f5d8a' };
+    const total = man.assets.length;
+    let acc = 0; const segs = [];
+    for (const c of ['downloaded', 'blocked', 'gated', 'partial']) {
+      if (!counts[c]) continue;
+      const from = (acc / total) * 360; acc += counts[c];
+      segs.push(`${colors[c]} ${from.toFixed(1)}deg ${((acc / total) * 360).toFixed(1)}deg`);
+    }
+    $('donut').style.background = `conic-gradient(${segs.join(',')})`;
+    $('donutLegend').innerHTML = Object.keys(counts).map((c) =>
+      `<span class="dot" style="background:${colors[c]}"></span>${label[c]} ${counts[c]} 项`).join('<br>')
+      + `<br>共 ${total} 项(重建 GLB 为自有成果,不计入分母)`;
+    $('assetTableBody').innerHTML = man.assets.map((a) => `<tr>
+      <td><b>${a.name}</b><br><code>${a.url}</code></td><td>${a.kind}</td><td>${a.access}</td>
+      <td><span class="st ${cls(a.status)}">${label[cls(a.status)]}</span></td>
+      <td>${a.local ? `<code>${a.local}</code>` : '—'}${a.note ? `<br><span class="note">${a.note}</span>` : ''}</td>
+      <td><code>${a.sha256 ? a.sha256.slice(0, 12) + '…' : '—'}</code></td></tr>`).join('');
+    if (man.glb) $('calGlb').textContent =
+      `${man.glb.meshes} meshes · ${man.glb.triangles} 三角面 · ${man.glb.bytes} bytes`;
+  })
+  .catch(() => { $('donutLegend').textContent = '清单读取失败:请通过 HTTP 服务打开,或查看 ../data/asset-manifest.json。'; });
+</script>
+</body>
+</html>

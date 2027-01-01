@@ -1,0 +1,1831 @@
+{
+  "generated": "2027-01-01",
+  "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
+  "progress": "228/228 markdown files downloaded. Remaining by category: . Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "files": [
+    {
+      "slug": "access-platform",
+      "category": "structure",
+      "url": "https://decktwin.com/r/access-platform.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/access-platform.md",
+      "bytes": 4176,
+      "sha256": "e2531e386b9e2b40ebdc2a15a8d7d8696451a1b06035d5f680c3b293e026d309"
+    },
+    {
+      "slug": "acoustic-gas-leak-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/acoustic-gas-leak-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/acoustic-gas-leak-detector.md",
+      "bytes": 3801,
+      "sha256": "882550e2f95471b81464b8fcc14a38df517457b963baa240877fde9fe444838b"
+    },
+    {
+      "slug": "air-cooled-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/air-cooled-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/air-cooled-exchanger.md",
+      "bytes": 3535,
+      "sha256": "719112a85cd226199b92efae3745f5d7c5c0827fcc6dee65c15ae428311feb70"
+    },
+    {
+      "slug": "air-receiver",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/air-receiver.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/air-receiver.md",
+      "bytes": 2855,
+      "sha256": "62803cc6cdf998fe906254a8b3faf138a1fb28cc8589dfe77a9bf7915e8768a4"
+    },
+    {
+      "slug": "alarm-beacon",
+      "category": "safety",
+      "url": "https://decktwin.com/r/alarm-beacon.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/alarm-beacon.md",
+      "bytes": 2399,
+      "sha256": "054f69bada1589f78aacf9e011e7dd08ad562442056d80900d196cdf0e4448cc"
+    },
+    {
+      "slug": "analyser-shelter",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/analyser-shelter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/analyser-shelter.md",
+      "bytes": 4227,
+      "sha256": "9d294c537d4c235d8f5e6d6adeb26ed3c8c3d7f22749db6c4a2886ce0fa4aa57"
+    },
+    {
+      "slug": "aspirating-smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/aspirating-smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/aspirating-smoke-detector.md",
+      "bytes": 2441,
+      "sha256": "a85f92881213fa944e86cbf576bcc441890beb495be81672143796b232987633"
+    },
+    {
+      "slug": "ball-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/ball-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ball-valve.md",
+      "bytes": 4242,
+      "sha256": "7ee73e8405b612cf5515fb4c27e6dffef00b184aaef4a68b4be762a760161362"
+    },
+    {
+      "slug": "basket-strainer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/basket-strainer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/basket-strainer.md",
+      "bytes": 2596,
+      "sha256": "0d6ca1ab80a2d135de38c5c86e35de0340a4499a5eccbea21069ebd210da7704"
+    },
+    {
+      "slug": "beam-smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/beam-smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/beam-smoke-detector.md",
+      "bytes": 2372,
+      "sha256": "c02f470f7ff6b7267c0ee3665db1f29e8613dd57cc3b664f9db7edbd5d67a147"
+    },
+    {
+      "slug": "between-bearings-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/between-bearings-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/between-bearings-pump.md",
+      "bytes": 5104,
+      "sha256": "9f72b38cf6d7c9e5fa87959415aa2da94b2620a9fc2129f76f6e5041d89bbb22"
+    },
+    {
+      "slug": "blind-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/blind-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/blind-flange.md",
+      "bytes": 2352,
+      "sha256": "55fd74e08d764c204f1970085d7998954aa80a18334b05215292f0cd75af5eb9"
+    },
+    {
+      "slug": "blowdown-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/blowdown-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/blowdown-valve.md",
+      "bytes": 2584,
+      "sha256": "aa6bba79cbbc9ba625802b0a1bdc667a9469ecde07cdcefa064473a97c1c409c"
+    },
+    {
+      "slug": "bop-stack",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/bop-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bop-stack.md",
+      "bytes": 2827,
+      "sha256": "0e4a3f4bb306fd90ea0049c9051cb6360660b23af61c768c07da4e3c831a27f2"
+    },
+    {
+      "slug": "breathing-apparatus-cabinet",
+      "category": "safety",
+      "url": "https://decktwin.com/r/breathing-apparatus-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/breathing-apparatus-cabinet.md",
+      "bytes": 2468,
+      "sha256": "a2a84e14a87f4dca0189c08f6b7f070ca534bdfa317f5bebe19e1b72b7d21f96"
+    },
+    {
+      "slug": "bridge",
+      "category": "structure",
+      "url": "https://decktwin.com/r/bridge.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bridge.md",
+      "bytes": 2858,
+      "sha256": "b7a0b5ffe8fe64971f4766617796d8dbc78941ce36edb90f14a4024cedfb672d"
+    },
+    {
+      "slug": "bullet-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/bullet-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bullet-tank.md",
+      "bytes": 4735,
+      "sha256": "5ffce29d3c14c919aa852f009ff14efa63fc6004d73ac71908bdc1a0f9407665"
+    },
+    {
+      "slug": "bund-wall",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/bund-wall.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bund-wall.md",
+      "bytes": 6441,
+      "sha256": "bf9d42c2e18b4bb45657c73637f86a7ce4e561aa00461d55dbaef35142fbd27c"
+    },
+    {
+      "slug": "busbar-gantry",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/busbar-gantry.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/busbar-gantry.md",
+      "bytes": 2050,
+      "sha256": "df691a02000152b9d17c9599f7088f21a71005796f505eb1690c50d70a4610ba"
+    },
+    {
+      "slug": "butterfly-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/butterfly-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/butterfly-valve.md",
+      "bytes": 4647,
+      "sha256": "c56ed6e8ee89910063e9935031c17d7a9d2d8dbd769744fd7e310e1f8f244e17"
+    },
+    {
+      "slug": "cable-tray",
+      "category": "structure",
+      "url": "https://decktwin.com/r/cable-tray.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cable-tray.md",
+      "bytes": 2543,
+      "sha256": "e803c6af27940a5f314681aa11e0061bbd08f8cc025d6051d0cc1bc5fe25a243"
+    },
+    {
+      "slug": "caisson",
+      "category": "structure",
+      "url": "https://decktwin.com/r/caisson.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/caisson.md",
+      "bytes": 3000,
+      "sha256": "347470a71ffef8c37ee390ce818596cc362a14563446449cbe489add89fc6db5"
+    },
+    {
+      "slug": "cargo-basket",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/cargo-basket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cargo-basket.md",
+      "bytes": 4266,
+      "sha256": "c866b9e37483d3f3a508502b04942d3bc17dc0fd7024d52e4d95e6a4a2b55be6"
+    },
+    {
+      "slug": "cartridge-filter",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/cartridge-filter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cartridge-filter.md",
+      "bytes": 3224,
+      "sha256": "b7c65c764e3e9fac6e4f119107014b639c728a16e026119dd4607ffbd4883e69"
+    },
+    {
+      "slug": "cctv-camera",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/cctv-camera.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cctv-camera.md",
+      "bytes": 2475,
+      "sha256": "d1bb04fb5a1f5442572dd038615d49627199e335f8e9ca666b9906a3afac8727"
+    },
+    {
+      "slug": "cement-unit",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/cement-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cement-unit.md",
+      "bytes": 3169,
+      "sha256": "34f48cf6accc7d43b61565f70c163fb741878d59520a999905244559d74e9b42"
+    },
+    {
+      "slug": "centrifugal-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-compressor.md",
+      "bytes": 5064,
+      "sha256": "9d043a8392396ab038cb83ee7802a79ac150778c39fbb388463dc1752e148b5e"
+    },
+    {
+      "slug": "centrifugal-fan",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-fan.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-fan.md",
+      "bytes": 4266,
+      "sha256": "633107aaa0547d886df238b12abd3d4bb87ca65e46039f08654267810709433b"
+    },
+    {
+      "slug": "centrifugal-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/centrifugal-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/centrifugal-pump.md",
+      "bytes": 4836,
+      "sha256": "26b8a6053c55d51b1f04f7736f80e2b05b202e593c524f0d0f23c15fe37d2a9d"
+    },
+    {
+      "slug": "check-valve-piston",
+      "category": "valves",
+      "url": "https://decktwin.com/r/check-valve-piston.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/check-valve-piston.md",
+      "bytes": 3352,
+      "sha256": "5d1d076d3224039c10a754615056e5acb6eb31f30c662267f190fe3f15531924"
+    },
+    {
+      "slug": "chemical-injection-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/chemical-injection-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/chemical-injection-skid.md",
+      "bytes": 5417,
+      "sha256": "79f7fe21ffa8c5361264e331d2fc58eafb522e864909b93db22879b4642ea7a9"
+    },
+    {
+      "slug": "choke-and-kill-manifold",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/choke-and-kill-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-and-kill-manifold.md",
+      "bytes": 6745,
+      "sha256": "6bcc8b86498754464b3f1650f7ceb93ce2f5eb54f637c9b94e4165d8347bcc2f"
+    },
+    {
+      "slug": "choke-manifold",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/choke-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-manifold.md",
+      "bytes": 5065,
+      "sha256": "7f48b51a7b5c68d142a14f3102e5b34cdcc31a3b9e51d45e9e0fa03b46da7562"
+    },
+    {
+      "slug": "choke-valve",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/choke-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-valve.md",
+      "bytes": 3009,
+      "sha256": "dcae08100df04683d4dda16d43acc4d487dc77c820dad85025771f8e1af0a68e"
+    },
+    {
+      "slug": "christmas-tree",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/christmas-tree.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/christmas-tree.md",
+      "bytes": 5116,
+      "sha256": "de2c963ca03762efa7e3db0166f4204d174c9a89468b98d025fea19339192060"
+    },
+    {
+      "slug": "coiled-tubing-unit",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/coiled-tubing-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/coiled-tubing-unit.md",
+      "bytes": 4191,
+      "sha256": "a2e216739af017a0e2d75f850bb66274000ea1206d6042fce67802b19ddeaf1b"
+    },
+    {
+      "slug": "column",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/column.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/column.md",
+      "bytes": 3764,
+      "sha256": "5b17ee6e33846dcfbc7aab6f8007f41266e65d458a55e90ba7d21543ab1d7b9a"
+    },
+    {
+      "slug": "compact-prover",
+      "category": "packages",
+      "url": "https://decktwin.com/r/compact-prover.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/compact-prover.md",
+      "bytes": 4043,
+      "sha256": "269585f1a3f9f4844867a7032ae6b52c24e8a88b81e41533ed6183c4b2f913da"
+    },
+    {
+      "slug": "control-console",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/control-console.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/control-console.md",
+      "bytes": 3108,
+      "sha256": "057cc88e92cd8d28a998f7f1326f280d3bad839d07235419571202a82b0387d2"
+    },
+    {
+      "slug": "control-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/control-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/control-valve.md",
+      "bytes": 4453,
+      "sha256": "073f186a3425f642aca2683b209ebbf31189f028a44352a99d75b346b6c0d047"
+    },
+    {
+      "slug": "cooling-tower",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/cooling-tower.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/cooling-tower.md",
+      "bytes": 3135,
+      "sha256": "78f4457535b4b9aacf61995fc0f04c09c781c0c2d670a758f5dcfe079217b331"
+    },
+    {
+      "slug": "coriolis-flowmeter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/coriolis-flowmeter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/coriolis-flowmeter.md",
+      "bytes": 2768,
+      "sha256": "51a759aabae79ca0b9b1ef1ef86031d016b30a9246b4d23f1081d5f3c4cb22cc"
+    },
+    {
+      "slug": "davit-crane",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/davit-crane.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/davit-crane.md",
+      "bytes": 2213,
+      "sha256": "6c40c92542a2e52b21ca8611f9cc37fa5a0f199b6bbe0e493cc62f15ebb098e9"
+    },
+    {
+      "slug": "deck-module",
+      "category": "structure",
+      "url": "https://decktwin.com/r/deck-module.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deck-module.md",
+      "bytes": 4694,
+      "sha256": "e6d5e02e23a83c6be16f19f4cec034f19a75fdeeff98600f6bf8873259790fe0"
+    },
+    {
+      "slug": "deluge-nozzle",
+      "category": "safety",
+      "url": "https://decktwin.com/r/deluge-nozzle.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deluge-nozzle.md",
+      "bytes": 4969,
+      "sha256": "e34b52b735703bdb14a4ce024180f818b4bc2e423dc18bd96b320e09ec871feb"
+    },
+    {
+      "slug": "deluge-valve-skid",
+      "category": "safety",
+      "url": "https://decktwin.com/r/deluge-valve-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/deluge-valve-skid.md",
+      "bytes": 4301,
+      "sha256": "d917cbe61d9bcac41cd852527a0e40e0d3ceaa68408733c5ef039685e312d5f8"
+    },
+    {
+      "slug": "desander",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/desander.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/desander.md",
+      "bytes": 4662,
+      "sha256": "0ea8ad3dbd44d8ab975adff7281ba3309562ec6bf07a67086e32e0e10336a3f6"
+    },
+    {
+      "slug": "desk",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/desk.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/desk.md",
+      "bytes": 3323,
+      "sha256": "2e22b74ab786278ce0169b36b197fc95802b06374dc5c269a7eb25700a17edf0"
+    },
+    {
+      "slug": "diesel-firewater-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/diesel-firewater-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/diesel-firewater-pump.md",
+      "bytes": 3550,
+      "sha256": "edf95316046e56358685eb45cd1146e7fc2e4e6ad0d4e858129a8f47d3086a8a"
+    },
+    {
+      "slug": "diesel-generator",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/diesel-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/diesel-generator.md",
+      "bytes": 3073,
+      "sha256": "05fbec306ac436a155e88590cd2f9c892723238155fb41a68e6f9670922ccf98"
+    },
+    {
+      "slug": "disconnector",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/disconnector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/disconnector.md",
+      "bytes": 2584,
+      "sha256": "7cd59fa52fc41b7c656909c3a55829d9557ffa18826c6b69cb2a2191a17b0429"
+    },
+    {
+      "slug": "door",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/door.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/door.md",
+      "bytes": 3387,
+      "sha256": "8abebf69589d92e3ae287b05ce12d2b80a81f3a24695c4f4976b44da90c960f8"
+    },
+    {
+      "slug": "dp-transmitter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/dp-transmitter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/dp-transmitter.md",
+      "bytes": 4366,
+      "sha256": "fe96e6b27bfeb766ddd18bb6fbf660736d62149db7a2f5e45fbd528863a4d033"
+    },
+    {
+      "slug": "drain-hub",
+      "category": "piping",
+      "url": "https://decktwin.com/r/drain-hub.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/drain-hub.md",
+      "bytes": 2421,
+      "sha256": "eae950bb72d7809e6be9ddb44a4c9d8b433df7067d75fdabd21b004719be493c"
+    },
+    {
+      "slug": "drilling-derrick",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/drilling-derrick.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/drilling-derrick.md",
+      "bytes": 2410,
+      "sha256": "64b0ef93b053ca8663070fda899b11b5545560e31eba4026d995ffa114a94cfe"
+    },
+    {
+      "slug": "dual-plate-check-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/dual-plate-check-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/dual-plate-check-valve.md",
+      "bytes": 2640,
+      "sha256": "8e5ef37108ebeccc0f28d31de9056105bc69034a3c239b5c7c22e989501166f2"
+    },
+    {
+      "slug": "e-house",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/e-house.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/e-house.md",
+      "bytes": 3024,
+      "sha256": "3ae0c78bd7d5edece5840dfe05bd299568a8c3f3a083fee82e6edb925dcd996a"
+    },
+    {
+      "slug": "elbow",
+      "category": "piping",
+      "url": "https://decktwin.com/r/elbow.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/elbow.md",
+      "bytes": 4302,
+      "sha256": "b934d717e2d160765d29affe96246bcf39a9fffa376aa8af0a3804b099db5204"
+    },
+    {
+      "slug": "electric-heater",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/electric-heater.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/electric-heater.md",
+      "bytes": 2884,
+      "sha256": "1b1f483a2a046d18b96b1689f2b9a4212952761674a058eedcc8562333c5a9d9"
+    },
+    {
+      "slug": "electric-motor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/electric-motor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/electric-motor.md",
+      "bytes": 2449,
+      "sha256": "7a97d4dbf2b18916c6b22a24993358096a31368da9f14dfec14d090f2e38dcdc"
+    },
+    {
+      "slug": "emergency-light",
+      "category": "safety",
+      "url": "https://decktwin.com/r/emergency-light.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/emergency-light.md",
+      "bytes": 2295,
+      "sha256": "357f198581ae66e5d265389c3f3e10781419f66f9e0fbc4fb1a884fe48d5fd36"
+    },
+    {
+      "slug": "emergency-telephone",
+      "category": "safety",
+      "url": "https://decktwin.com/r/emergency-telephone.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/emergency-telephone.md",
+      "bytes": 2462,
+      "sha256": "eb3a59c1d9546326cdfcf611f40c2f2a10a6972b2d825de0e58844046c6bc0af"
+    },
+    {
+      "slug": "escape-sign",
+      "category": "safety",
+      "url": "https://decktwin.com/r/escape-sign.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/escape-sign.md",
+      "bytes": 2468,
+      "sha256": "c635dc6e07572d4d2dc743b298ddce895bf6193db0df823b55f8cf89138e284d"
+    },
+    {
+      "slug": "esd-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/esd-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/esd-valve.md",
+      "bytes": 4584,
+      "sha256": "5954358db9f74382cb45d47dc07022b827f130bed50d5d3c73eb3cb095096a4d"
+    },
+    {
+      "slug": "expansion-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/expansion-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/expansion-joint.md",
+      "bytes": 2790,
+      "sha256": "91329edc9ca425284df71f7d15f2210f3a13497b15c6727673d5ea61bdcd7e05"
+    },
+    {
+      "slug": "filter-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/filter-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/filter-separator.md",
+      "bytes": 3274,
+      "sha256": "ad03ca79449bf3538a86725aff918c04d0cf991bb88d771d36c288d9f11c8698"
+    },
+    {
+      "slug": "fire-alarm-panel",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/fire-alarm-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-alarm-panel.md",
+      "bytes": 4008,
+      "sha256": "6a7e285ac7dcd7f1280693c77e63a9e20a3b7ad850e2a3b54fbd62c14124e8e5"
+    },
+    {
+      "slug": "fire-blanket",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-blanket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-blanket.md",
+      "bytes": 2055,
+      "sha256": "6109464e0bdf140ed17556bc64866be75fed84cfbee0dfb32214b0890461680d"
+    },
+    {
+      "slug": "fire-extinguisher",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-extinguisher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-extinguisher.md",
+      "bytes": 2551,
+      "sha256": "63cf6b0d65208f1865930163decae948c9e76282c8abfbd76b547f131637f5e2"
+    },
+    {
+      "slug": "fire-hydrant",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-hydrant.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-hydrant.md",
+      "bytes": 2780,
+      "sha256": "a30a7342d45b591c9dfb0633c874211485fdc796888cc3a20c59d58d5688cd56"
+    },
+    {
+      "slug": "fire-monitor",
+      "category": "safety",
+      "url": "https://decktwin.com/r/fire-monitor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fire-monitor.md",
+      "bytes": 4386,
+      "sha256": "7fcbaacca168c9822dac5e34680c2c822eec29c2db87f4822be80af8a1d38a56"
+    },
+    {
+      "slug": "fired-heater",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/fired-heater.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/fired-heater.md",
+      "bytes": 3220,
+      "sha256": "fab3e132b757cb407c9dee8914d319ec8644d96476e53d77f4d462943dea962c"
+    },
+    {
+      "slug": "first-aid-station",
+      "category": "safety",
+      "url": "https://decktwin.com/r/first-aid-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/first-aid-station.md",
+      "bytes": 2098,
+      "sha256": "c8151cdcae0d8e15ba189392dea3968e4139297f0b15163e2d4fd182c51ed673"
+    },
+    {
+      "slug": "flame-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/flame-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flame-detector.md",
+      "bytes": 3933,
+      "sha256": "59bb2d6ab0ee9ade378964ff163a4f6c6d152661b87c4e22c188d474b470e6dd"
+    },
+    {
+      "slug": "flanged-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/flanged-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flanged-joint.md",
+      "bytes": 2542,
+      "sha256": "f7f890bd98aecc65b4fa2e20c75e51b2a0a5b971d17c4fcb60edf5eb1dded287"
+    },
+    {
+      "slug": "flare-boom",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/flare-boom.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flare-boom.md",
+      "bytes": 4227,
+      "sha256": "d5e3cc2826dd501fb20e858d5fd04aa485f6b9c545af6698ea6edafb30b5c57f"
+    },
+    {
+      "slug": "flare-stack",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/flare-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flare-stack.md",
+      "bytes": 4656,
+      "sha256": "74d773f30006251a59877079dc0f67043ed4b37d614d1cb22d04ebf6e35f8503"
+    },
+    {
+      "slug": "flexible-hose",
+      "category": "piping",
+      "url": "https://decktwin.com/r/flexible-hose.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/flexible-hose.md",
+      "bytes": 4327,
+      "sha256": "8837f434d0068f6f464c26523f9eb4dc7f567480ea55a1bd8c2661d7f4a1bbf3"
+    },
+    {
+      "slug": "gas-cylinder-quad",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/gas-cylinder-quad.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-cylinder-quad.md",
+      "bytes": 4047,
+      "sha256": "90deea15d55cb7ceba69fc9e5ee561ffd4568a9a4440def967c1ae731901f001"
+    },
+    {
+      "slug": "gas-turbine-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/gas-turbine-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-turbine-compressor.md",
+      "bytes": 5026,
+      "sha256": "410842e4ae054a55b342eca58242378fde8d0fef595cd6c6ccc5defa8bdc7103"
+    },
+    {
+      "slug": "gas-turbine-generator",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/gas-turbine-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gas-turbine-generator.md",
+      "bytes": 3653,
+      "sha256": "6dd6988e23425729cc3cec5117c5643cc6675e9e1fa6cd4ca37444b29530d732"
+    },
+    {
+      "slug": "gasket",
+      "category": "piping",
+      "url": "https://decktwin.com/r/gasket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gasket.md",
+      "bytes": 2560,
+      "sha256": "23218d35dc204a41e4683c44f42b8eaa72d8bd44c465ef0e32566092cb316e1e"
+    },
+    {
+      "slug": "gate-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/gate-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gate-valve.md",
+      "bytes": 2524,
+      "sha256": "bb35e92c9f3ee78698d97320ea3d4790fa38e7b36b6f8299a108946be28244ef"
+    },
+    {
+      "slug": "gatehouse",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/gatehouse.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/gatehouse.md",
+      "bytes": 1781,
+      "sha256": "bff4243f528c8397afd8689c03e59bb842d3c42b80d6eef3980ef843a5c9dada"
+    },
+    {
+      "slug": "globe-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/globe-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/globe-valve.md",
+      "bytes": 3731,
+      "sha256": "36ac2551d45e9debc1d77b6cbe2c29eb54bc66b850ce07af51682994d2ee0f35"
+    },
+    {
+      "slug": "grating-panel",
+      "category": "structure",
+      "url": "https://decktwin.com/r/grating-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/grating-panel.md",
+      "bytes": 2292,
+      "sha256": "c382ec9bc68f864f8e37d39470fefe16d29d32cf34eda9d36c4fdd4662218e0c"
+    },
+    {
+      "slug": "guided-wave-radar",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/guided-wave-radar.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/guided-wave-radar.md",
+      "bytes": 2992,
+      "sha256": "b018f80ce2dcc6eda25be546993e720050b1504f292436be37ac1c6d4af67a28"
+    },
+    {
+      "slug": "hairpin-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/hairpin-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hairpin-exchanger.md",
+      "bytes": 2814,
+      "sha256": "412939756a59f1797758453ac55ea9b3ab3c6ebc13cc9d1daddd2250a666fece"
+    },
+    {
+      "slug": "hammer-union",
+      "category": "piping",
+      "url": "https://decktwin.com/r/hammer-union.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hammer-union.md",
+      "bytes": 3553,
+      "sha256": "0a4bec322bf5bd49f7cc1d060cd8315a3279b19a01de7f356ff783d22e39f708"
+    },
+    {
+      "slug": "handrail",
+      "category": "structure",
+      "url": "https://decktwin.com/r/handrail.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/handrail.md",
+      "bytes": 2372,
+      "sha256": "9aebb40bb082947cbe13e2fb6d115766f02f8a6c01c152db7c140fef6a5d1f7a"
+    },
+    {
+      "slug": "heat-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/heat-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/heat-detector.md",
+      "bytes": 2217,
+      "sha256": "2a9284517bea2b8b1658a36ad35fea2365f7cf7645d9de9bd2059f6f6bc06cf2"
+    },
+    {
+      "slug": "helideck",
+      "category": "structure",
+      "url": "https://decktwin.com/r/helideck.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/helideck.md",
+      "bytes": 4883,
+      "sha256": "23dd9b2de10707d155e4935d1fc1543eb9e4728fcd112ca6eac3a399d0033979"
+    },
+    {
+      "slug": "horizontal-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/horizontal-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/horizontal-separator.md",
+      "bytes": 3444,
+      "sha256": "2749a1f6a134822f154e166f89232897d247c3c41891ffeca08d126f37056d07"
+    },
+    {
+      "slug": "hose-reel",
+      "category": "safety",
+      "url": "https://decktwin.com/r/hose-reel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hose-reel.md",
+      "bytes": 2561,
+      "sha256": "1e6cfa33a3e212df7675ba565cfc5cac48809a6a33d842295f10d4ccb492c417"
+    },
+    {
+      "slug": "hv-circuit-breaker",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/hv-circuit-breaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hv-circuit-breaker.md",
+      "bytes": 2271,
+      "sha256": "2c2861a8540865f4f0adcd3f2df46a822063c9fa53b729e8200cd0ea867336dc"
+    },
+    {
+      "slug": "hydraulic-power-unit",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hydraulic-power-unit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydraulic-power-unit.md",
+      "bytes": 3375,
+      "sha256": "eb29006e7b8687c4bd6ae37c6e94ebdf47be27f51175df075778de7d852bcb9b"
+    },
+    {
+      "slug": "hydrocyclone-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hydrocyclone-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydrocyclone-package.md",
+      "bytes": 3479,
+      "sha256": "b58b0d0c2f0d8db1c328d37c77d40241ad922230601ef67fa4ef389c5d4066c7"
+    },
+    {
+      "slug": "hydrogen-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/hydrogen-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hydrogen-detector.md",
+      "bytes": 2423,
+      "sha256": "fce877744db8a1b19e4074dc399bae000e8c91c1095d7b7908aa686ec3d6433c"
+    },
+    {
+      "slug": "hypochlorite-generator",
+      "category": "packages",
+      "url": "https://decktwin.com/r/hypochlorite-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/hypochlorite-generator.md",
+      "bytes": 3397,
+      "sha256": "053928771e96c528d6b9c68df9ce607b95404c0e9607efb74ef18cacebedcf43"
+    },
+    {
+      "slug": "industrial-building",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/industrial-building.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/industrial-building.md",
+      "bytes": 2704,
+      "sha256": "c406ffe31dac84c081b60be0ac59b91931a8d06e8e29e62f6daea5ca8480bcd1"
+    },
+    {
+      "slug": "instrument-air-dryer",
+      "category": "packages",
+      "url": "https://decktwin.com/r/instrument-air-dryer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-air-dryer.md",
+      "bytes": 5943,
+      "sha256": "df8a470f64848f0a3343361a111e61f931f5f1a55be0de2c28b38d6f82aca872"
+    },
+    {
+      "slug": "instrument-air-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/instrument-air-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-air-package.md",
+      "bytes": 4924,
+      "sha256": "a079f2b890e9c5777cc1cff0cc11c94b7838e54af5694dc763031bc4e32e3885"
+    },
+    {
+      "slug": "instrument-transformer",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/instrument-transformer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/instrument-transformer.md",
+      "bytes": 2302,
+      "sha256": "e07923a1712d1ad48713758e7218773e1c73a2f2000ce686e5184964028ca1a5"
+    },
+    {
+      "slug": "insulating-joint",
+      "category": "piping",
+      "url": "https://decktwin.com/r/insulating-joint.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/insulating-joint.md",
+      "bytes": 2864,
+      "sha256": "1bc6dea055aae9e9e04a01580d5809017e520a6b9b40c1926234e79a1a0818a7"
+    },
+    {
+      "slug": "jacket",
+      "category": "structure",
+      "url": "https://decktwin.com/r/jacket.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/jacket.md",
+      "bytes": 3715,
+      "sha256": "06f92f380a427ca49c3ddd82da8080d12ae2243355e303df59a38e4c725992e1"
+    },
+    {
+      "slug": "junction-box",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/junction-box.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/junction-box.md",
+      "bytes": 2327,
+      "sha256": "77e738c54ce8a88b3365f6687454cd92c221eb754d3c749e2cf2962f455863d8"
+    },
+    {
+      "slug": "knife-gate-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/knife-gate-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/knife-gate-valve.md",
+      "bytes": 3264,
+      "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e"
+    },
+    {
+      "slug": "ladder",
+      "category": "structure",
+      "url": "https://decktwin.com/r/ladder.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ladder.md",
+      "bytes": 2295,
+      "sha256": "036cc9632aea611e226c6bc849ee20a18802d91dc3d53febd58c13c96d086db4"
+    },
+    {
+      "slug": "lap-joint-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/lap-joint-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lap-joint-flange.md",
+      "bytes": 2669,
+      "sha256": "e01836be57dd18e4db02a122bf658392333f58acb1356bfdd96ddc1effc2055c"
+    },
+    {
+      "slug": "level-switch",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/level-switch.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/level-switch.md",
+      "bytes": 3581,
+      "sha256": "56f0219d4754ed35fb198a52333b829ad54a9ff0c01f2326183953af52364ae5"
+    },
+    {
+      "slug": "life-ring",
+      "category": "safety",
+      "url": "https://decktwin.com/r/life-ring.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/life-ring.md",
+      "bytes": 2054,
+      "sha256": "6fd4e4a7678b0b0fc372e970046c30d52901e63eae4fb6c901890eaaf02fedbd"
+    },
+    {
+      "slug": "lifeboat-davit",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/lifeboat-davit.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lifeboat-davit.md",
+      "bytes": 2318,
+      "sha256": "0bed227bc0504f2abf64793b9def61eb9230fc24ce644712ca1e622a7201e983"
+    },
+    {
+      "slug": "lifejacket-box",
+      "category": "safety",
+      "url": "https://decktwin.com/r/lifejacket-box.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lifejacket-box.md",
+      "bytes": 3378,
+      "sha256": "ed13d2b263947a4a99115e449fc2028da61f81b619574446b7e343c60d6aaeed"
+    },
+    {
+      "slug": "lighting-mast",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/lighting-mast.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lighting-mast.md",
+      "bytes": 3353,
+      "sha256": "b806c848fd970a703a9a7f138d70045ab951c5e144c2d003c3d33d760a5b8720"
+    },
+    {
+      "slug": "lightning-protection-mast",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/lightning-protection-mast.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/lightning-protection-mast.md",
+      "bytes": 4676,
+      "sha256": "faa2d05505727f82bacbc64edbff2308c0a8fa070e009b1966b03103d9abbcc3"
+    },
+    {
+      "slug": "local-control-station",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/local-control-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/local-control-station.md",
+      "bytes": 3949,
+      "sha256": "46b6871b95deaece5ed329e0d1477a3b9945f4e40590def3173ac29774ff600b"
+    },
+    {
+      "slug": "magnetic-flowmeter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/magnetic-flowmeter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/magnetic-flowmeter.md",
+      "bytes": 2586,
+      "sha256": "998a58632483d731d9ff5b97fd2d0c58ece405298a2563ceea65a1e19b60b023"
+    },
+    {
+      "slug": "magnetic-level-gauge",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/magnetic-level-gauge.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/magnetic-level-gauge.md",
+      "bytes": 2981,
+      "sha256": "5521297ba253544991cc26efa981472c12e7b94a63343bf4e8226c9782b6e659"
+    },
+    {
+      "slug": "manual-call-point",
+      "category": "safety",
+      "url": "https://decktwin.com/r/manual-call-point.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/manual-call-point.md",
+      "bytes": 4107,
+      "sha256": "7334dc5725b6efb16e66bd0e4fff4aa9a694ca555e213ce1e945a0f15f1078e7"
+    },
+    {
+      "slug": "marine-loading-arm",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/marine-loading-arm.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/marine-loading-arm.md",
+      "bytes": 3078,
+      "sha256": "474603950b92f2a6cce9499f6fe2876f8b7cbf732e0dfa7f2008d9f21c6c00a8"
+    },
+    {
+      "slug": "metering-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/metering-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/metering-pump.md",
+      "bytes": 3325,
+      "sha256": "4edeaa0a470b9aac8980f4a53c396f9dfcbe1b2a5bdc3293c515240cdaabf4e4"
+    },
+    {
+      "slug": "metering-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/metering-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/metering-skid.md",
+      "bytes": 4933,
+      "sha256": "55c424d7bd417b10a150c622ee0c2c2c99c4e759b556bb7be9eba31da739ebba"
+    },
+    {
+      "slug": "module-frame",
+      "category": "structure",
+      "url": "https://decktwin.com/r/module-frame.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/module-frame.md",
+      "bytes": 2753,
+      "sha256": "3562c0d7e750c0661c07469f8166c188a5379324cb5b0f7c64da7cd852609868"
+    },
+    {
+      "slug": "monorail-hoist",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/monorail-hoist.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/monorail-hoist.md",
+      "bytes": 2293,
+      "sha256": "f0690d8f15254f7961b290ea2814189d5c166f0f46cda957f9e188e2ce765d7b"
+    },
+    {
+      "slug": "motor-operated-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/motor-operated-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/motor-operated-valve.md",
+      "bytes": 3978,
+      "sha256": "c4b9c5fbabcd2145e63ffcea583255a908ba71a23dca19f8331968d62b5d1ade"
+    },
+    {
+      "slug": "mud-pump",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/mud-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/mud-pump.md",
+      "bytes": 4375,
+      "sha256": "cb41798de1d8f28380dff782fbac7b8df7fd3d818fa1e4c42fb0071e1bc90c40"
+    },
+    {
+      "slug": "mud-tank",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/mud-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/mud-tank.md",
+      "bytes": 3367,
+      "sha256": "7d9ffb765e0153835ee541d34a5a594051046685ee6ac30b83ba83ad0217a68f"
+    },
+    {
+      "slug": "navigation-aid",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/navigation-aid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/navigation-aid.md",
+      "bytes": 2233,
+      "sha256": "e1ebb8025f258a2b59c6261775791b0b95367d465dd3f91c4992601bac533b52"
+    },
+    {
+      "slug": "needle-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/needle-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/needle-valve.md",
+      "bytes": 3220,
+      "sha256": "6325e36e41afbdec37d21ddac3110033e350924701dbdcf2a7def8a356644d2d"
+    },
+    {
+      "slug": "neutral-earthing-resistor",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/neutral-earthing-resistor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/neutral-earthing-resistor.md",
+      "bytes": 4262,
+      "sha256": "94cdecc2a32d225810ab9f0ba30d3f45c368c197b4c686dcb0a8b602d3732927"
+    },
+    {
+      "slug": "nitrogen-generator",
+      "category": "packages",
+      "url": "https://decktwin.com/r/nitrogen-generator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/nitrogen-generator.md",
+      "bytes": 4727,
+      "sha256": "ebd436f93d5d84f928b62467d60e824cb1f8bb1b30be2ade5bf75c713829f585"
+    },
+    {
+      "slug": "ocean",
+      "category": "environment",
+      "url": "https://decktwin.com/r/ocean.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ocean.md",
+      "bytes": 2060,
+      "sha256": "e2b86949b238b360daa2e013d8b101a06bd3a0ddb49912ca067676ff22630f37"
+    },
+    {
+      "slug": "oily-water-separator",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/oily-water-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/oily-water-separator.md",
+      "bytes": 4258,
+      "sha256": "7b078e24552bb5adb7e29c8c434ecab131387f918369b647714156ffded78010"
+    },
+    {
+      "slug": "olet",
+      "category": "piping",
+      "url": "https://decktwin.com/r/olet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/olet.md",
+      "bytes": 3446,
+      "sha256": "468385eb7868a0b0ce0e99c977f88b2a7830aa413856788582b34a6267b36da9"
+    },
+    {
+      "slug": "open-path-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/open-path-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/open-path-gas-detector.md",
+      "bytes": 3152,
+      "sha256": "9ed498db6e8cf00e9b287fce630184f16d4dd8e88d113c1fa21a95fa79814602"
+    },
+    {
+      "slug": "operator-chair",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/operator-chair.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/operator-chair.md",
+      "bytes": 1909,
+      "sha256": "42ec972f780f25398c7b06a8b56590f157370692e7218eeff04a399f3beeb738"
+    },
+    {
+      "slug": "orifice-flowmeter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/orifice-flowmeter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/orifice-flowmeter.md",
+      "bytes": 2938,
+      "sha256": "4bcd9c701c94ff6b4bc236df71e4e638c0f52a300a33653d9dfd4a21bf3cca2d"
+    },
+    {
+      "slug": "pa-loudspeaker",
+      "category": "safety",
+      "url": "https://decktwin.com/r/pa-loudspeaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pa-loudspeaker.md",
+      "bytes": 2348,
+      "sha256": "4ee799eb0b32d47c3e290f25a7044709ed22a521b1ab2c9d9bb508d41eaac99d"
+    },
+    {
+      "slug": "packaged-boiler",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/packaged-boiler.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/packaged-boiler.md",
+      "bytes": 4679,
+      "sha256": "c78c7c5c88a48a295dff2bd7284a647ac5e7c3f6610eaab6e3eeacd1348ac775"
+    },
+    {
+      "slug": "pedestal-crane",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/pedestal-crane.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pedestal-crane.md",
+      "bytes": 4149,
+      "sha256": "1bb5995da33b373d6c2453d00358f0935867fda1e9c0419619e6a13fefcc1948"
+    },
+    {
+      "slug": "perimeter-fence",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/perimeter-fence.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/perimeter-fence.md",
+      "bytes": 2389,
+      "sha256": "bcf1e3faa9354527d5f400514c860740bbd046e7ad61cfb41fdd9f65a0b9d824"
+    },
+    {
+      "slug": "pig-launcher",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/pig-launcher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pig-launcher.md",
+      "bytes": 5253,
+      "sha256": "09bf1d3df20abf992a1196131d81b1e044c23513d7bc2512430c2def1b83d796"
+    },
+    {
+      "slug": "pipe-clamp",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-clamp.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-clamp.md",
+      "bytes": 2384,
+      "sha256": "6887f8338983c892d3a26277a3a8a298d27cba8e586bd1ae71f8045d8a2cfb4a"
+    },
+    {
+      "slug": "pipe-handling-catwalk",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/pipe-handling-catwalk.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-handling-catwalk.md",
+      "bytes": 2381,
+      "sha256": "6f3dcbfad509ef79abce59c939264669953b7f32b41a689496b9078e6bdc1202"
+    },
+    {
+      "slug": "pipe-rack",
+      "category": "structure",
+      "url": "https://decktwin.com/r/pipe-rack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-rack.md",
+      "bytes": 3001,
+      "sha256": "b5f2ae0a005868ad7f638f18f207384d78f1902ab18e280491b093b8a32d6ecb"
+    },
+    {
+      "slug": "pipe-spool",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-spool.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-spool.md",
+      "bytes": 2897,
+      "sha256": "33beacec6d3b27c7dd17d5d692a35a9c9e84c2f6a209d1bc376035f14597fe56"
+    },
+    {
+      "slug": "pipe-support",
+      "category": "piping",
+      "url": "https://decktwin.com/r/pipe-support.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipe-support.md",
+      "bytes": 2351,
+      "sha256": "6260d23a83b7d3aa474ea8dd2da93cd0ae819f9fc7372d20048e6c034f1fb4ea"
+    },
+    {
+      "slug": "pipeline-valve-station",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/pipeline-valve-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pipeline-valve-station.md",
+      "bytes": 3272,
+      "sha256": "c5ff0abd8ab2cade75a9ec61e120c86eb04b2e65ad147506e1426e064889f911"
+    },
+    {
+      "slug": "plate-heat-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/plate-heat-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plate-heat-exchanger.md",
+      "bytes": 5331,
+      "sha256": "2752549badd465b8eed98e0de658e35f0aa9eb3fe2c3cd2b1ca99ce3b84450b3"
+    },
+    {
+      "slug": "plem",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/plem.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plem.md",
+      "bytes": 5520,
+      "sha256": "1eb2dc35dc3710ce43eea78be7e94e4ac002ce4a86714a5655314aaaaa5f22b8"
+    },
+    {
+      "slug": "plet",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/plet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plet.md",
+      "bytes": 4231,
+      "sha256": "e13d3f3e6778f808c272f88a5afc9e70d32e287adffa47b1ff7f7446de4cf159"
+    },
+    {
+      "slug": "plug-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/plug-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/plug-valve.md",
+      "bytes": 2376,
+      "sha256": "7b41050ba6ff0ba55dd2847496eda082a55fdbc189a053b0fd6f62d1ef831002"
+    },
+    {
+      "slug": "point-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/point-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/point-gas-detector.md",
+      "bytes": 5125,
+      "sha256": "feb9b0febc7def20f25f83d7dfba9e543f0710641b28f68055ff7373cd9549ae"
+    },
+    {
+      "slug": "pressure-gauge",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/pressure-gauge.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pressure-gauge.md",
+      "bytes": 2427,
+      "sha256": "f878d4e66244bb9ee4dd9514fcd8616b6636e932c495b923eeeb8d1afecb9dd6"
+    },
+    {
+      "slug": "pressure-safety-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/pressure-safety-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pressure-safety-valve.md",
+      "bytes": 4804,
+      "sha256": "bc446b8a4bca2f9ea4ba568fb315576ef57c11c0d331d1766abbafde758d7210"
+    },
+    {
+      "slug": "pressure-switch",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/pressure-switch.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pressure-switch.md",
+      "bytes": 3569,
+      "sha256": "b0855968142f66715c3cb4b505a10518e6615e10de93fe8ef7515da67d20ebde"
+    },
+    {
+      "slug": "pressure-transmitter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/pressure-transmitter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pressure-transmitter.md",
+      "bytes": 2749,
+      "sha256": "8643f68cb2de2ba809c7a63453e0e615a6592c9253eaca8b00ccf00991bcb035"
+    },
+    {
+      "slug": "printed-circuit-heat-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/printed-circuit-heat-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/printed-circuit-heat-exchanger.md",
+      "bytes": 4588,
+      "sha256": "9e6e5227ae6e2bd7710ebdead94fb63902556f20910d72bbf942795274112959"
+    },
+    {
+      "slug": "production-manifold",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/production-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/production-manifold.md",
+      "bytes": 4782,
+      "sha256": "dcfbb85619c5faa43ccbc54c9d6267a1db54d0f9e70666bc866acc84fac78e7a"
+    },
+    {
+      "slug": "progressive-cavity-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/progressive-cavity-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/progressive-cavity-pump.md",
+      "bytes": 4702,
+      "sha256": "eb7152cc6819ed595557e2cff70c1560fe7b0cfe8232f3954e4821c2d7cf2381"
+    },
+    {
+      "slug": "pump-drive-engine",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/pump-drive-engine.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pump-drive-engine.md",
+      "bytes": 8046,
+      "sha256": "f097c22f9a8d770c23ebc5e7865ada9b9f73c51f91770981564756253982b676"
+    },
+    {
+      "slug": "reciprocating-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/reciprocating-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reciprocating-compressor.md",
+      "bytes": 4775,
+      "sha256": "5f04705d5fde00b282c6da81500a3ddf0c5e42e8dedf6c52f53e509c3328acc8"
+    },
+    {
+      "slug": "reciprocating-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/reciprocating-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reciprocating-pump.md",
+      "bytes": 4610,
+      "sha256": "38fe1da16a39be4826ad677100c06b73e405d57a21508c06a45b9488439bc227"
+    },
+    {
+      "slug": "reducer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/reducer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/reducer.md",
+      "bytes": 2883,
+      "sha256": "d72c1c7a8396402e8e2f778224cbd641e852739b9e15eaa3150304890c702336"
+    },
+    {
+      "slug": "restriction-orifice",
+      "category": "piping",
+      "url": "https://decktwin.com/r/restriction-orifice.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/restriction-orifice.md",
+      "bytes": 3966,
+      "sha256": "fee930669790ea3f72e93e28c4a0bf808594d905e375e5242e8ba8efc90e342f"
+    },
+    {
+      "slug": "riser",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/riser.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/riser.md",
+      "bytes": 3317,
+      "sha256": "dc62121251bcc80b76501f613c4ef7e68ec8559fbcf35fa465fcc0d483475268"
+    },
+    {
+      "slug": "room",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/room.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/room.md",
+      "bytes": 3108,
+      "sha256": "6f345dfa4fe27427c745868c2bd7902184d6de0d1b1722cdde99bd1084dbdb9a"
+    },
+    {
+      "slug": "rupture-disc",
+      "category": "piping",
+      "url": "https://decktwin.com/r/rupture-disc.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/rupture-disc.md",
+      "bytes": 5137,
+      "sha256": "c621fc09c2a973296e20e56a591c57d81aaeca4dab48163d130630d2181a2490"
+    },
+    {
+      "slug": "safety-shower",
+      "category": "safety",
+      "url": "https://decktwin.com/r/safety-shower.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/safety-shower.md",
+      "bytes": 2598,
+      "sha256": "8794211e6d7c63abf8ab5abcceed40d003ec61cbfafbd06bdf093fb79415efcc"
+    },
+    {
+      "slug": "screw-compressor",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/screw-compressor.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/screw-compressor.md",
+      "bytes": 5072,
+      "sha256": "0fc7e71b7362e340bdef174ad81d95b717958e03a6e6d364639da6056fad7694"
+    },
+    {
+      "slug": "shale-shaker",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/shale-shaker.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shale-shaker.md",
+      "bytes": 2776,
+      "sha256": "bec57466974e8552b8ab840586c2e2e06f8810ac583de265ce76a787c2169153"
+    },
+    {
+      "slug": "shell-and-tube-exchanger",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/shell-and-tube-exchanger.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shell-and-tube-exchanger.md",
+      "bytes": 3688,
+      "sha256": "3e1deb96bb9120931268a107487cf8018dac960373063a342558f784d0276370"
+    },
+    {
+      "slug": "shipping-container",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/shipping-container.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/shipping-container.md",
+      "bytes": 2556,
+      "sha256": "f5627669e33d26723cd2f19f24ef39e1b6aa160f3ae3b4fd3afeb25e15061136"
+    },
+    {
+      "slug": "sight-glass",
+      "category": "piping",
+      "url": "https://decktwin.com/r/sight-glass.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/sight-glass.md",
+      "bytes": 3534,
+      "sha256": "07bbca97c93725393ffead330141a5df4e80cfbfd1d87dfd84cd4c58b79f2ea9"
+    },
+    {
+      "slug": "sky",
+      "category": "environment",
+      "url": "https://decktwin.com/r/sky.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/sky.md",
+      "bytes": 1764,
+      "sha256": "3aea4a3304dfc9985beacda709b68e166d7f87f74549c54f933fcd7e42b1c673"
+    },
+    {
+      "slug": "slip-on-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/slip-on-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/slip-on-flange.md",
+      "bytes": 4464,
+      "sha256": "bdacb6f18ba1d2c92ecc807a009545675645dad5b9c1fa18689f2dedb7a6e425"
+    },
+    {
+      "slug": "slug-catcher",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/slug-catcher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/slug-catcher.md",
+      "bytes": 2868,
+      "sha256": "fcd6373443474d8929b01b313e3db0efb512eab03bb61cbd557bfa03fccb1b44"
+    },
+    {
+      "slug": "small-bore-fitting",
+      "category": "piping",
+      "url": "https://decktwin.com/r/small-bore-fitting.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/small-bore-fitting.md",
+      "bytes": 4972,
+      "sha256": "282635e302de37bff976d5083b8350ffd2248a80a7f92dac65a3b6daad948415"
+    },
+    {
+      "slug": "smoke-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/smoke-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/smoke-detector.md",
+      "bytes": 1907,
+      "sha256": "42e20dd6c430547aeac1772dd7ded8ec6937d9338bbdd104033d5da4fdbbd9fd"
+    },
+    {
+      "slug": "socket-weld-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/socket-weld-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/socket-weld-flange.md",
+      "bytes": 2569,
+      "sha256": "88783135424e2da55046f3bf538e99484e9fba1e76578e4f36cc4ae97b00bcab"
+    },
+    {
+      "slug": "spectacle-blind",
+      "category": "piping",
+      "url": "https://decktwin.com/r/spectacle-blind.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/spectacle-blind.md",
+      "bytes": 2658,
+      "sha256": "19eac22e09459f10fd32afb64ef653394a9fdf1c0c1082e46416616e5bdf97c6"
+    },
+    {
+      "slug": "spherical-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/spherical-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/spherical-tank.md",
+      "bytes": 4289,
+      "sha256": "7ebc32033ecfa9e71c517558920f93f4ae03f3d226c3c6974f6a3860a3b2194c"
+    },
+    {
+      "slug": "stair",
+      "category": "structure",
+      "url": "https://decktwin.com/r/stair.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/stair.md",
+      "bytes": 2379,
+      "sha256": "86e1b57dc7d8e169a07419e6b7ffca00fc577be714d5f407ffc19736efeea417"
+    },
+    {
+      "slug": "steam-trap",
+      "category": "piping",
+      "url": "https://decktwin.com/r/steam-trap.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steam-trap.md",
+      "bytes": 4165,
+      "sha256": "467c047569e30940c87969fb8f94905cf072c7bffe059d23ca9e17fa895bc6c9"
+    },
+    {
+      "slug": "steel-beam",
+      "category": "structure",
+      "url": "https://decktwin.com/r/steel-beam.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steel-beam.md",
+      "bytes": 2300,
+      "sha256": "b747e3be35d4c28eb7d510319da08c1157e5b78cbb32c266f6ce219175d3207d"
+    },
+    {
+      "slug": "steel-column",
+      "category": "structure",
+      "url": "https://decktwin.com/r/steel-column.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/steel-column.md",
+      "bytes": 2470,
+      "sha256": "7351f3c34b60b180f97040b0af05d65b7061a65bcefab957eeef973e38125839"
+    },
+    {
+      "slug": "storage-tank",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/storage-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/storage-tank.md",
+      "bytes": 3304,
+      "sha256": "240f19e151963d920cc7f3f45af2d6eee5834dfd50df47d3ccbc5f7c20051ca3"
+    },
+    {
+      "slug": "stud-bolt-set",
+      "category": "piping",
+      "url": "https://decktwin.com/r/stud-bolt-set.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/stud-bolt-set.md",
+      "bytes": 2182,
+      "sha256": "825303f3469ca36062e7388494298428a0e8b3ebc3bed4bc0449df2013f256b4"
+    },
+    {
+      "slug": "submersible-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/submersible-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/submersible-pump.md",
+      "bytes": 2923,
+      "sha256": "4e73af6257443ee37dcaa7fcecb340054aeb2a99f831276235be376112ccd572"
+    },
+    {
+      "slug": "subsea-manifold",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/subsea-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/subsea-manifold.md",
+      "bytes": 4451,
+      "sha256": "68bc5f0340dac2e8fbb515ab66a10adf5ad4da67397540865ab5d1684fd70ad1"
+    },
+    {
+      "slug": "subsea-tree",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/subsea-tree.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/subsea-tree.md",
+      "bytes": 5514,
+      "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e"
+    },
+    {
+      "slug": "surge-arrester",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/surge-arrester.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/surge-arrester.md",
+      "bytes": 1918,
+      "sha256": "57d8059efaa8e3764047014c7f135a51f106c8ff0776a943ca9068ba9e8d3e50"
+    },
+    {
+      "slug": "swing-check-valve",
+      "category": "valves",
+      "url": "https://decktwin.com/r/swing-check-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/swing-check-valve.md",
+      "bytes": 4043,
+      "sha256": "fd45809d6761c1e09094ac14f7603e6f73bf816ea33836d921ecde6c646c1a8a"
+    },
+    {
+      "slug": "switchgear",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/switchgear.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/switchgear.md",
+      "bytes": 2399,
+      "sha256": "ce1b4f500569c55aebdf14b1af1e6ea77e64a6345dd9fadbeecc0a031149a784"
+    },
+    {
+      "slug": "swivel-ring-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/swivel-ring-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/swivel-ring-flange.md",
+      "bytes": 2872,
+      "sha256": "7eb5559020b795844cb9d55f10bedeb90cc9e47abb80bca8e3ebae8ce6036a7a"
+    },
+    {
+      "slug": "system-cabinet",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/system-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/system-cabinet.md",
+      "bytes": 2869,
+      "sha256": "095c4fbb5b2abb07e02e44bd5d5ccb2e0f2459c3a94abfdc202139568e516dc5"
+    },
+    {
+      "slug": "tee",
+      "category": "piping",
+      "url": "https://decktwin.com/r/tee.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/tee.md",
+      "bytes": 2811,
+      "sha256": "132abee0fd242a8b89f53a22d50004053b157bf616a95f6cebb03a2b90b50cbe"
+    },
+    {
+      "slug": "teg-regeneration",
+      "category": "packages",
+      "url": "https://decktwin.com/r/teg-regeneration.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/teg-regeneration.md",
+      "bytes": 3525,
+      "sha256": "e585801e7ce481879cce2d385301d05604df1f0a4ec4c678e4314287e83d081b"
+    },
+    {
+      "slug": "temperature-gauge",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/temperature-gauge.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/temperature-gauge.md",
+      "bytes": 2453,
+      "sha256": "2f748d31cf63f157b8a42484b0db90c84e7f01a9f5f8dfc6877b2f9ddaf694e5"
+    },
+    {
+      "slug": "temperature-transmitter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/temperature-transmitter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/temperature-transmitter.md",
+      "bytes": 2718,
+      "sha256": "1e421141a782cda2b634159211e17b88303639d2a359be7d26bb97249c5646d5"
+    },
+    {
+      "slug": "threaded-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/threaded-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/threaded-flange.md",
+      "bytes": 5182,
+      "sha256": "afae8deab76a606f5fbe33c59d4962f08f03596450601cae0fe8a951868b88d6"
+    },
+    {
+      "slug": "tote-tank",
+      "category": "lifting",
+      "url": "https://decktwin.com/r/tote-tank.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/tote-tank.md",
+      "bytes": 3478,
+      "sha256": "2eaa85586fa23a93a6a7f600b5e0258fc6f272ca7f402a48cf968cd08e1aa0ff"
+    },
+    {
+      "slug": "toxic-gas-detector",
+      "category": "safety",
+      "url": "https://decktwin.com/r/toxic-gas-detector.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/toxic-gas-detector.md",
+      "bytes": 3895,
+      "sha256": "29e61a0d19a0a0165f9e97db87b6176989226c272246bb956ff5e8a7f23815c6"
+    },
+    {
+      "slug": "toxic-gas-panel",
+      "category": "safety",
+      "url": "https://decktwin.com/r/toxic-gas-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/toxic-gas-panel.md",
+      "bytes": 4757,
+      "sha256": "38daa8df051d2e6a74827c4e9031ac32a9ddcd76c746e7cb69fe52fb6819741e"
+    },
+    {
+      "slug": "transformer",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/transformer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/transformer.md",
+      "bytes": 2852,
+      "sha256": "f235d2b6e2c54251ba22c75ae0af7a813c7afaa07eac3bd2bca920118b939030"
+    },
+    {
+      "slug": "truck-loading-bay",
+      "category": "onshore",
+      "url": "https://decktwin.com/r/truck-loading-bay.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/truck-loading-bay.md",
+      "bytes": 2915,
+      "sha256": "04424ca00d06ed73c07b33eeb272331a7373a98f8518fc8c1ffc7f190eef0d21"
+    },
+    {
+      "slug": "ultrasonic-flowmeter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/ultrasonic-flowmeter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ultrasonic-flowmeter.md",
+      "bytes": 2856,
+      "sha256": "18e7342ea14329dc6d4d160df4ce3a56178f9410c88083806d97cc5f2c05298e"
+    },
+    {
+      "slug": "umbilical-termination-assembly",
+      "category": "drilling",
+      "url": "https://decktwin.com/r/umbilical-termination-assembly.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/umbilical-termination-assembly.md",
+      "bytes": 3200,
+      "sha256": "6ccc058e11ddeb80bd119654eb9ceffb1a78fd3e874bac9e6d31d3660fa60653"
+    },
+    {
+      "slug": "ups-battery-cabinet",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/ups-battery-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/ups-battery-cabinet.md",
+      "bytes": 2366,
+      "sha256": "c27d547bd52e3c4b6b9a7f9d6795737d9856f7d3536aa81a77c8a7294bb45689"
+    },
+    {
+      "slug": "utility-station",
+      "category": "piping",
+      "url": "https://decktwin.com/r/utility-station.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/utility-station.md",
+      "bytes": 2758,
+      "sha256": "22f442e2a19ae82c91d8a3821f706a0238446a1148cd5f6d3398f485595c7a3e"
+    },
+    {
+      "slug": "vent-boom",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/vent-boom.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vent-boom.md",
+      "bytes": 4829,
+      "sha256": "382e4d76e3c06e7ffcbe50dad2abcb3aab5e481e96ced7c5aafdac782598dd87"
+    },
+    {
+      "slug": "vent-stack",
+      "category": "thermal",
+      "url": "https://decktwin.com/r/vent-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vent-stack.md",
+      "bytes": 4276,
+      "sha256": "07e045fe4340b150582c6e864c150a9c5844b414697cc263dd855b57deab2917"
+    },
+    {
+      "slug": "vertical-inline-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/vertical-inline-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-inline-pump.md",
+      "bytes": 3056,
+      "sha256": "901ae009195cbab7542ed4f0cc5123765ff938719a4e226523dcd42356e7315e"
+    },
+    {
+      "slug": "vertical-separator",
+      "category": "vessels",
+      "url": "https://decktwin.com/r/vertical-separator.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-separator.md",
+      "bytes": 3498,
+      "sha256": "b71af25692cd040334011fd0b904f6e1db3fff95f7e8042af9e71f3005bf713c"
+    },
+    {
+      "slug": "vertical-turbine-pump",
+      "category": "rotating",
+      "url": "https://decktwin.com/r/vertical-turbine-pump.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vertical-turbine-pump.md",
+      "bytes": 4082,
+      "sha256": "8921b6b0707495a4190ad32f5230d390f790436fc2c1ceb3ae96b7db94f8c294"
+    },
+    {
+      "slug": "vfd-cabinet",
+      "category": "electrical",
+      "url": "https://decktwin.com/r/vfd-cabinet.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vfd-cabinet.md",
+      "bytes": 3890,
+      "sha256": "6f967fe00792c1afdb7deaf1b883370895ff789f402c839a98d404136114ad28"
+    },
+    {
+      "slug": "vibration-probe",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/vibration-probe.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vibration-probe.md",
+      "bytes": 3020,
+      "sha256": "3e4514c374f7007fcc1cc3b0a562bd921dceb45886e2347ec57c1d93ce866497"
+    },
+    {
+      "slug": "video-wall",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/video-wall.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/video-wall.md",
+      "bytes": 2513,
+      "sha256": "df9738f30a0b06fa4a45dc61712dbc1755becd8c9e4c35edfdc9d4eaa1f57653"
+    },
+    {
+      "slug": "vortex-flowmeter",
+      "category": "instruments",
+      "url": "https://decktwin.com/r/vortex-flowmeter.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/vortex-flowmeter.md",
+      "bytes": 2477,
+      "sha256": "ae9917a0509152072bfefb7d9eca2691168195445401102dbc5c958c50cdc43d"
+    },
+    {
+      "slug": "wall-display",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/wall-display.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wall-display.md",
+      "bytes": 2336,
+      "sha256": "f0206f7dbce1fe31b29a574c4a639b02b97ff8c347520cf3870efcb3a0334cd7"
+    },
+    {
+      "slug": "waste-injection-skid",
+      "category": "packages",
+      "url": "https://decktwin.com/r/waste-injection-skid.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/waste-injection-skid.md",
+      "bytes": 5365,
+      "sha256": "eccb59e3bdd9bc70dff7aa4fb6b89bcc6eb35e4bcd10666c10b303df05fc8b08"
+    },
+    {
+      "slug": "water-filter-package",
+      "category": "packages",
+      "url": "https://decktwin.com/r/water-filter-package.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/water-filter-package.md",
+      "bytes": 3317,
+      "sha256": "d4270eee80a56277f31a9b8be76b72330f84281dcedb1abeafe5b6e3715c1d4c"
+    },
+    {
+      "slug": "weld-neck-flange",
+      "category": "piping",
+      "url": "https://decktwin.com/r/weld-neck-flange.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/weld-neck-flange.md",
+      "bytes": 2731,
+      "sha256": "087513d95688da7a2f55c6fcdefdc5327ac60040e25a84f4696ac8b1ff26c8a5"
+    },
+    {
+      "slug": "wellhead-control-panel",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/wellhead-control-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wellhead-control-panel.md",
+      "bytes": 4038,
+      "sha256": "7195fb509f13c3de3a7a1efbbef618e4adfedf61533721bdae8f4206711ec34c"
+    },
+    {
+      "slug": "wellhead-housing",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/wellhead-housing.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wellhead-housing.md",
+      "bytes": 2833,
+      "sha256": "ac56c7ca86773d32d7027172f28cc41d2bd65373c44070a7d98e119470987c56"
+    },
+    {
+      "slug": "window",
+      "category": "interiors",
+      "url": "https://decktwin.com/r/window.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/window.md",
+      "bytes": 2583,
+      "sha256": "80a22c3436ecc5e30928e5962815cc20e03bc4243ae6f9cf98591b39ecf29d9b"
+    },
+    {
+      "slug": "windsock",
+      "category": "safety",
+      "url": "https://decktwin.com/r/windsock.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/windsock.md",
+      "bytes": 3635,
+      "sha256": "5d337886dff5126a050a3510a9e7a4a0528b691184fdebd26839b391d97f87ac"
+    },
+    {
+      "slug": "y-strainer",
+      "category": "piping",
+      "url": "https://decktwin.com/r/y-strainer.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/y-strainer.md",
+      "bytes": 2371,
+      "sha256": "2291e9e865d919ac87b7d81cb98e2ad37cb373b164d81d9217e3bf57587fb9be"
+    }
+  ]
+}

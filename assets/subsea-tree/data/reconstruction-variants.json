@@ -1,0 +1,107 @@
+{
+  "note": "Measured with three.js Box3 from model/subsea-tree.js. Published Deck Twin bbox at starting settings (vertical, NPS5x2, choke, horizontal hubs): 5.30 x 5.48 x 4.82 m (X x Y x Z). Other variants differ by construction.",
+  "published_default_bbox_m": [
+    5.3,
+    5.48,
+    4.82
+  ],
+  "variants": [
+    {
+      "variant": "default-vertical",
+      "opts": {},
+      "bbox_m": [
+        5.32,
+        5.48,
+        4.82
+      ],
+      "min": [
+        -2.61,
+        0,
+        -2.41
+      ],
+      "glb_bytes": 683044
+    },
+    {
+      "variant": "horizontal",
+      "opts": {
+        "treeType": "horizontal"
+      },
+      "bbox_m": [
+        5.32,
+        4.2,
+        4.82
+      ],
+      "min": [
+        -2.61,
+        0,
+        -2.41
+      ]
+    },
+    {
+      "variant": "no-choke",
+      "opts": {
+        "choke": false
+      },
+      "bbox_m": [
+        5.32,
+        5.48,
+        4.82
+      ],
+      "min": [
+        -2.61,
+        0,
+        -2.41
+      ]
+    },
+    {
+      "variant": "hub-vertical",
+      "opts": {
+        "hubOrientation": "vertical"
+      },
+      "bbox_m": [
+        5.289,
+        5.48,
+        4.82
+      ],
+      "min": [
+        -2.49,
+        0,
+        -2.41
+      ]
+    },
+    {
+      "variant": "prod4-ann3",
+      "opts": {
+        "productionNps": 4,
+        "annulusNps": 3
+      },
+      "bbox_m": [
+        5.32,
+        5.48,
+        4.82
+      ],
+      "min": [
+        -2.61,
+        0,
+        -2.41
+      ]
+    },
+    {
+      "variant": "prod6-ann2.5",
+      "opts": {
+        "productionNps": 6,
+        "annulusNps": 2.5
+      },
+      "bbox_m": [
+        5.32,
+        5.48,
+        4.82
+      ],
+      "min": [
+        -2.61,
+        0,
+        -2.41
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "component": "subsea-tree",
+  "source_page": "https://decktwin.com/components/subsea-tree",
+  "retrieved": "2027-01-01",
+  "retrieval_note": "文本类公开资产经抓取通道完整取得并与用户粘贴 HTML 交叉核对;二进制公开资产因沙箱出站代理(仅 github/npm/pypi)未能转存,可用 tools/download_decktwin_assets.py 在联网机器补下;账号/付费资产未绕过。本清单不含自身哈希。注:本清单生成于报告页写入前,archive_files 为生成时刻快照。",
+  "account_status": {
+    "registered_reported_by_user": "2027-01-01",
+    "sandbox_reachability": "blocked (proxy allowlist), re-tested",
+    "next_step": "Holder downloads GLB signed-in and uploads .glb or runs tools/download_decktwin_assets.py --import-glb locally; official GLB then verified against reconstruction (bbox/mesh stats) and manifest flipped gated->downloaded."
+  },
+  "assets": [
+    {
+      "name": "组件页内容",
+      "url": "https://decktwin.com/components/subsea-tree",
+      "kind": "HTML 页面",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/subsea-tree/data/subsea-tree.md",
+      "bytes": 5514,
+      "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e",
+      "note": "经官方 Markdown 版完整转存;并与用户粘贴的页面 HTML 交叉核对一致"
+    },
+    {
+      "name": "机读 Markdown",
+      "url": "https://decktwin.com/r/subsea-tree.md",
+      "kind": "Markdown 数据",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/subsea-tree/data/subsea-tree.md",
+      "bytes": 5514,
+      "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e",
+      "note": "逐字快照"
+    },
+    {
+      "name": "用户粘贴的页面 HTML",
+      "url": "(conversation, 2027-01-01) /components/subsea-tree",
+      "kind": "HTML (SSR)",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/subsea-tree/data/component.json",
+      "bytes": 4290,
+      "sha256": "26f8f6cbc30fd72c050fe5c6a1be7d6d59a16ac1fa7bfc4d27dadc469f385ea3",
+      "note": "HTML 本身未逐字入仓(SPA 壳与统计脚本样板);其 SSR 事实(尺寸/props/端口)已提取并与 Markdown 核对,入 component.json"
+    },
+    {
+      "name": "全库索引 index.json",
+      "url": "https://decktwin.com/r/index.json",
+      "kind": "JSON 数据",
+      "access": "公开(免登录)",
+      "status": "partial",
+      "note": "文件巨大,沙箱内仅框架核查;本组件条目事实已完整提取入 component.json"
+    },
+    {
+      "name": "三维预览缩略图",
+      "url": "https://decktwin.com/thumbs/subsea-tree.webp",
+      "kind": "WebP 图片",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "沙箱代理拦截;报告远程引用。可用 tools/download_decktwin_assets.py 补下"
+    },
+    {
+      "name": "社交分享图 OG",
+      "url": "https://decktwin.com/og/components/subsea-tree.jpg",
+      "kind": "JPG 图片",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上,未入仓"
+    },
+    {
+      "name": "P&ID 符号 SVG",
+      "url": "https://decktwin.com/assets/subsea-tree-rk7vc5Kd.svg",
+      "kind": "SVG 矢量图",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上;替代物为本仓独立重绘 images/pid-symbol-redraw.svg"
+    },
+    {
+      "name": "GLB 模型下载",
+      "url": "https://decktwin.com/sign-up?next=%2Fcomponents%2Fsubsea-tree",
+      "kind": "GLB 3D 模型",
+      "access": "免费账号(个人使用)",
+      "status": "gated-free-account",
+      "note": "页面下载栏(登录后按参数生成)。未下载;替代物为本仓重建 GLB(见 glb 字段)。登录下载后可用 --import-glb 导入"
+    },
+    {
+      "name": "STEP/STL 下载",
+      "url": "https://decktwin.com/components/subsea-tree",
+      "kind": "STEP/STL 模型",
+      "access": "免费账号(个人使用)",
+      "status": "gated-free-account",
+      "note": "同下载栏格式选项;未下载"
+    },
+    {
+      "name": "注册表条目(含内联源文件)",
+      "url": "https://decktwin.com/r/subsea-tree.json",
+      "kind": "JSON(shadcn registry)",
+      "access": "需账号令牌",
+      "status": "gated-token-required",
+      "note": "需 Bearer token(见 knife-gate CLI 核查)。令牌只在持有人机器使用"
+    },
+    {
+      "name": "参数化源代码",
+      "url": "https://decktwin.com/contact",
+      "kind": "three.js 源码",
+      "access": "付费高计划",
+      "status": "gated-paid-plan",
+      "note": "组件页明示仅更高计划提供;未从网页查看器 JS 分块提取"
+    }
+  ],
+  "glb": {
+    "file": "assets/subsea-tree/model/subsea-tree-reconstruction-default.glb",
+    "bytes": 683044,
+    "sha256": "988e8f730ba0ea0b297e9217be6a30c87c1c18933deb81f652434977e458663c",
+    "meshes": 127,
+    "triangles": 10904,
+    "bbox_m": [
+      5.32,
+      5.48,
+      4.82
+    ],
+    "note": "本仓独立重建导出(默认变体:vertical/5x2/choke/水平hub),非 Deck Twin 分发文件;model/generate-glb.mjs 可复现"
+  },
+  "archive_files": [
+    {
+      "path": "assets/subsea-tree/README.md",
+      "bytes": 2821,
+      "sha256": "38b559c6753408479a2cd97f6ac6f75bf9a5918728c7abdb9397864c4a2144fb"
+    },
+    {
+      "path": "assets/subsea-tree/REPORT.md",
+      "bytes": 6295,
+      "sha256": "8552712b5336e79fc83856b2c8c47e96b3c97be416303d48a19d46714b863e7e"
+    },
+    {
+      "path": "assets/subsea-tree/data/component.json",
+      "bytes": 4290,
+      "sha256": "26f8f6cbc30fd72c050fe5c6a1be7d6d59a16ac1fa7bfc4d27dadc469f385ea3"
+    },
+    {
+      "path": "assets/subsea-tree/data/plant.json",
+      "bytes": 335,
+      "sha256": "12d89b2abd7e90798325e38ba05f648ea4c7bd14d7870428580ccc01ab837a88"
+    },
+    {
+      "path": "assets/subsea-tree/data/reconstruction-variants.json",
+      "bytes": 1745,
+      "sha256": "b107a78731bde371a4c34dbc99f6d1947d1e09dc908a00b95676363ea159f778"
+    },
+    {
+      "path": "assets/subsea-tree/data/subsea-tree.md",
+      "bytes": 5514,
+      "sha256": "82dc8e631904aec5cebfbe5361b3ebdf65e3ec0553235495dec840d24466717e"
+    },
+    {
+      "path": "assets/subsea-tree/images/pid-symbol-redraw.svg",
+      "bytes": 2092,
+      "sha256": "97aaa85f3663e4c2f6c53ee36266fa2ba185eb1188b5f9c99df2a437c3896c26"
+    },
+    {
+      "path": "assets/subsea-tree/model/generate-glb.mjs",
+      "bytes": 1529,
+      "sha256": "dcbbe1449889ef8b3d40e59adbef8d3e6b101d974efc27bc751319032097f578"
+    },
+    {
+      "path": "assets/subsea-tree/model/subsea-tree-reconstruction-default.glb",
+      "bytes": 683044,
+      "sha256": "988e8f730ba0ea0b297e9217be6a30c87c1c18933deb81f652434977e458663c"
+    },
+    {
+      "path": "assets/subsea-tree/model/subsea-tree.js",
+      "bytes": 15484,
+      "sha256": "3c0e55086d6609392c0c42ddd9235ce660b5659429855955c3699c4bd57b70d5"
+    },
+    {
+      "path": "assets/subsea-tree/report/index.html",
+      "bytes": 26707,
+      "sha256": "3e235521bb286631ffa8ff339f8ba84f1514f421fe42cc755440d9129009f060"
+    },
+    {
+      "path": "assets/subsea-tree/tools/download_decktwin_assets.py",
+      "bytes": 7362,
+      "sha256": "609ba98442b69b53a363cd911530788e16c547c460a8109bfb6d487614680410"
+    }
+  ]
+}

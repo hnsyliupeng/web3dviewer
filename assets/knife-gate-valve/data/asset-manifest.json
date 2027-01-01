@@ -1,0 +1,204 @@
+{
+  "component": "knife-gate-valve",
+  "source_page": "https://decktwin.com/components/knife-gate-valve",
+  "retrieved": "2027-01-01",
+  "retrieval_note": "文本类公开资产经页面抓取通道完整取得;二进制公开资产因沙箱出站代理(仅 github/npm/pypi)与文本通道 500 未能转存,已在 tools/download_decktwin_assets.py 登记可一键补下;账号/付费资产未绕过登录,仅登记官方入口。本清单不含其自身哈希(自引用豁免)。",
+  "cli_checked": {
+    "package": "decktwin@0.5.0",
+    "tarball": "https://registry.npmjs.org/decktwin/-/decktwin-0.5.0.tgz",
+    "tarball_sha256": "8fe77c707e1c816535998db5dd5b6a5322b584ca77818ebf529d140b824ce649",
+    "findings": "CLI 通过 /r/<name>.json 拉取注册表条目且需 Bearer token;/r/index.json 免登录;add/assemble 需登录,info/list/validate 免登录(但仍需联网)。沙箱内 npx decktwin info 因代理 fetch failed。"
+  },
+  "assets": [
+    {
+      "name": "组件页内容",
+      "url": "https://decktwin.com/components/knife-gate-valve",
+      "kind": "HTML 页面",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/knife-gate-valve/data/knife-gate-valve.md",
+      "bytes": 3264,
+      "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e",
+      "note": "经官方 Markdown 版完整转存(规格/端口/说明无缺失)"
+    },
+    {
+      "name": "机读 Markdown",
+      "url": "https://decktwin.com/r/knife-gate-valve.md",
+      "kind": "Markdown 数据",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/knife-gate-valve/data/knife-gate-valve.md",
+      "bytes": 3264,
+      "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e",
+      "note": "逐字快照"
+    },
+    {
+      "name": "P&ID 符号页",
+      "url": "https://decktwin.com/symbols/valve-knife-gate",
+      "kind": "HTML 页面",
+      "access": "公开",
+      "status": "downloaded",
+      "local": "assets/knife-gate-valve/data/component.json",
+      "bytes": 3304,
+      "sha256": "c31629bdbb8ae1065446f93d0795ba49b720df19b6d52aeaebd47269436ed60c",
+      "note": "符号说明/标准/标签已结构化入 component.json"
+    },
+    {
+      "name": "全库索引 index.json",
+      "url": "https://decktwin.com/r/index.json",
+      "kind": "JSON 数据",
+      "access": "公开(免登录)",
+      "status": "partial",
+      "note": "文件巨大(123 个分块),沙箱内仅取首块核查格式;本组件条目事实已完整提取入 component.json"
+    },
+    {
+      "name": "三维预览缩略图",
+      "url": "https://decktwin.com/thumbs/knife-gate-valve.webp",
+      "kind": "WebP 图片",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "沙箱代理拦截二进制直连,文本抓取通道返回 500;报告第 8 节远程引用。可用 tools/download_decktwin_assets.py 补下"
+    },
+    {
+      "name": "社交分享图 OG",
+      "url": "https://decktwin.com/og/components/knife-gate-valve.jpg",
+      "kind": "JPG 图片",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上,未入仓"
+    },
+    {
+      "name": "P&ID 符号 SVG(组件页)",
+      "url": "https://decktwin.com/assets/knife-gate-valve-CR-9wcgS.svg",
+      "kind": "SVG 矢量图",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上;替代物为本仓独立重绘 images/pid-symbol-redraw.svg"
+    },
+    {
+      "name": "P&ID 符号 SVG(符号库)",
+      "url": "https://decktwin.com/symbols/library/valve-knife-gate.svg",
+      "kind": "SVG 矢量图",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上"
+    },
+    {
+      "name": "P&ID 符号 DXF",
+      "url": "https://decktwin.com/symbols/dxf/valve-knife-gate.dxf",
+      "kind": "DXF 图纸",
+      "access": "公开",
+      "status": "blocked-by-sandbox-proxy",
+      "note": "同上"
+    },
+    {
+      "name": "注册表条目(含内联源文件)",
+      "url": "https://decktwin.com/r/knife-gate-valve.json",
+      "kind": "JSON(shadcn registry)",
+      "access": "需账号令牌",
+      "status": "gated-token-required",
+      "note": "经 decktwin npm CLI 0.5.0 源码核实:/r/<name>.json 需 Bearer token。未绕过;持牌/登录后可用 CLI add 获取"
+    },
+    {
+      "name": "GLB 模型下载",
+      "url": "https://decktwin.com/sign-up?next=%2Fcomponents%2Fknife-gate-valve",
+      "kind": "GLB 3D 模型",
+      "access": "免费账号(个人使用)",
+      "status": "gated-free-account",
+      "note": "页面明示需注册;或 $5/30天 Model pass。未创建账号未下载;替代物为本仓重建 GLB(见 glb 字段)"
+    },
+    {
+      "name": "参数化源代码",
+      "url": "https://decktwin.com/contact",
+      "kind": "three.js 源码",
+      "access": "付费高计划",
+      "status": "gated-paid-plan",
+      "note": "组件页明示仅更高计划提供。未绕过"
+    }
+  ],
+  "glb": {
+    "file": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+    "bytes": 740700,
+    "sha256": "5267e187d5fcd2e905540395d1c192ee8178cc4549f76567ba9d93c589a446b7",
+    "meshes": 23,
+    "triangles": 9740,
+    "bbox_m": [
+      0.467,
+      1.169,
+      0.467
+    ],
+    "note": "本仓独立重建导出(NPS 8/open=1),非 Deck Twin 分发文件;由 model/generate-glb.mjs 可复现生成"
+  },
+  "archive_files": [
+    {
+      "path": "assets/knife-gate-valve/README.md",
+      "bytes": 1698,
+      "sha256": "a9a6303d26bd33ebfd003d1c2dcbe792a5b586560ec6f85afc2f3348cb264754"
+    },
+    {
+      "path": "assets/knife-gate-valve/REPORT.md",
+      "bytes": 10198,
+      "sha256": "1c3764b7204e3b15f540ce98f4a507435305b6a43725976cfd99eef022cae729"
+    },
+    {
+      "path": "assets/knife-gate-valve/data/component.json",
+      "bytes": 3304,
+      "sha256": "c31629bdbb8ae1065446f93d0795ba49b720df19b6d52aeaebd47269436ed60c"
+    },
+    {
+      "path": "assets/knife-gate-valve/data/knife-gate-valve.md",
+      "bytes": 3264,
+      "sha256": "90957bba83398123cb3dca1440dfb576c52d6ef2c0d62ee5fefc77333824361e"
+    },
+    {
+      "path": "assets/knife-gate-valve/data/plant.json",
+      "bytes": 422,
+      "sha256": "d314f6ef860d74af7a6468edbba3f4e6665659235fc663febad5e47847938197"
+    },
+    {
+      "path": "assets/knife-gate-valve/data/reconstruction-dimensions.json",
+      "bytes": 3159,
+      "sha256": "f9d0afb714ec7749e16a3068701a3318041313f8111e4be338f4db2d65331408"
+    },
+    {
+      "path": "assets/knife-gate-valve/images/README.md",
+      "bytes": 1208,
+      "sha256": "0d6c0fa5767553669408923d0ecfb3dad31295f868352eaf270b6e7672130ddb"
+    },
+    {
+      "path": "assets/knife-gate-valve/images/pid-symbol-redraw.svg",
+      "bytes": 1286,
+      "sha256": "5a14bd52514090dac0b8f4afb125b2a4fb2d3a77c251c7f3f0f0edf3c2bd107b"
+    },
+    {
+      "path": "assets/knife-gate-valve/model/generate-glb.mjs",
+      "bytes": 1638,
+      "sha256": "8a89fffb796b9415e08c372790367d00ff807cdae99e66aaee454eb9c9597742"
+    },
+    {
+      "path": "assets/knife-gate-valve/model/knife-gate-valve-reconstruction-nps8-open.glb",
+      "bytes": 740700,
+      "sha256": "5267e187d5fcd2e905540395d1c192ee8178cc4549f76567ba9d93c589a446b7"
+    },
+    {
+      "path": "assets/knife-gate-valve/model/knife-gate-valve.js",
+      "bytes": 11494,
+      "sha256": "0d86d8fcf4fab4b98eaabc7ff804bdd7ea64cb8f0f3829b6be3bdf503e518b14"
+    },
+    {
+      "path": "assets/knife-gate-valve/report/index.html",
+      "bytes": 30630,
+      "sha256": "58b0df125a202568815b98727a0802b88f436a6eaec601423d5f17daa3756705"
+    },
+    {
+      "path": "assets/knife-gate-valve/tools/download_decktwin_assets.py",
+      "bytes": 7597,
+      "sha256": "feb4dc6b6b080e292ba97c7d204700376a470e85b67d59bab3da2d67e0557e5c"
+    }
+  ],
+  "account_status": {
+    "registered_reported_by_user": "2027-01-01",
+    "sandbox_reachability_retested": "2027-01-01: curl / npx decktwin info / fetch_page still cannot reach decktwin.com (proxy allowlist); account token cannot be used from the sandbox and must not be pasted into chat",
+    "next_step": "Account holder downloads GLB while signed in and either uploads the .glb file to the conversation, or runs tools/download_decktwin_assets.py --import-glb <file> --write-manifest locally and pushes this branch; on delivery the GLB asset status flips gated->downloaded with sha256 recorded."
+  }
+}

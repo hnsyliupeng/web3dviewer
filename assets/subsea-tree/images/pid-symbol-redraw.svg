@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Subsea Xmas tree P&ID symbol sketch redrawn">
+  <!-- Independent redraw following the written description on decktwin.com/components/subsea-tree:
+       actuated valve stack in a dashed subsea boundary above the seabed line,
+       production wing with choke to the right hub, annulus wing to the left. -->
+  <title>Subsea Xmas tree — P&amp;ID sketch (independent redraw)</title>
+  <g fill="none" stroke="#111827" stroke-width="2.5">
+    <rect x="70" y="40" width="280" height="205" stroke-dasharray="8 6"/>
+    <line x1="20" y1="245" x2="400" y2="245" stroke-width="3"/>
+    <path d="M35 245 l-8 10 M75 245 l-8 10 M115 245 l-8 10 M155 245 l-8 10 M195 245 l-8 10 M235 245 l-8 10 M275 245 l-8 10 M315 245 l-8 10 M355 245 l-8 10 M395 245 l-8 10" stroke-width="1.5"/>
+    <!-- wellhead + tree stack -->
+    <path d="M185 245 v-45 h50 v45"/>
+    <rect x="178" y="168" width="64" height="34"/>
+    <path d="M210 168 v-58"/>
+    <rect x="192" y="82" width="36" height="28"/>
+    <line x1="210" y1="82" x2="210" y2="66"/>
+    <line x1="196" y1="66" x2="224" y2="66"/>
+    <!-- actuator boxes -->
+    <rect x="162" y="118" width="22" height="16" fill="#111827"/>
+    <rect x="236" y="118" width="22" height="16" fill="#111827"/>
+    <rect x="180" y="140" width="20" height="14" fill="#111827"/>
+    <!-- production wing + choke to right hub -->
+    <path d="M242 185 H330 M330 185 v-22 M322 163 h16"/>
+    <rect x="268" y="172" width="26" height="26"/>
+    <path d="M281 172 v-16 h12"/>
+    <!-- annulus wing to left hub -->
+    <path d="M178 185 H92 M92 185 v-22 M84 163 h16"/>
+    <!-- crossover -->
+    <path d="M150 185 v34 h120"/>
+  </g>
+  <g font-family="monospace" font-size="13" fill="#111827">
+    <text x="210" y="60" text-anchor="middle">XT</text>
+    <text x="300" y="189">choke</text>
+    <text x="60" y="189">annulus</text>
+    <text x="336" y="189">production</text>
+    <text x="238" y="233">SCM / ROV panel</text>
+    <text x="20" y="270">seabed y=0</text>
+  </g>
+</svg>

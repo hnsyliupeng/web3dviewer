@@ -1,0 +1,47 @@
+{
+  "component": "knife-gate-valve",
+  "title": "Knife gate valve",
+  "source_page": "https://decktwin.com/components/knife-gate-valve",
+  "markdown_version": "https://decktwin.com/r/knife-gate-valve.md",
+  "retrieved": "2027-01-01",
+  "description": "One-piece lug-type knife gate valve with a thin body drilled through for the flange studs, a bevelled stainless gate plate that rises through a packing gland into a two-post yoke, a rising stem and a handwheel. Suited to slurry, produced sand and utility service. `open` lifts the gate. Face-to-face is typical of MSS SP-81.",
+  "standards": ["MSS SP-81", "ASME B16.34", "ASME B16.5 drilling"],
+  "pid": {
+    "tag_default": "HV",
+    "standards": ["ISO 10628-2", "ISO 14617-8", "PIP PIC001"],
+    "symbol_page": "https://decktwin.com/symbols/valve-knife-gate",
+    "symbol_svg_decktwin": "https://decktwin.com/assets/knife-gate-valve-CR-9wcgS.svg",
+    "symbol_svg_library": "https://decktwin.com/symbols/library/valve-knife-gate.svg",
+    "symbol_dxf": "https://decktwin.com/symbols/dxf/valve-knife-gate.dxf",
+    "local_redraw": "../images/pid-symbol-redraw.svg",
+    "note": "Local SVG is an original redrawn symbol following Deck Twin's written description; it is NOT the Deck Twin SVG file."
+  },
+  "model_size_m_at_starting_settings": {
+    "length_x": 0.47,
+    "width_z": 0.47,
+    "height_y_open": 1.17,
+    "label": "0.47 x 0.47 x 1.17 m (length x width x height)"
+  },
+  "props": [
+    {"name": "nps", "type": "number (NPS, in)", "default": 8, "range": null},
+    {"name": "open", "type": "number", "default": 1, "range": [0, 1]},
+    {"name": "tag", "type": "string", "default": "", "range": null},
+    {"name": "...group", "type": "position, rotation, scale...", "default": null, "range": null}
+  ],
+  "connections": {"count": 2, "nps": 8, "class": 150},
+  "ports": [
+    {"id": "A", "label": "End A", "position_m": [-0.035, 0.0, 0.0], "direction": [-1, 0, 0], "size": "8\"", "class": 150},
+    {"id": "B", "label": "End B", "position_m": [0.035, 0.0, 0.0], "direction": [1, 0, 0], "size": "8\"", "class": 150}
+  ],
+  "face_to_face_m_at_nps8": 0.07,
+  "frame": "Origin: pipe centreline, flow along X. task-local reconstruction uses the same port coordinates (X flow, Y up, Z lateral).",
+  "plant_json_inline": {"component": "knife-gate-valve", "at": 0.5},
+  "limits": "Most knife gate valves are low-pressure valves, commonly rated around 10 bar (150 psi) in small and medium sizes and less in large ones, and many seal in one direction only. They are on/off valves and are not meant for throttling. MSS SP-81 covers stainless steel bonnetless knife gate valves with flanged ends.",
+  "typical_suppliers": ["DeZURIK", "Orbinox", "Mueller (Pratt)"],
+  "is_vendor_cad": false,
+  "access": {
+    "glb_download": "Free account required: https://decktwin.com/sign-up?next=%2Fcomponents%2Fknife-gate-valve (personal use). Not downloaded in this archive; no account was created and no paywall/login was bypassed.",
+    "source_code": "Higher plans only: https://decktwin.com/contact . The shadcn-registry item /r/knife-gate-valve.json requires a bearer token (verified in the public decktwin npm CLI 0.5.0 source).",
+    "model_pass": "Pay $5 once for 30 days of downloads (any size), per https://decktwin.com/components/knife-gate-valve"
+  }
+}
