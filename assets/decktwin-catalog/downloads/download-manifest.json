@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01",
   "method": "Official /r/<slug>.md retrieved via the page-text fetch channel (sandbox egress proxy blocks direct downloads to decktwin.com; see tools/download_all_decktwin.py for holder-machine bulk transfer incl. binaries). knife-gate-valve.md and subsea-tree.md copied from their already-archived component folders (same retrieval).",
-  "progress": "199/228 markdown files downloaded. Remaining by category: interiors 11, lifting 8, wellhead 10. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
+  "progress": "209/228 markdown files downloaded. Remaining by category: interiors 11, lifting 8. Official GLB: see ../GLB-AUDIT.md (0/228 until holder downloads signed-in).",
   "files": [
     {
       "slug": "access-platform",
@@ -106,6 +106,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/blowdown-valve.md",
       "bytes": 2584,
       "sha256": "aa6bba79cbbc9ba625802b0a1bdc667a9469ecde07cdcefa064473a97c1c409c"
+    },
+    {
+      "slug": "bop-stack",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/bop-stack.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/bop-stack.md",
+      "bytes": 2827,
+      "sha256": "0e4a3f4bb306fd90ea0049c9051cb6360660b23af61c768c07da4e3c831a27f2"
     },
     {
       "slug": "breathing-apparatus-cabinet",
@@ -228,12 +236,36 @@
       "sha256": "79f7fe21ffa8c5361264e331d2fc58eafb522e864909b93db22879b4642ea7a9"
     },
     {
+      "slug": "choke-and-kill-manifold",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/choke-and-kill-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-and-kill-manifold.md",
+      "bytes": 6745,
+      "sha256": "6bcc8b86498754464b3f1650f7ceb93ce2f5eb54f637c9b94e4165d8347bcc2f"
+    },
+    {
       "slug": "choke-manifold",
       "category": "drilling",
       "url": "https://decktwin.com/r/choke-manifold.md",
       "local": "assets/decktwin-catalog/downloads/markdown/choke-manifold.md",
       "bytes": 5065,
       "sha256": "7f48b51a7b5c68d142a14f3102e5b34cdcc31a3b9e51d45e9e0fa03b46da7562"
+    },
+    {
+      "slug": "choke-valve",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/choke-valve.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/choke-valve.md",
+      "bytes": 3009,
+      "sha256": "dcae08100df04683d4dda16d43acc4d487dc77c820dad85025771f8e1af0a68e"
+    },
+    {
+      "slug": "christmas-tree",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/christmas-tree.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/christmas-tree.md",
+      "bytes": 5116,
+      "sha256": "de2c963ca03762efa7e3db0166f4204d174c9a89468b98d025fea19339192060"
     },
     {
       "slug": "coiled-tubing-unit",
@@ -354,6 +386,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/drain-hub.md",
       "bytes": 2421,
       "sha256": "eae950bb72d7809e6be9ddb44a4c9d8b433df7067d75fdabd21b004719be493c"
+    },
+    {
+      "slug": "drilling-derrick",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/drilling-derrick.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/drilling-derrick.md",
+      "bytes": 2410,
+      "sha256": "64b0ef93b053ca8663070fda899b11b5545560e31eba4026d995ffa114a94cfe"
     },
     {
       "slug": "dual-plate-check-valve",
@@ -996,6 +1036,14 @@
       "sha256": "bcf1e3faa9354527d5f400514c860740bbd046e7ad61cfb41fdd9f65a0b9d824"
     },
     {
+      "slug": "pig-launcher",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/pig-launcher.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/pig-launcher.md",
+      "bytes": 5253,
+      "sha256": "09bf1d3df20abf992a1196131d81b1e044c23513d7bc2512430c2def1b83d796"
+    },
+    {
       "slug": "pipe-clamp",
       "category": "piping",
       "url": "https://decktwin.com/r/pipe-clamp.md",
@@ -1124,6 +1172,14 @@
       "sha256": "9e6e5227ae6e2bd7710ebdead94fb63902556f20910d72bbf942795274112959"
     },
     {
+      "slug": "production-manifold",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/production-manifold.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/production-manifold.md",
+      "bytes": 4782,
+      "sha256": "dcfbb85619c5faa43ccbc54c9d6267a1db54d0f9e70666bc866acc84fac78e7a"
+    },
+    {
       "slug": "progressive-cavity-pump",
       "category": "rotating",
       "url": "https://decktwin.com/r/progressive-cavity-pump.md",
@@ -1170,6 +1226,14 @@
       "local": "assets/decktwin-catalog/downloads/markdown/restriction-orifice.md",
       "bytes": 3966,
       "sha256": "fee930669790ea3f72e93e28c4a0bf808594d905e375e5242e8ba8efc90e342f"
+    },
+    {
+      "slug": "riser",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/riser.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/riser.md",
+      "bytes": 3317,
+      "sha256": "dc62121251bcc80b76501f613c4ef7e68ec8559fbcf35fa465fcc0d483475268"
     },
     {
       "slug": "rupture-disc",
@@ -1578,6 +1642,22 @@
       "local": "assets/decktwin-catalog/downloads/markdown/weld-neck-flange.md",
       "bytes": 2731,
       "sha256": "087513d95688da7a2f55c6fcdefdc5327ac60040e25a84f4696ac8b1ff26c8a5"
+    },
+    {
+      "slug": "wellhead-control-panel",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/wellhead-control-panel.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wellhead-control-panel.md",
+      "bytes": 4038,
+      "sha256": "7195fb509f13c3de3a7a1efbbef618e4adfedf61533721bdae8f4206711ec34c"
+    },
+    {
+      "slug": "wellhead-housing",
+      "category": "wellhead",
+      "url": "https://decktwin.com/r/wellhead-housing.md",
+      "local": "assets/decktwin-catalog/downloads/markdown/wellhead-housing.md",
+      "bytes": 2833,
+      "sha256": "ac56c7ca86773d32d7027172f28cc41d2bd65373c44070a7d98e119470987c56"
     },
     {
       "slug": "windsock",
