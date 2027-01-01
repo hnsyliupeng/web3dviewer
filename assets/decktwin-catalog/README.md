@@ -1,0 +1,48 @@
+# Deck Twin 全组件目录（228）与批量下载
+
+来源：<https://decktwin.com/components> · 普查日期 2027-01-01
+
+## 目录文件
+
+| 文件 | 说明 |
+|---|---|
+| [`report/index.html`](report/index.html) | 可视化目录：分类分布图 + 可搜索的全部 228 组件表（每行含 page/md/thumb 直达链接） |
+| [`data/components.json`](data/components.json) | 机器可读目录：slug、标题、分类、标准行、page/markdown/registry/thumbnail/og 直达 URL、访问方式、归档状态 |
+| [`data/components.csv`](data/components.csv) | 同上表格版 |
+| [`tools/download_all_decktwin.py`](tools/download_all_decktwin.py) | 批量下载器：公开资产（免登录）/ 注册表条目（令牌）/ 官方 CLI 安装（你的登录）/ GLB 下载清单 |
+
+分类计数（与页面标题一致，合计 **228**）：Piping & fittings 31、Valves 15、Vessels & tanks 11、
+Heat transfer & flare 12、Rotating equipment 18、Wells & pipelines 10、Drilling & subsea 12、
+Instruments 15、Fire gas & safety 30、Structure & access 15、Power & buildings 12、
+Control room & interiors 11、Lifting & logistics 8、Packages & skids 12、Onshore & terminals 14、Environment 2。
+
+## 在你的机器上跑完“全部下载”
+
+```bash
+# 1) 公开资产（免登录）：每组件 Markdown + 缩略图 + OG 图，断点续传、并发、SHA-256 清单
+python3 assets/decktwin-catalog/tools/download_all_decktwin.py --public
+
+# 2) 注册表条目 /r/<slug>.json（Bearer 令牌，在 decktwin.com/account 创建；只留在本机，不要发到聊天）
+DECKTWIN_TOKEN=… python3 assets/decktwin-catalog/tools/download_all_decktwin.py --registry
+
+# 3) 官方 CLI 用你的登录批量安装组件到项目
+npx decktwin login
+python3 assets/decktwin-catalog/tools/download_all_decktwin.py --cli-add ./decktwin-components
+
+# 4) GLB/STEP/STL：登录态在各组件页按参数生成下载（无匿名批量端点）
+python3 assets/decktwin-catalog/tools/download_all_decktwin.py --glb-checklist
+# 或 --glb-checklist --open-browser 逐页打开；下载的 .glb 可上传到对话做校验入仓，
+# 也可用各组件归档（knife-gate-valve / subsea-tree）的 --import-glb 流程
+```
+
+可选过滤：`--category valves`、`--slug ball-valve`、`--limit N`、`--dry-run`、`--workers 16`。
+
+## 本归档的实测状态（诚实说明）
+
+- 普查本身经页面抓取通道完成（总页 6 分块全量核对，分类计数闭合 228）。
+- 沙箱内对下载器做了样本实测（ball-valve + elbow 共 6 个文件）：出站代理拦截 decktwin.com，**0/6 成功**
+  并正确生成失败清单——这正是批量下载必须在你机器上执行的原因；公开 Markdown 经文本通道可抓
+  （已抽验 ball-valve、knife-gate-valve、subsea-tree 的 `/r/<slug>.md` 均可取）。
+- GLB 对全站统一为“免费账号、个人使用”，源代码在付费高计划内；本目录不含源代码、不绕过登录。
+- 已完整建档的组件：`knife-gate-valve`、`subsea-tree`（见 `../knife-gate-valve/`、`../subsea-tree/`，PR #15）；
+  其余模型在你的机器完成下载后，如需逐个做参数化归档/可视化报告，按同样模式增量进行即可。
